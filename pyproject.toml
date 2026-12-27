@@ -1,0 +1,32 @@
+[project]
+name = "mcafee-farm-solar"
+version = "0.1.0"
+description = "Solar canopy design for the farm"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    # CAD
+    "build123d",          # parametric solid modelling, STEP export
+    "ocp-viewer",         # browser-based model viewer
+    "ezdxf",              # DXF drawings
+    "trimesh",            # mesh checks: volume, mass, watertightness
+    # Structural
+    "pynitefea",          # 3D frame analysis
+    "sectionproperties",  # properties of arbitrary cross-sections
+    "pint",               # units
+    "handcalcs",          # readable calculations in notebooks
+    # Solar
+    "pvlib",              # sun position, irradiance, energy yield
+    # General
+    "jupyterlab",
+    "matplotlib",
+    "pandas",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

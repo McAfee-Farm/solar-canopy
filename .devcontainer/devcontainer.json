@@ -1,0 +1,35 @@
+{
+  "name": "mcafee-farm-solar",
+  // The build context is the repo root so the Dockerfile can read pyproject.toml and uv.lock.
+  "build": { "dockerfile": "Dockerfile", "context": ".." },
+
+  // Rootless Podman on an SELinux host: keep host uid 1000 mapped to "vscode" (1000) so
+  // workspace files stay owned by you, and disable SELinux label separation for the bind mount.
+  "runArgs": ["--userns=keep-id", "--security-opt=label=disable"],
+  "containerUser": "vscode",
+  "remoteUser": "vscode",
+  "updateRemoteUserUID": false,
+
+  // Keeps the Claude Code login and history when the container is recreated.
+  "mounts": ["source=mcafee-farm-solar-claude,target=/home/vscode/.claude,type=volume"],
+
+  // Claude Code uses the native installer, run as the container user, so it can update itself.
+  // uv sync picks up any dependency changes made since the image was built.
+  "postCreateCommand": "curl -fsSL https://claude.ai/install.sh | bash && uv sync --locked",
+
+  // 3939: OCP CAD viewer, 8888: JupyterLab
+  "forwardPorts": [3939, 8888],
+
+  "customizations": {
+    "vscode": {
+      // VSCodium pulls from Open VSX; all of these are published there.
+      "extensions": [
+        "anthropic.claude-code",
+        "ms-python.python",
+        "ms-toolsai.jupyter",
+        "charliermarsh.ruff",
+        "Leathong.openscad-language-support"
+      ]
+    }
+  }
+}
