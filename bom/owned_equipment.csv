@@ -1,0 +1,11 @@
+item,qty,unit,status,used_in_this_design
+Aptos DNA-120-BF10-460W bifacial module,40,ea,"delivered, not installed",all 40
+"8 AWG PV wire, 500 ft red + 500 ft black (SKU 1534056)",2,set,delivered,all; one more set needed
+Staubli MC4 connector pair for 8 AWG,5,pair,delivered,"4, one spare"
+"IMO SI32-PEL64R-4 DC isolator, 4-pole, 2-string",2,ea,delivered,"both, one per canopy"
+PV wire management clips,100,ea,delivered,all
+EG4 GridBOSS,1,ea,installed in the main building,"existing, unchanged"
+EG4 FlexBOSS18 hybrid inverter,2,ea,installed in the main building,"one per canopy, 2 strings each"
+EG4 14.3 kWh battery,2,ea,installed in the main building,"existing, unchanged"
+EG4 emergency-stop / rapid-shutdown button,1,ea,delivered,rapid-shutdown initiator
+MC4 tool kit and NEC label pack,1,set,delivered,yes

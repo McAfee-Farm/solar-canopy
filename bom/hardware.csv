@@ -1,0 +1,10 @@
+use,qty_per_module,dia_in,pieces_in,grip_in,bolt_length_in,plain_shank_in,nut_on,under_head,under_nut,thread_in_nut_piece_in
+Seat block to post,16,0.75,4.5 + 7.5,12.0,14,12.0,last piece listed,1 round washer,2 round washers,0.15
+Beam to post,24,0.75,4.5 + 7.5,12.0,14,12.0,last piece listed,3 in square plate washer,3 in square plate washer,0.25
+N-S brace pair to south post,8,0.75,3.5 + 7.5 + 3.5,14.5,16,14.0,either end,1 round washer,1 round washer,0.65
+"N-S brace to rafter, south",24,0.75,1.5 + 2,3.5,5.5,3.75,last piece listed,1 round washer,2 round washers,0.0
+N-S brace pair to north post,8,0.75,3.5 + 7.5 + 3.5,14.5,16,14.0,either end,1 round washer,1 round washer,0.65
+"N-S brace to rafter, north",16,0.75,1.5 + 2,3.5,5.5,3.75,last piece listed,1 round washer,2 round washers,0.0
+E-W brace and block to post,16,0.75,3.5 + 4.5 + 7.5,15.5,18,16.0,last piece listed,1 round washer,3 in square plate washer + 3 round,0.0
+Foot block to post,16,0.75,4.5 + 7.5,12.0,14,12.0,last piece listed,1 round washer,2 round washers,0.15
+E-W brace to beam,16,0.75,3.5 + 4.5,8.0,10,8.0,last piece listed,1 round washer,1 round washer,0.15

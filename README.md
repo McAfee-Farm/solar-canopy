@@ -1,6 +1,55 @@
 # McAfee farm solar canopy
 
-CAD and structural design for a solar canopy.
+Engineering proposal for two timber solar canopies (40 panels, 18.4 kW) at the farm.
+
+**Start here:** [docs/proposal.md](docs/proposal.md).
+
+![Both canopies, seen from the south-west](docs/guide/overview_site.png)
+
+![One canopy, finished, with its main dimensions](docs/guide/cover.png)
+
+![One canopy seen from the north-east: the frame and the room underneath](docs/guide/overview_under.png)
+
+| | |
+|---|---|
+| [docs/proposal.md](docs/proposal.md) | The proposal: what to build, why, what it produces and costs, what to settle first |
+| [docs/calcs/](docs/calcs/) | Structural, solar and electrical calculations, plus `checks.csv` and `results.json` for tools |
+| [docs/build_guide.md](docs/build_guide.md) | Illustrated build guide: one picture per step, with the parts and fasteners for that step (`docs/guide/steps.json` holds the same steps as data) |
+| [docs/assembly.md](docs/assembly.md) | Build sequence with set-out dimensions, cut list and hold points |
+| [docs/assumptions.md](docs/assumptions.md) | Assumptions and open items for the reviewing engineer |
+| [docs/review.md](docs/review.md) | Independent reviews and how each finding was resolved |
+| [docs/open_questions.md](docs/open_questions.md) | Everything not yet settled, by who has to answer |
+| [bom/](bom/) | Bill of materials, cut list, hardware schedule (CSV) |
+| [cad/](cad/) | STEP model (millimetres), OpenSCAD source, drawings as DXF, SVG and PNG |
+| [references/](references/) | Data sheets, code reports and weather data |
+| [design/params.toml](design/params.toml) | Every design input |
+| [AGENTS.md](AGENTS.md) | Rules and conventions for working in this repository |
+
+Not a stamped design: it needs review by an Ohio professional engineer before construction.
+
+## Changing the design
+
+All inputs are in `design/params.toml` (lumber properties in `design/materials.toml`). After a change:
+
+    python -m canopy.report            # recalculates and rewrites docs/, bom/ and cad/
+    python -m canopy.report --no-cad   # the same without the 3D model and renders
+    python -m canopy.report --no-guide # the same without the build-guide pictures
+    pytest                             # hand-calculation checks, and every design check below 1.0
+
+The command exits with an error and lists the failing checks if any utilisation exceeds 1.0.
+`docs/review.md` and `docs/open_questions.md` are written by hand and are not regenerated.
+
+| Module | Does |
+|---|---|
+| `canopy/geometry.py` | Every member, rail, panel and pier position from the parameters |
+| `canopy/loads.py` | ASCE 7-16 wind, snow, dead, seismic and load combinations |
+| `canopy/frame.py` | 3D frame analysis (Pynite) |
+| `canopy/timber.py`, `canopy/foundation.py` | NDS 2018 member and bolt checks; pier checks |
+| `canopy/design.py` | Runs every structural check |
+| `canopy/solar.py`, `canopy/electrical.py` | Production model (pvlib); string and conductor checks |
+| `canopy/bom.py`, `canopy/cad.py`, `canopy/drawings.py` | Bill of materials, STEP model, drawings |
+| `canopy/report.py`, `canopy/docs.py` | Writes the documents and tables |
+| `canopy/guide.py`, `canopy/guide_model.py`, `canopy/render3d.py`, `canopy/guide_pic.py` | The illustrated build guide: steps and part codes, every part as a solid, the renderer, labels and dimensions |
 
 ## Dev container
 
@@ -8,7 +57,7 @@ CAD and structural design for a solar canopy.
 
 Then, inside the container:
 
-    pytest                 # check the toolchain
+    pytest                 # check the toolchain and the design
     claude                 # Claude Code; the login is kept in a volume
     uv add <package>       # add a Python package
 

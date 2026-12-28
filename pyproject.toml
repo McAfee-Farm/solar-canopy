@@ -30,3 +30,5 @@ package = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["slow: builds the full CAD model"]

@@ -1,0 +1,145 @@
+use,post,axis,dia_in,x,y,z,grip_in,pieces_in
+Seat block to post,PS1,north-south,0.75,-211.5,15.2388,85.5,12.0,4.5 + 7.5
+Seat block to post,PS1,north-south,0.75,-211.5,15.2388,79.5,12.0,4.5 + 7.5
+Beam to post,PS1,north-south,0.75,-211.5,15.2388,93.25,12.0,4.5 + 7.5
+Beam to post,PS1,north-south,0.75,-211.5,15.2388,98.0,12.0,4.5 + 7.5
+Seat block to post,PS2,north-south,0.75,-70.5,15.2388,85.5,12.0,4.5 + 7.5
+Seat block to post,PS2,north-south,0.75,-70.5,15.2388,79.5,12.0,4.5 + 7.5
+Beam to post,PS2,north-south,0.75,-72.375,15.2388,93.25,12.0,4.5 + 7.5
+Beam to post,PS2,north-south,0.75,-72.375,15.2388,98.0,12.0,4.5 + 7.5
+Beam to post,PS2,north-south,0.75,-68.625,15.2388,93.25,12.0,4.5 + 7.5
+Beam to post,PS2,north-south,0.75,-68.625,15.2388,98.0,12.0,4.5 + 7.5
+Seat block to post,PS3,north-south,0.75,70.5,15.2388,85.5,12.0,4.5 + 7.5
+Seat block to post,PS3,north-south,0.75,70.5,15.2388,79.5,12.0,4.5 + 7.5
+Beam to post,PS3,north-south,0.75,68.625,15.2388,93.25,12.0,4.5 + 7.5
+Beam to post,PS3,north-south,0.75,68.625,15.2388,98.0,12.0,4.5 + 7.5
+Beam to post,PS3,north-south,0.75,72.375,15.2388,93.25,12.0,4.5 + 7.5
+Beam to post,PS3,north-south,0.75,72.375,15.2388,98.0,12.0,4.5 + 7.5
+Seat block to post,PS4,north-south,0.75,211.5,15.2388,85.5,12.0,4.5 + 7.5
+Seat block to post,PS4,north-south,0.75,211.5,15.2388,79.5,12.0,4.5 + 7.5
+Beam to post,PS4,north-south,0.75,211.5,15.2388,93.25,12.0,4.5 + 7.5
+Beam to post,PS4,north-south,0.75,211.5,15.2388,98.0,12.0,4.5 + 7.5
+Seat block to post,PN1,north-south,0.75,-211.5,117.7999,132.9527,12.0,4.5 + 7.5
+Seat block to post,PN1,north-south,0.75,-211.5,117.7999,126.9527,12.0,4.5 + 7.5
+Beam to post,PN1,north-south,0.75,-211.5,117.7999,140.7027,12.0,4.5 + 7.5
+Beam to post,PN1,north-south,0.75,-211.5,117.7999,145.4527,12.0,4.5 + 7.5
+Seat block to post,PN2,north-south,0.75,-70.5,117.7999,132.9527,12.0,4.5 + 7.5
+Seat block to post,PN2,north-south,0.75,-70.5,117.7999,126.9527,12.0,4.5 + 7.5
+Beam to post,PN2,north-south,0.75,-72.375,117.7999,140.7027,12.0,4.5 + 7.5
+Beam to post,PN2,north-south,0.75,-72.375,117.7999,145.4527,12.0,4.5 + 7.5
+Beam to post,PN2,north-south,0.75,-68.625,117.7999,140.7027,12.0,4.5 + 7.5
+Beam to post,PN2,north-south,0.75,-68.625,117.7999,145.4527,12.0,4.5 + 7.5
+Seat block to post,PN3,north-south,0.75,70.5,117.7999,132.9527,12.0,4.5 + 7.5
+Seat block to post,PN3,north-south,0.75,70.5,117.7999,126.9527,12.0,4.5 + 7.5
+Beam to post,PN3,north-south,0.75,68.625,117.7999,140.7027,12.0,4.5 + 7.5
+Beam to post,PN3,north-south,0.75,68.625,117.7999,145.4527,12.0,4.5 + 7.5
+Beam to post,PN3,north-south,0.75,72.375,117.7999,140.7027,12.0,4.5 + 7.5
+Beam to post,PN3,north-south,0.75,72.375,117.7999,145.4527,12.0,4.5 + 7.5
+Seat block to post,PN4,north-south,0.75,211.5,117.7999,132.9527,12.0,4.5 + 7.5
+Seat block to post,PN4,north-south,0.75,211.5,117.7999,126.9527,12.0,4.5 + 7.5
+Beam to post,PN4,north-south,0.75,211.5,117.7999,140.7027,12.0,4.5 + 7.5
+Beam to post,PN4,north-south,0.75,211.5,117.7999,145.4527,12.0,4.5 + 7.5
+N-S brace pair to south post,PS1,east-west,0.75,-211.5,15.2388,69.806,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to south post,PS1,east-west,0.75,-211.5,15.2388,72.806,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, south",,east-west,0.75,-217.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-217.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-217.0,57.0124,128.2941,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-206.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-206.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-206.0,57.0124,128.2941,3.5,1.5 + 2
+N-S brace pair to south post,PS2,east-west,0.75,-70.5,15.2388,69.806,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to south post,PS2,east-west,0.75,-70.5,15.2388,72.806,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, south",,east-west,0.75,-76.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-76.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-76.0,57.0124,128.2941,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-65.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-65.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,-65.0,57.0124,128.2941,3.5,1.5 + 2
+N-S brace pair to south post,PS3,east-west,0.75,70.5,15.2388,69.806,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to south post,PS3,east-west,0.75,70.5,15.2388,72.806,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, south",,east-west,0.75,65.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,65.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,65.0,57.0124,128.2941,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,76.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,76.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,76.0,57.0124,128.2941,3.5,1.5 + 2
+N-S brace pair to south post,PS4,east-west,0.75,211.5,15.2388,69.806,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to south post,PS4,east-west,0.75,211.5,15.2388,72.806,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, south",,east-west,0.75,206.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,206.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,206.0,57.0124,128.2941,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,217.0,53.4652,123.4549,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,217.0,55.2388,125.8745,3.5,1.5 + 2
+"N-S brace to rafter, south",,east-west,0.75,217.0,57.0124,128.2941,3.5,1.5 + 2
+N-S brace pair to north post,PN1,east-west,0.75,-211.5,117.7999,102.2882,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to north post,PN1,east-west,0.75,-211.5,117.7999,105.2882,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, north",,east-west,0.75,-217.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,-217.0,79.1857,135.7936,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,-206.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,-206.0,79.1857,135.7936,3.5,1.5 + 2
+N-S brace pair to north post,PN2,east-west,0.75,-70.5,117.7999,102.2882,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to north post,PN2,east-west,0.75,-70.5,117.7999,105.2882,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, north",,east-west,0.75,-76.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,-76.0,79.1857,135.7936,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,-65.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,-65.0,79.1857,135.7936,3.5,1.5 + 2
+N-S brace pair to north post,PN3,east-west,0.75,70.5,117.7999,102.2882,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to north post,PN3,east-west,0.75,70.5,117.7999,105.2882,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, north",,east-west,0.75,65.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,65.0,79.1857,135.7936,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,76.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,76.0,79.1857,135.7936,3.5,1.5 + 2
+N-S brace pair to north post,PN4,east-west,0.75,211.5,117.7999,102.2882,14.5,3.5 + 7.5 + 3.5
+N-S brace pair to north post,PN4,east-west,0.75,211.5,117.7999,105.2882,14.5,3.5 + 7.5 + 3.5
+"N-S brace to rafter, north",,east-west,0.75,206.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,206.0,79.1857,135.7936,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,217.0,76.414,134.6456,3.5,1.5 + 2
+"N-S brace to rafter, north",,east-west,0.75,217.0,79.1857,135.7936,3.5,1.5 + 2
+E-W brace and block to post,PS1,north-south,0.75,-211.5,15.2388,56.125,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PS1,north-south,0.75,-211.5,15.2388,59.125,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PS1,north-south,0.75,-211.5,15.2388,51.625,12.0,4.5 + 7.5
+Foot block to post,PS1,north-south,0.75,-211.5,15.2388,63.625,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,-175.0,9.2388,94.125,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,-172.0,9.2388,97.125,8.0,3.5 + 4.5
+E-W brace and block to post,PS2,north-south,0.75,-70.5,15.2388,56.125,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PS2,north-south,0.75,-70.5,15.2388,59.125,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PS2,north-south,0.75,-70.5,15.2388,51.625,12.0,4.5 + 7.5
+Foot block to post,PS2,north-south,0.75,-70.5,15.2388,63.625,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,-34.0,9.2388,94.125,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,-31.0,9.2388,97.125,8.0,3.5 + 4.5
+E-W brace and block to post,PS3,north-south,0.75,70.5,15.2388,56.125,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PS3,north-south,0.75,70.5,15.2388,59.125,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PS3,north-south,0.75,70.5,15.2388,51.625,12.0,4.5 + 7.5
+Foot block to post,PS3,north-south,0.75,70.5,15.2388,63.625,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,34.0,9.2388,94.125,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,31.0,9.2388,97.125,8.0,3.5 + 4.5
+E-W brace and block to post,PS4,north-south,0.75,211.5,15.2388,56.125,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PS4,north-south,0.75,211.5,15.2388,59.125,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PS4,north-south,0.75,211.5,15.2388,51.625,12.0,4.5 + 7.5
+Foot block to post,PS4,north-south,0.75,211.5,15.2388,63.625,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,175.0,9.2388,94.125,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,172.0,9.2388,97.125,8.0,3.5 + 4.5
+E-W brace and block to post,PN1,north-south,0.75,-211.5,117.7999,78.5777,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PN1,north-south,0.75,-211.5,117.7999,81.5777,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PN1,north-south,0.75,-211.5,117.7999,74.0777,12.0,4.5 + 7.5
+Foot block to post,PN1,north-south,0.75,-211.5,117.7999,86.0777,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,-150.0,123.7999,141.5777,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,-147.0,123.7999,144.5777,8.0,3.5 + 4.5
+E-W brace and block to post,PN2,north-south,0.75,-70.5,117.7999,78.5777,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PN2,north-south,0.75,-70.5,117.7999,81.5777,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PN2,north-south,0.75,-70.5,117.7999,74.0777,12.0,4.5 + 7.5
+Foot block to post,PN2,north-south,0.75,-70.5,117.7999,86.0777,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,-9.0,123.7999,141.5777,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,-6.0,123.7999,144.5777,8.0,3.5 + 4.5
+E-W brace and block to post,PN3,north-south,0.75,70.5,117.7999,78.5777,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PN3,north-south,0.75,70.5,117.7999,81.5777,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PN3,north-south,0.75,70.5,117.7999,74.0777,12.0,4.5 + 7.5
+Foot block to post,PN3,north-south,0.75,70.5,117.7999,86.0777,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,9.0,123.7999,141.5777,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,6.0,123.7999,144.5777,8.0,3.5 + 4.5
+E-W brace and block to post,PN4,north-south,0.75,211.5,117.7999,78.5777,15.5,3.5 + 4.5 + 7.5
+E-W brace and block to post,PN4,north-south,0.75,211.5,117.7999,81.5777,15.5,3.5 + 4.5 + 7.5
+Foot block to post,PN4,north-south,0.75,211.5,117.7999,74.0777,12.0,4.5 + 7.5
+Foot block to post,PN4,north-south,0.75,211.5,117.7999,86.0777,12.0,4.5 + 7.5
+E-W brace to beam,,north-south,0.75,150.0,123.7999,141.5777,8.0,3.5 + 4.5
+E-W brace to beam,,north-south,0.75,147.0,123.7999,144.5777,8.0,3.5 + 4.5

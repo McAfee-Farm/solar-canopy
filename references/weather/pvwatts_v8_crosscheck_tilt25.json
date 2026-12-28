@@ -1,0 +1,59 @@
+{
+ "note": "Site coordinates, grid cell number and distance removed from this saved response; the site is in Greene County, OH.",
+ "source": "PVWatts v8 (version 8.5.0)",
+ "inputs": {
+  "lat": "removed",
+  "lon": "removed",
+  "system_capacity": "18.4",
+  "azimuth": "180",
+  "tilt": "25",
+  "array_type": "0",
+  "module_type": "0",
+  "losses": "10",
+  "timeframe": "hourly",
+  "bifaciality": "0.7",
+  "albedo": "0.2"
+ },
+ "station_info": {
+  "lat": "removed",
+  "lon": "removed",
+  "elev": 255.4400024414062,
+  "tz": -5.0,
+  "location": "removed",
+  "city": "",
+  "state": "Ohio",
+  "country": "United States",
+  "solar_resource_file": "removed",
+  "distance": "removed",
+  "weather_data_source": "NSRDB PSM V3 GOES tmy-2020 3.2.0"
+ },
+ "ac_monthly_kwh": [
+  1605.076548618244,
+  1714.112824050026,
+  2088.197301009664,
+  2536.292629817013,
+  2917.782715240387,
+  2936.722237385583,
+  2815.17225482407,
+  2768.311022970498,
+  2516.443065660344,
+  2150.240579526983,
+  1617.610149635349,
+  1341.350671967326
+ ],
+ "poa_monthly_kwh_m2": [
+  97.66136695153595,
+  106.3210561596005,
+  132.6461709110426,
+  166.0414929639626,
+  196.5719958689623,
+  202.9182611990727,
+  196.9154192321831,
+  192.3972938959394,
+  172.1561780526848,
+  139.8134602943952,
+  100.7352636206016,
+  81.1555588526681
+ ],
+ "ac_annual_kwh": 27007.31200070552
+}

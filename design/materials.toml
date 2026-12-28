@@ -1,0 +1,125 @@
+# Reference design values, psi. Source: AWC NDS 2018 Supplement.
+# Southern Pine dimension lumber values are size-specific (Table 4B), so CF = 1.0.
+# All lumber is pressure-treated Southern Yellow Pine, exposed to weather:
+# wet-service factors (CM) are applied to members and to connections.
+
+[lumber."4x4"]
+grade = "SYP No.2"
+fb = 1100
+ft = 675
+fv = 175
+fc_perp = 565
+fc = 1450
+e = 1400000
+emin = 510000
+cfu = 1.0
+
+[lumber."4x6"]
+grade = "SYP No.2"       # 2-4 in thick, 5-6 in wide (Table 4B)
+fb = 1000
+ft = 600
+fv = 175
+fc_perp = 565
+fc = 1400
+e = 1400000
+emin = 510000
+cfu = 1.05
+
+[lumber."2x6"]
+grade = "SYP No.2"
+fb = 1000
+ft = 600
+fv = 175
+fc_perp = 565
+fc = 1400
+e = 1400000
+emin = 510000
+cfu = 1.15
+
+[lumber."2x8"]
+grade = "SYP No.2"
+fb = 925
+ft = 550
+fv = 175
+fc_perp = 565
+fc = 1350
+e = 1400000
+emin = 510000
+cfu = 1.15
+
+[lumber."2x10"]
+grade = "SYP No.2"
+fb = 800
+ft = 475
+fv = 175
+fc_perp = 565
+fc = 1300
+e = 1400000
+emin = 510000
+cfu = 1.2
+
+[lumber."2x12"]
+grade = "SYP No.2"
+fb = 750
+ft = 450
+fv = 175
+fc_perp = 565
+fc = 1250
+e = 1400000
+emin = 510000
+cfu = 1.2
+
+[lumber."6x6"]
+grade = "SYP No.2 (5x5 and larger)"
+fb = 850
+ft = 550
+fv = 165
+fc_perp = 375
+fc = 525
+e = 1200000
+emin = 440000
+cfu = 1.0
+timber = true
+
+[lumber."8x8"]
+grade = "SYP No.2 (5x5 and larger)"
+fb = 850
+ft = 550
+fv = 165
+fc_perp = 375
+fc = 525
+e = 1200000
+emin = 440000
+cfu = 1.0
+timber = true
+
+[wet_service]
+# dimension lumber, NDS Supplement Table 4B adjustment factors
+fb = 0.85                # 1.0 where Fb <= 1150 psi
+fb_limit = 1150
+ft = 1.0
+fv = 0.97
+fc_perp = 0.67
+fc = 0.80                # 1.0 where Fc <= 750 psi
+fc_limit = 750
+e = 0.90
+# Southern Pine timbers (Table 4D): tabulated values already apply to wet service
+timber_all = 1.0
+# connections, NDS Table 11.3.3: wet in service. This value requires the 2x and 4x lumber to be dry (19 % or less)
+# when it is drilled and bolted, and every bolt group in the green posts to be one row parallel to the post grain;
+# otherwise the factor is 0.4. See docs/assumptions.md.
+bolt = 0.7
+# A bolt group with more than one row along the grain in a post that is green when drilled and may dry in place
+# would take 0.4 (NDS Table 11.3.3). No joint in the design is built that way; the value is here so that a check
+# can show what it would cost.
+bolt_two_rows_green = 0.4
+nail = 0.7
+lag_withdrawal = 0.7
+screw = 0.7
+
+[general]
+specific_gravity = 0.55  # Southern Pine
+density_pcf = 45         # treated, in service (conservative for dead load; 35 used when weight resists uplift)
+density_min_pcf = 35
+bolt_fyb = 45000
+nail_fyb = 90000         # 0.142 < D <= 0.177 in (NDS Table 12N footnote)

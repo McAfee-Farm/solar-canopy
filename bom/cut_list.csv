@@ -1,0 +1,16 @@
+role,name,section,cut_length_in,qty_per_module,stock_ft,pieces_per_stock,stock_per_module,cuts,member_ids
+post_south,South post,8x8,109.95,4,10,1,4,top cut on the roof slope; no notches,PS1 PS2 PS3 PS4
+post_north,North post,8x8,152.43,4,14,1,4,top cut on the roof slope; no notches,PN1 PN2 PN3 PN4
+beam,Beam ply,2x12,148.5,12,14,1,12,square ends; butt over interior posts; cut to the measured post spacing,BS1a BS1b BS1c BS3a BS3b BS3c BN1a BN1b BN1c BN3a BN3b BN3c
+beam,Beam ply,2x12,141.0,6,12,1,6,square ends; butt over interior posts; cut to the measured post spacing,BS2a BS2b BS2c BN2a BN2b BN2c
+seat_block,Seat block ply (under the beam),2x8,44.38,12,8,2,6,square ends; three plies screwed together,SBS1a SBS1b SBS1c SBS2a SBS2b SBS2c SBS3a SBS3b SBS3c SBS4a SBS4b SBS4c
+seat_block,Seat block ply (under the beam),2x8,16.0,12,10,7,2,square ends; three plies screwed together,SBN1a SBN1b SBN1c SBN2a SBN2b SBN2c SBN3a SBN3b SBN3c SBN4a SBN4b SBN4c
+foot_block,Foot block ply (behind the east-west brace foot),2x8,24.0,12,12,5,3,square ends; three plies screwed together,FBN1a FBN1b FBN1c FBN2a FBN2b FBN2c FBN3a FBN3b FBN3c FBN4a FBN4b FBN4c
+rafter_bent,Bent rafter (at posts),2x12,144.0,8,12,1,8,trim to length; birdsmouth at each beam; brace bolt holes drilled in place,R01 R02 R05 R06 R09 R10 R13 R14
+rafter_field,Field rafter,2x12,144.0,6,12,1,6,trim to length; birdsmouth at each beam,R03 R04 R07 R08 R11 R12
+brace_ns,"Knee brace, north-south",4x6,90.03,8,8,1,8,length is to the long point; top end dapped and trimmed to drawing S-8,KNS1W KNS1E KNS2W KNS2E KNS3W KNS3E KNS4W KNS4E
+brace_ns,"Knee brace, north-south",4x6,65.87,8,12,2,4,length is to the long point; top end dapped and trimmed to drawing S-8,KNN1W KNN1E KNN2W KNN2E KNN3W KNN3E KNN4W KNN4E
+brace_ew,"Knee brace, east-west",4x6,104.1,4,10,1,4,square ends; do not trim the corners (the bolts need the end distance),KEN1 KEN2 KEN3 KEN4
+brace_ew,"Knee brace, east-west",4x6,68.74,4,12,2,2,square ends; do not trim the corners (the bolts need the end distance),KES1 KES2 KES3 KES4
+blocking_seat,Seat blocking (over the beams),2x10,42.5,18,8,2,9,"square; fit between rafters, standing on the beam",BS01 BS02 BS03 BS04 BS05 BS06 BS07 BS08 BS09 BS10 BS11 BS12 BS13 BS14 BS15 BS16 BS17 BS18
+blocking,Mid-span rafter blocking,2x12,42.5,18,8,2,9,square; fit between rafters,BK01 BK02 BK03 BK04 BK05 BK06 BK07 BK08 BK09 BK10 BK11 BK12 BK13 BK14 BK15 BK16 BK17 BK18

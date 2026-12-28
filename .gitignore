@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 # Generated geometry and renders
 /build/
+scratch/
