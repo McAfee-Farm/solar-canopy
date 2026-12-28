@@ -156,6 +156,18 @@ These were adopted while building the proposal. They are how the repository stay
 - The guide is for the people building. Engineering reasons stay in the proposal and the calculations; the guide says
   what to do, what to check before going on, and what must not be done.
 
+### Web site
+
+- The public site (GitHub Pages) is built with MkDocs from a staged copy: `python -m canopy.site` writes `build/site_src/`,
+  `mkdocs build --strict` turns it into `build/site/`, and `.github/workflows/pages.yml` does both on every push to `main`.
+  The workflow publishes the committed documents; it does not run `canopy.report`.
+- Do not add front matter or web-only markup to the documents, and do not build the site from the working files. Anything
+  the web needs done differently (links out of the copied folders, list indentation) is done to the copy in `canopy/site.py`.
+- A new document is added to `nav` in `mkdocs.yml`; `tests/test_site.py` fails if a staged document is missing from it or
+  a link in the copy does not resolve.
+- `references/` is not copied to the site: links to it go to the repository.
+- The privacy rule below covers the site: it publishes `docs/`, `cad/`, `bom/` and `design/*.toml` whole.
+
 ### Units and coordinates
 
 - Inches, pounds, psf and degrees in the calculations; feet where a document says so; STEP files in millimetres.

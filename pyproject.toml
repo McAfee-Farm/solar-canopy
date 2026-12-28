@@ -24,6 +24,7 @@ dependencies = [
 
 [dependency-groups]
 dev = ["pytest", "ruff"]
+site = ["mkdocs-material", "mkdocs-glightbox"]   # the GitHub Pages site (mkdocs.yml, canopy/site.py)
 
 [tool.uv]
 package = false

@@ -1,0 +1,51 @@
+# The public web site (GitHub Pages). Built from a staged copy: python -m canopy.site && mkdocs build --strict
+site_name: McAfee farm solar canopy
+site_description: Engineering proposal, calculations and build guide for two timber solar canopies
+site_url: https://mcafee-farm.github.io/solar-canopy/
+repo_url: https://github.com/McAfee-Farm/solar-canopy
+repo_name: McAfee-Farm/solar-canopy
+edit_uri: ""
+docs_dir: build/site_src
+site_dir: build/site
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      toggle: {icon: material/weather-night, name: Dark}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      toggle: {icon: material/weather-sunny, name: Light}
+
+plugins:
+  - search
+  - glightbox
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
+
+nav:
+  - Overview: index.md
+  - Proposal: docs/proposal.md
+  - Build guide: docs/build_guide.md
+  - Assembly notes: docs/assembly.md
+  - Calculations:
+      - Structural: docs/calcs/structural.md
+      - Solar production: docs/calcs/solar.md
+      - Electrical: docs/calcs/electrical.md
+  - Assumptions: docs/assumptions.md
+  - Open questions: docs/open_questions.md
+  - Review log: docs/review.md
+  - Data and drawings: data.md

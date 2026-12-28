@@ -4,6 +4,8 @@ Engineering proposal for two timber solar canopies (40 panels, 18.4 kW) at the f
 
 **Start here:** [docs/proposal.md](docs/proposal.md).
 
+**Web site:** <https://mcafee-farm.github.io/solar-canopy/> has the same documents with navigation and search.
+
 ![Both canopies, seen from the south-west](docs/guide/overview_site.png)
 
 ![One canopy, finished, with its main dimensions](docs/guide/cover.png)
@@ -38,6 +40,12 @@ All inputs are in `design/params.toml` (lumber properties in `design/materials.t
 
 The command exits with an error and lists the failing checks if any utilisation exceeds 1.0.
 `docs/review.md` and `docs/open_questions.md` are written by hand and are not regenerated.
+
+The web site is built by GitHub Actions on every push to `main` (`.github/workflows/pages.yml`). To preview it here:
+
+    uv sync --group site               # once: installs MkDocs
+    python -m canopy.site              # copies the documents to build/site_src/ and fixes their links for the web
+    mkdocs serve                       # http://127.0.0.1:8000
 
 | Module | Does |
 |---|---|
