@@ -18,6 +18,7 @@ Engineering proposal for two timber solar canopies (40 panels, 18.4 kW) at the f
 | [docs/calcs/](docs/calcs/) | Structural, solar and electrical calculations, plus `checks.csv` and `results.json` for tools |
 | [docs/build_guide.md](docs/build_guide.md) | Illustrated build guide: one picture per step, with the parts and fasteners for that step (`docs/guide/steps.json` holds the same steps as data) |
 | [docs/assembly.md](docs/assembly.md) | Build sequence with set-out dimensions, cut list and hold points |
+| [docs/sourcing.md](docs/sourcing.md) | What to look for when buying each part, with a proposed product and an alternative (`bom/sourcing.csv` holds the same as data) |
 | [docs/assumptions.md](docs/assumptions.md) | Assumptions and open items for the reviewing engineer |
 | [docs/review.md](docs/review.md) | Independent reviews and how each finding was resolved |
 | [docs/open_questions.md](docs/open_questions.md) | Everything not yet settled, by who has to answer |

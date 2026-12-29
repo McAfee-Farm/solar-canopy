@@ -29,7 +29,7 @@ The low (south) edge of the panels is 9.1 ft above grade and the high edge 14.1 
 | Design loads | ASCE 7-16: 115 mph wind (Risk Category II, Exposure C), 20 psf ground snow, 32 in frost |
 | Structural result | 107 checks, all pass; highest stress or connection utilisation 0.89 (the post bases, **on the assumption that the knee-brace joints are tight**; estimates with the play in their bolt holes taken up first are 1.12 to 1.30, above the rating: open, section 6). The first two frame designs each failed an independent review and were corrected (section 6 and [review.md](review.md)) |
 | Electrical result | 13 checks, all pass; coldest-day string voltage 464 V against a 550 V limit. Rapid shutdown at the building is an open decision (section 7) |
-| Materials and rental | about **$37,796** (estimate, not a quote), including one more 500 ft + 500 ft set of 8 AWG PV wire, a rapid-shutdown allowance and equipment rental |
+| Materials and rental | about **$43,045** (estimate, not a quote), including one more 500 ft + 500 ft set of 8 AWG PV wire, a rapid-shutdown allowance and equipment rental |
 
 **Status.** This is a complete design proposal with calculations, not a stamped design. I am not a licensed engineer. Have an Ohio
 professional engineer review it before you build, and confirm the items in section 11 first. Independent reviews (structural, electrical, and
@@ -257,18 +257,20 @@ this model at that tilt, before tree shading, is within 1.6 % of it. Expect year
 | Category | Estimate |
 |---|---|
 | Lumber | $7,715 |
-| Structural hardware | $9,335 |
-| Foundations | $6,507 |
-| Racking | $3,149 |
-| Electrical | $3,553 |
+| Structural hardware | $11,202 |
+| Foundations | $6,472 |
+| Racking | $3,198 |
+| Electrical | $6,201 |
 | Rapid shutdown (allowance) | $1,740 |
-| Site and temporary works | $1,178 |
-| Equipment rental (allowance) | $4,620 |
-| **Total to buy** | **$37,796** |
+| Site and temporary works | $1,398 |
+| Equipment rental (allowance) | $5,120 |
+| **Total to buy** | **$43,045** |
 
-Prices are rough late-2026 retail figures for budgeting. Lumber is priced kiln-dried after treatment. Rental of an auger, a machine to
+Prices are rough late-2026 retail figures for budgeting. Lumber is priced as ordinary wet treated stock: kiln-dried-after-treatment lumber and surfaced 8x8 posts cost more and need a
+quote, and the long bolts are made to order (also a quote). Rental of an auger, a machine to
 stand the posts, a scissor lift and a trencher is included as an allowance. Not included: the PE review, permits and fees, gravel
-for the floor, and labour. The full list is in [bom/bom.csv](../bom/bom.csv), with the lumber cut list in
+for the floor, and labour. What each part has to be, with a proposed product and an alternative, is in the
+[sourcing guide](sourcing.md). The full list is in [bom/bom.csv](../bom/bom.csv), with the lumber cut list in
 [bom/cut_list.csv](../bom/cut_list.csv) and bolt lengths in [bom/hardware.csv](../bom/hardware.csv). Concrete: 16.0 yd3 for all
 16 piers before waste (27 ft3 each).
 
@@ -328,6 +330,7 @@ The full list of what is not yet settled, with who has to answer each point and 
 | [docs/calcs/](calcs/) | Structural, solar and electrical calculations; `checks.csv`, `reactions.csv`, `members.csv`, `results.json` for tools |
 | [docs/build_guide.md](build_guide.md) | Illustrated build guide: one picture per step, parts and fasteners for each |
 | [docs/assembly.md](assembly.md) | Build sequence, set-out table, tolerances and hold points |
+| [docs/sourcing.md](sourcing.md) | What to look for when buying each part: required properties, a proposed product, an alternative |
 | [docs/assumptions.md](assumptions.md) | Assumptions and open items for the engineer |
 | [docs/review.md](review.md) | Independent reviews and what was done about each finding |
 | [docs/open_questions.md](open_questions.md) | Everything not yet settled, by who has to answer; answers are recorded there |

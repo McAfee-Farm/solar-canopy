@@ -101,7 +101,7 @@ crimp die for that size; check the tool kit. The connector gland takes cable up 
 - Wire each string through one pole in the positive and one in the negative; in that configuration the switch is rated
   32 A at 600 V DC. Terminal torque 1.7 to 1.8 N m. The manual lists 8 AWG for flexible conductors; use ferrules if the wire is
   fine-stranded, here and at the inverter (the inverter manual asks for them; strip 13 to 17 mm).
-- Surge protectors (recommended): one 600 V DC Type 2 device per string in the pull box, and again at the building entry.
+- Surge protectors (recommended): one UL 1449 listed 600 V DC photovoltaic device per string at the pull box, and again at the building entry.
 - The conduit leaves the bottom of the pull box. The west canopy's conduit crosses the lane at 24 in cover to join the east
   canopy's in one trench.
 
@@ -127,7 +127,7 @@ Ways to comply, to be agreed with the inspector in writing:
 
 | Option | What it takes | Comment |
 |---|---|---|
-| A. Module-level receivers | A receiver on each of the 40 panels, rated for at least 18 A short-circuit current (the 15 A version is too small for these panels); the built-in transmitters and the emergency-stop button do the rest | Works with what is installed and is the least open to argument. Budgeted in the bill of materials as an allowance. Ask EG4 which receivers they approve, whether the 220 m round trip is within the signal's range, and whether two transmitters may share a trench |
+| A. Module-level receivers | A receiver on each of the 40 panels, rated for at least 21.9 A short-circuit current (the maximum circuit current; the 15 A and 20 A versions are too small for these panels); the built-in transmitters and the emergency-stop button do the rest | Works with what is installed and is the least open to argument. Budgeted in the bill of materials as an allowance. Ask EG4 which receivers they approve, whether the 220 m round trip is within the signal's range, and whether two transmitters may share a trench |
 | B. Shutdown contactor at the canopies | A listed string-level rapid-shutdown switch in each pull box, held closed by a control circuit from the building | Fewer parts on the roof; needs a control cable (the two-conduit trench has room) and a listed device rated 600 V DC and 22 A |
 | C. End the PV circuits outside the building | Listed DC disconnects on the outside wall at the point of entry, with the inverters directly inside | Some inspectors accept this for ground-mounted arrays; others do not, since the conductors past the disconnect are still on or in the building. Only with written agreement |
 

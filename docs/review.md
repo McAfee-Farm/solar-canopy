@@ -73,6 +73,7 @@ bolts (which would have split the post); a steel strap crosses each beam butt jo
 birdsmouth heel, not the blocking; each east-west brace foot block has its own bolts; the calculation has a splitting row for
 every joint that loads a member across the grain, and rows for twist in the beam and at the post base; sway is reported with
 bolt-hole slip; the pier step, the lumber plan and the way marks are set on the posts were rewritten.
+| Round 7, sourcing guide and the changes made with it | 3 major, 13 minor, 4 notes | No blocker. All 20 addressed: a lag-screw relaxation reversed, corrosion limits written into the screw and post entries, the bill and the guide brought into agreement. The corrections were checked by the author, not reviewed again |
 
 What the third round changed: six screws in two lines at each post top, every pair 3 in apart, in place of a seven-screw
 pattern that broke the maker's spacing rule in the rafter; eight rated screws through the beam plies at each beam end of a butt
@@ -439,6 +440,44 @@ strength of the temporary bracing.
 The guide's corrections change no member, joint or load path. They were checked by the author against the same tables the
 reviewer used, by the tests, and by looking at the corrected pictures; they have not been reviewed again.
 
+## Round 7: sourcing guide and the changes made with it
+
+One reviewer (2026-12-29), given the bill of materials, `docs/sourcing.md`, `bom/sourcing.csv`, `design/sourcing.toml`, the
+changed documents and guide pictures and the folder `references/`; not the author's research notes or conclusions. Verdict:
+**no blocker; three major, thirteen minor, four notes.** Checked and found correct: the gauge, size, fastener count and
+finish of the MPB88Z, MSTA36Z, H10AZ and SDS25412 against their code reports; the IronRidge torques, clamp ranges and part
+numbers against the maker's catalogue and cut sheets; the Simpson, FastenMaster, Staubli and Tigo part numbers; the
+grounding clamps and the surge protector against their data sheets; the bill's arithmetic; the 1-1/4 in guard conduit; that
+no instruction for the old 4-1/2 in wood screw, the stopper sleeve or the 1 in guard conduit remains. Not checked: pages
+that refused the reviewer (Portland Bolt, both MPB88Z sellers, the Heyco catalogue), about a dozen linked seller pages, the
+AWPA retention figures, the products marked "not verified" one by one, and most prices.
+
+| ID | Severity | Finding | What was done |
+|---|---|---|---|
+| R7-1 | Major | The lag-screw entry accepted 2-1/2 in of thread; the L-foot rating and the calculation are for 3 in | The author's relaxation was wrong and is reversed: 3 in of thread is a must-have, and a lag with less is under "do not accept" |
+| R7-2 | Major | The rated screws at the post tops go into UC4B posts with no corrosion warning; the post entry accepted ACQ at 0.60 pcf, above the limit of the screw's code report | Screw entry carries the limit (ESR-2236 section 4.2: ACQ-D to 0.40 pcf); the post entry asks for a copper azole treatment and excludes ACQ; the question to Simpson is M-8 |
+| R7-3 | Major | The guide said the post base's screws are not made in stainless; the 3 in screw is (SDS25300SS) | Corrected in the guide and in M-8: the base is not listed in stainless, its 3 in screw exists in stainless, the 4-1/2 in screw does not; whether the stainless screw may be used in the base is a question for Simpson |
+| R7-4 | Minor | "No rated value is claimed" for the 4 in wood screws hides that the beam and block rows read the screwed plies as one piece; the shorter screw holds the third block ply by 1 in | The entry's reason now names that reliance; `docs/assumptions.md` gives the 1 in hold and the ratios with the plies acting alone |
+| R7-5 | Minor | The bill said 1 % copper for the preservative, the guide 2 % | 2 % (AWPA M4) in both |
+| R7-6 | Minor | `electrical.md` asked for receivers of "at least 18 A", the guide for the maximum circuit current | One figure, computed, in both |
+| R7-7 | Minor | A 2x4 form makes a 3-1/2 in pad and costs 1/2 in of cover on the bar tops | Form 3 in deep, in the guide entry and in build step 3 |
+| R7-8 | Minor | Casting the pads was in no step and its concrete in no row | Bagged-concrete row in the bill; step 3 says to cast the pads a week ahead. The bollards' footing concrete stays in the bollard entry's text, not in the bill |
+| R7-9 | Minor | The bolt entry gave exact counts without saying that spares are extra | Entry repeats the instruction to order two spare of each length |
+| R7-10 | Minor | The bill asked for detectable warning tape; the proposed product was not | A detectable tape is proposed; the non-detectable alternative is dropped |
+| R7-11 | Minor | The splice was described as coming with its own screws; it has none | Description corrected |
+| R7-12 | Minor | The proposed pad strip is mostly SBR, which the entry itself rejects | Pads are cut on site from EPDM roofing membrane; no SBR product is proposed |
+| R7-13 | Minor | The wire-clip range came from the more generous of two figures by the same maker | Entry says the maker's figures differ and to try one clip on the owned wire first |
+| R7-14 | Minor | The second stop contact was "any product" with no listing or rating asked for | "Only an equal", with a listing and the rating of the inverter's shutdown circuit as must-haves; M-9 asks EG4 |
+| R7-15 | Minor | Leftover "Type 2" wording for the surge protector in `electrical.md` | Uses the bill's wording |
+| R7-16 | Minor | The pad had no number on the step-4 picture | Labelled |
+| R7-17 | Note | Step 9 still said to file off a screw point; a 4 in screw cannot show | Reworded as a check that the right screw was used |
+| R7-18 | Note | A Cantex part number was not the one in the maker's catalogue | A53BE12 and A53BC12 |
+| R7-19 | Note | "16 ea" of end caps sold as pairs can be read as 16 pairs | Entry and bill say caps, and how many pairs that is |
+| R7-20 | Note | Two category headings appeared twice | Entries are grouped by category before printing |
+
+The corrections above were made after the review and checked by the author (regeneration, the tests, the pictures of steps
+3 and 4 looked at). They have not been before a reviewer.
+
 ## Changes made by the author outside a review finding
 
 - **Seventh screw at the post tops: withdrawn.** With six screws the joint passes only if the screws are given the 0.7
@@ -450,6 +489,15 @@ reviewer used, by the tests, and by looking at the corrected pictures; they have
 - **Screw to beam-bolt clearance on the north posts.** A fit test written for the screws found the lowest screw 0.85 in above
   the upper beam bolt. Beam bolt spacing went from 5 to 4-3/4 in and the screw pattern up 1/8 in: now 1.1 in.
 - **Reproducible drawings.** The DXF files differed from run to run (one section was written in random order). Fixed, with a test.
+- **Sourcing research (before round 7).** Looking up real products changed the design's bill in these places; round 7
+  reviewed them. The laminating screw became one 4 in structural wood screw for the plies, blocks and blocking (the
+  4-1/2 in size first listed is not made). The retail paver under each rebar cage became a site-cast 16 x 16 x 3 in pad
+  (retail pavers are 2 in). The conduit guard at the posts went from 1 in to 1-1/4 in Schedule 80 (four wires overfill
+  1 in). The end clamp is the current IronRidge part, without stopper sleeves (discontinued). The 8x8 posts are specified
+  surfaced to 7-1/2 in, which is what the post base takes. Prices were corrected to the pages read, and the estimate rose
+  from about $37,800 to about $43,000.
+- **L-foot lag thread: relaxed, then withdrawn.** While writing the guide the author accepted a lag with 2-1/2 in of
+  thread, on a withdrawal figure of the author's own. The maker's rating is for 3 in (R7-1). Reversed.
 
 ## Open items
 

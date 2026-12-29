@@ -1,0 +1,1915 @@
+# Sourcing data: what each bought part must be, a proposed product and an alternative.
+# Input for canopy/sourcing.py, which joins it to the bill of materials. Written by hand from makers' and
+# sellers' pages. "checked" is the date the page was read. No prices here.
+
+[parts.lumber_kdat]
+title = "Treated, re-dried southern pine lumber (2x and 4x6)"
+must = [
+  "Southern pine No.2 or better (No.1 is fine), grade-stamped by an accredited agency such as SPIB or TP",
+  "End tag: AWPA UC4A, with retention CA-C, MCA or MCA-C 0.15 pcf, CA-B 0.21 pcf, or ACQ 0.40 pcf",
+  "Kiln-dried after treatment (KDAT mark) or otherwise 19 percent moisture or less when drilled: meter it",
+  "Dry dressed size: 2x8, 2x10, 2x12 are 1-1/2 in by 7-1/4, 9-1/4, 11-1/4 in; 4x6 is 3-1/2 x 5-1/2 in",
+  "Straight, no twist: reject crook over about 1/4 in in 12 ft on beam plies and rafters",
+]
+why = "The bolt capacities hold only for lumber at 19 percent moisture or less, and the design calls for UC4A on everything but the posts."
+avoid = [
+  "Wet treated lumber from the store rack that has not been re-dried",
+  "UC3B above-ground treatment",
+  "KD or KD19 that means dried before treatment only: the tag must say KDAT or re-dried after treatment",
+  "No.3, standard and better, unstamped, SPF or hem-fir lumber; appearance-grade trim lines",
+  "4x4 or 6x6 in place of 4x6, two 2x6 fastened together, or landscape timbers",
+]
+substitution = "equal_only"
+substitution_note = "Bolt capacities assume dry lumber (19 percent or less). Species stays southern pine; grade may go up; UC4B may replace UC4A."
+[parts.lumber_kdat.proposed]
+maker = "local lumber yard"
+where = "contractor lumber yard that buys from a treater with kilns"
+url = "https://www.culpeperwood.com/products2/dimensional-lumber/"
+verified = "not_applicable"
+note = "Ask for: No.2 or better southern yellow pine, S4S, pressure treated to AWPA UC4A, kiln-dried after treatment to 19 percent maximum, grade-stamped and end-tagged. Get a written quote with lead time before buying anything else, and ask which preservative and retention. Lengths are 8, 10, 12 and 14 ft; not every dealer lists 14 ft, so those may have to be bought as 16 ft. KDAT 4x6 is a special order that may be refused: decide early between a custom re-dry and buying months ahead, stickering under cover and metering. The linked treater lists KDAT as an upgrade without saying which sizes."
+[parts.lumber_kdat.alternative]
+maker = "Capitol City Lumber"
+model = "2x12 GC KDAT treated lumber, No.1, re-dried to 19 percent"
+where = "regional lumber dealer"
+url = "https://www.capitolcitylumber.com/product/2x12-gc-kdat-treated-lumber/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "2x12 only, listed in 10, 12 and 16 ft (no 14 ft). Price by quote."
+
+[parts.lumber_post]
+title = "Treated 8x8 post timbers"
+must = [
+  "Southern pine graded as a timber, stamped No.2 or better (SPIB or TP)",
+  "Surfaced four sides to 7-1/2 x 7-1/2 in: the post base opening is 7-9/16 in; measure each foot at the yard",
+  "AWPA UC4B on the end tag, copper azole or micronized copper azole (CA-C, MCA, MCA-C) at 0.31 pcf; ask the yard which preservative before ordering",
+  "One solid sawn piece, straight: bow under about 1/2 in in 14 ft, no twist, no large end splits",
+  "10 ft lengths for south posts and 14 ft lengths for north posts",
+]
+why = "The post base is a closed steel sleeve made for a 7-1/2 in post, the post check uses No.2 timber values, and posts are UC4B."
+avoid = [
+  "Rough-sawn 8x8, including big-box rough-sawn treated timbers: it will not enter the sleeve as it comes",
+  "Ponderosa pine, mixed species or timbers with no grade stamp",
+  "UC4A, ground contact only or above-ground treatment",
+  "Laminated, glued or nailed-up posts; landscape timbers",
+  "Posts dressed to 7-1/4 in: loose in the sleeve",
+  "ACQ-treated posts unless Simpson approves in writing: the SDS screw coating is recognized only to 0.40 pcf ACQ (ESR-2236 section 4.2)",
+]
+substitution = "equal_only"
+substitution_note = "The post check and base fit fix species and section; No.1 or Dense may replace No.2, at UC4B retention."
+[parts.lumber_post.proposed]
+maker = "local lumber yard"
+where = "contractor lumber yard or post-frame supplier ordering from a treater"
+url = "https://www.culpeperwood.com/products2/dimensional-lumber/"
+verified = "not_applicable"
+note = "Ask for: No.2 or better southern yellow pine 8x8, S4S (dressed 7-1/2 x 7-1/2 in), graded as timbers and stamped, treated to AWPA UC4B with a tag on each piece; state preservative and retention in writing. Order one or two extra to allow for rejects."
+[parts.lumber_post.alternative]
+maker = "a second lumber yard or post-frame supplier"
+where = "any dealer that can supply the same stamp, size and tag"
+verified = "not_applicable"
+note = "Same words as above. Get a quote from two yards."
+
+[parts.hex_bolt]
+title = "Galvanized hex bolts, 3/4 in"
+must = [
+  "ASTM A307 Grade A, 3/4 in (3/4-10), hex head, length measured under the head",
+  "Hot-dip galvanized (ASTM F2329 or A153 Class C)",
+  "Thread no longer than 2 in on the 10 in and longer bolts (1-3/4 in on the 5-1/2 in)",
+  "Stock long bolts usually have 6 in of thread: order these made with a 2 in thread and get it in writing",
+  "Head marked 307A with the maker's mark; bought with matching galvanized nuts",
+]
+why = "The bolt checks use the full 3/4 in plain shank in bearing, with the thread outside the shear planes."
+avoid = [
+  "Stock long bolts with 6 in of thread",
+  "Fully threaded tap bolts, and threaded rod with nuts",
+  "Zinc-plated or electro-galvanized bolts",
+  "Carriage bolts and timber bolts",
+]
+substitution = "equal_only"
+substitution_note = "Bolt capacity assumes the plain shank fills the timber: any maker's A307 Grade A (or F1554 Gr 36) with that shank."
+[parts.hex_bolt.proposed]
+maker = "Portland Bolt"
+model = "5-1/2 in: stock no. 10504; 10, 14, 16 and 18 in: made to order with 2 in thread"
+where = "industrial supplier or bolt manufacturer"
+url = "https://www.portlandbolt.com/products/bolts/hex/"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Ask for a mill or test certificate. Confirm 1-3/4 in thread on the 5-1/2 in bolt. Stock numbers listed for the longer lengths are normally 6 in thread bolts: do not order by those unless the seller confirms 2 in or less. The 10 in may be available from stock with a 2 in thread: ask. Allow lead time. Order two spare bolts of each length on top of these counts: they are made to order and a shortfall costs weeks."
+[parts.hex_bolt.alternative]
+maker = "The Industrial Depot"
+model = "3/4-10 x 5-1/2 PT hex bolt, A307 Grade A, hot-dip galvanized"
+where = "industrial supplier, online"
+url = "https://theindustrialdepot.com/a307-galvanized-hex-bolts/10502-3-4-10-x-5-1-2-hex-bolt-a307-galv.html"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Covers the 5-1/2 in bolt only; ask for the thread length. For the longer bolts no acceptable stock item was found: use a second bolt maker that cuts thread to order."
+
+[parts.hex_nut]
+title = "Galvanized hex nuts, 3/4 in"
+must = [
+  "ASTM A563 Grade A (or DH), 3/4-10, heavy hex or finished hex",
+  "Hot-dip galvanized and tapped oversize after galvanizing",
+  "Bought from the bolt supplier and trial-fitted on a bolt",
+]
+why = "A galvanized bolt only accepts a nut tapped oversize for the zinc, and the nut must still tighten after the posts shrink."
+avoid = [
+  "Zinc-plated nuts, or plain nuts on galvanized bolts",
+  "Nylon-insert lock nuts",
+  "Stainless nuts on galvanized bolts",
+]
+substitution = "free"
+[parts.hex_nut.proposed]
+maker = "Portland Bolt"
+model = "stock no. 11734, 3/4 in heavy hex nut, A563 Grade A, galvanized"
+where = "industrial supplier"
+url = "https://www.portlandbolt.com/products/nuts/heavy-hex-nut/"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Heavy hex is 1-1/4 in across the flats; finished hex is 1-1/8 in: bring the matching wrench."
+[parts.hex_nut.alternative]
+maker = "Fastenal"
+model = "SKU 38208, 3/4-10 hot-dip galvanized A563 Grade DH heavy hex nut"
+where = "industrial supplier with branches in Ohio"
+verified = "not_verified"
+note = "Seen in a search listing only: confirm the grade, finish and SKU at the branch."
+
+[parts.round_washer]
+title = "Round washers, 2 in outside diameter"
+must = [
+  "Flat washer for a 3/4 in bolt, USS wide pattern (ASTM F844 or ASME B18.21.1 Type A)",
+  "13/16 in hole, 2 in outside diameter, about 0.15 in thick",
+  "Hot-dip galvanized",
+]
+why = "The washer spreads bolt tension on the timber, and the stack under the nut sets where the thread ends."
+avoid = [
+  "SAE-pattern washers (too small)",
+  "Zinc-plated washers",
+  "Thin fender washers",
+  "Hardened F436 washers: smaller outside diameter than the 2 in assumed",
+]
+substitution = "free"
+[parts.round_washer.proposed]
+maker = "Allied Bolt"
+model = "WUSSG012-000STHG, 3/4 flat washer, hot galvanized, 50 per box"
+where = "industrial supplier, online"
+url = "https://www.alliedbolt.com/34flwahotga.html"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "The page does not state the outside diameter: confirm 2 in (USS) before ordering."
+[parts.round_washer.alternative]
+maker = "Bolt Depot"
+model = "product 2992, USS flat washer, hot-dip galvanized, 3/4 in"
+where = "industrial supplier, online"
+verified = "not_verified"
+note = "From a search listing: confirm 2 in outside diameter and 13/16 in hole."
+
+[parts.plate_washer]
+title = "Square plate washers, 3 x 3 x 1/4 in"
+must = [
+  "Flat square steel plate, 3 x 3 in, 1/4 in thick (ASTM A36 or equal)",
+  "13/16 in round center hole, not slotted",
+  "Hot-dip galvanized",
+]
+why = "The beam-to-post and long brace bolts bear across the grain, and this plate gives the bearing area the checks assume."
+avoid = [
+  "Curved pole-line square washers",
+  "Slotted anchor-bolt plate washers",
+  "Malleable or ogee washers",
+  "Zinc-plated or painted plates, or plates 3/16 in or thinner",
+]
+substitution = "free"
+[parts.plate_washer.proposed]
+maker = "Allied Bolt"
+model = "3/4 in square washer, hot galvanized, 13/16 ID x 3 x 3 x 1/4 in"
+where = "industrial supplier, online"
+url = "https://www.alliedbolt.com/3sqwahotga1i.html"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "A local steel fabricator can also cut and galvanize these."
+[parts.plate_washer.alternative]
+maker = "Dock Builders Supply"
+model = "W-3334, 3 x 3 x 1/4 in square flat plate washer, galvanized"
+where = "marine or industrial supplier, online"
+verified = "not_verified"
+note = "From a search listing: order the flat W-3334, not the curved W-3334C, and confirm the finish is hot-dip."
+
+[parts.sds_screw]
+title = "Structural connector screws for post tops and beam plies"
+must = [
+  "Simpson Strong-Drive SDS 1/4 x 4-1/2 in, model SDS25412 (head stamp S4.5)",
+  "3/8 in hex washer head",
+  "Double-barrier coating; recognized in ESR-2236 section 4.2 for treatments up to ACQ at 0.40 pcf: find out the post treatment first",
+  "Shank 0.239 in diameter, 1-3/4 in long; thread 2-3/4 in",
+  "Code report ICC-ES ESR-2236",
+]
+why = "The post-top and beam-ply checks use this screw's published values, spacing and shank diameter."
+avoid = [
+  "The 3 in SDS screws shipped with the post bases: they belong in the bases",
+  "Strong-Drive SDWS, SDWH, SDWC or SD connector screws",
+  "Lag screws",
+  "Generic 1/4 in structural or ledger screws",
+]
+substitution = "none"
+substitution_note = "The calculation uses the values of code report ESR-2236 for this screw."
+[parts.sds_screw.proposed]
+maker = "Simpson Strong-Tie"
+model = "SDS25412MB (box of 100)"
+where = "connector or fastener distributor"
+url = "https://www.concretefasteners.com/strong-drive-sds-heavy-duty-connector-screw-1-4-x-4-1-2-db-coating-sds25412mb-100-box/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Also sold as SDS25412 (carton of 800) and SDS25412-R10 (10). Do not order until the post treatment is known and Simpson has answered the corrosion question (open questions M-4, M-8). This size is not made in stainless."
+[parts.sds_screw.alternative]
+maker = "Simpson Strong-Tie"
+model = "SDS25412 (carton of 800)"
+where = "industrial supplier"
+url = "https://www.aftfasteners.com/simpson-strong-tie-sds25412-1-4-x-4-1-2-strong-drive-sds-heavy-duty-connector-screw-800-pkg/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Same screw, second seller; minimum order applies."
+
+[parts.strap]
+title = "Beam splice straps"
+must = [
+  "Simpson MSTA36Z: 16 gauge, 36 in long strap tie",
+  "ZMAX (G185) coating: the model number ends in Z",
+  "26 nail holes for 0.148 in nails",
+  "Code report ICC-ES ESR-2105",
+]
+why = "The beam butt-joint check uses the published steel strength and nail pattern of this strap."
+avoid = [
+  "MSTA36 without the Z: not for treated wood outdoors",
+  "LSTA36 (lighter gauge), MSTC or MSTI straps",
+  "Generic perforated strapping",
+]
+substitution = "none"
+substitution_note = "The calculation uses the values of code report ESR-2105 for this strap."
+[parts.strap.proposed]
+maker = "Simpson Strong-Tie"
+model = "MSTA36Z"
+where = "connector distributor or lumber yard"
+url = "https://connectorsonly.com/search.php?search_query=MSTA36Z"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Sold singly. The code report does not cover treated lumber; that question is listed for the engineer."
+[parts.strap.alternative]
+maker = "Simpson Strong-Tie"
+model = "MSTA36Z, box of 50"
+where = "connector distributor"
+url = "https://framingfasteners.com/search.php?search_query=MSTA36Z"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Only a few are needed: a single-piece purchase is better if one is available."
+
+[parts.nail_10d]
+title = "Strap nails"
+must = [
+  "0.148 in diameter x 2-1/2 in long, smooth shank (often sold as 10d x 2-1/2 or N10)",
+  "NOT the 3 in 10d common: ask by diameter and length",
+  "Hot-dip galvanized (ASTM A153 Class D)",
+  "Full round head; ASTM F1667",
+]
+why = "The strap is rated with this nail size, and nails in treated wood must be hot-dip galvanized."
+avoid = [
+  "3 in 10d common nails",
+  "Bright or electro-galvanized nails",
+  "0.131 in nails (8d, N8), and 10d box or sinker nails",
+  "Clipped-head gun nails",
+]
+substitution = "equal_only"
+substitution_note = "The strap rating in ESR-2105 depends on the 0.148 x 2-1/2 in nail size."
+[parts.nail_10d.proposed]
+maker = "Simpson Strong-Tie"
+model = "N10DHDGPT500, Strong-Drive SCN 0.148 x 2-1/2 in HDG, paper-collated, 500 per box"
+where = "connector distributor or lumber yard"
+url = "https://www.buildsite.com/pdf/simpsonstrongtie/Simpson-Strong-Tie-Nails-Product-Data-2249078.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Comes collated: drive with a positive-placement connector nailer, or break apart and hand-drive. No loose hand-drive version in this exact size was found."
+
+[parts.post_base]
+title = "Moment post bases"
+must = [
+  "Simpson MPB88Z for an 8x8 (7-9/16 in inside), 12 gauge",
+  "Z suffix (ZMAX, G185)",
+  "Comes with its own 36 SDS 1/4 x 3 in screws: use those in the base and nowhere else",
+  "Unopened box with the screws present; code report ICC-ES ESR-3050",
+]
+why = "Every post-base check uses the published values and stiffness of this exact part with its supplied screws."
+avoid = [
+  "MPB44Z or MPB66Z (other post sizes)",
+  "ABU88Z, CBSQ88, PBS or CB bases (no moment rating)",
+  "Opened boxes or missing screws: do not make up the count with other screws",
+  "Listings at a small fraction of the usual price",
+]
+substitution = "none"
+substitution_note = "The calculation uses the values of code report ESR-3050 for this base."
+[parts.post_base.proposed]
+maker = "Simpson Strong-Tie"
+model = "MPB88Z"
+where = "connector distributor"
+url = "https://factorydirectsupplyonline.com/collections/best-sellers/products/simpson-mpb88z-8x8-moment-post-base-zmax-finish"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Ask Simpson about corrosion protection with UC4B posts before ordering: their general advice for UC4B is stainless. The base is not made in stainless; its 3 in screw exists in stainless (SDS25300SS): ask Simpson whether that screw may be used in this base against UC4B posts, and what they recommend for the base itself."
+[parts.post_base.alternative]
+maker = "Simpson Strong-Tie"
+model = "MPB88Z"
+where = "tool or connector retailer"
+url = "https://www.toolnut.com/products/simpson-strong-tie-zmax-galvanized-moment-post-base-for-8x8-w-sds-screws-mpb88z"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Was out of stock when checked, orderable in a few days."
+
+[parts.hurricane_tie]
+title = "Hurricane ties"
+must = [
+  "Simpson H10AZ, 18 gauge, ZMAX (G185): model number ends in Z",
+  "For a single 2x rafter (1-1/2 in seat)",
+  "18 holes for 0.148 x 1-1/2 in nails: 9 to the rafter, 9 to the beam",
+  "Code report ICC-ES ESR-2613",
+]
+why = "The rafter uplift check uses the published value of this tie with 9 plus 9 nails."
+avoid = [
+  "H10A without the Z",
+  "H10A-2 (double rafters), H10S, H1 or H2.5A",
+  "Stainless versions without the engineer's agreement",
+]
+substitution = "none"
+substitution_note = "The calculation uses the values of code report ESR-2613 for this tie."
+[parts.hurricane_tie.proposed]
+maker = "Simpson Strong-Tie"
+model = "H10AZ, carton of 50"
+where = "connector distributor"
+url = "https://framingfasteners.com/products/simpson-strong-tie-h10az-hurricane-tie-zmax-50-pk.html"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "One carton leaves only a couple of spares."
+[parts.hurricane_tie.alternative]
+maker = "Simpson Strong-Tie"
+model = "H10AZ, carton of 50 (H10AZ-C50)"
+where = "connector distributor"
+url = "https://connectorsonly.com/h10az-hurricane-tie-ct50-zmax.html"
+verified = "seller_page"
+checked = "2026-12-29"
+
+[parts.connector_nail]
+title = "Hurricane tie nails"
+must = [
+  "0.148 in diameter x 1-1/2 in smooth-shank connector nail (N10 or 10d x 1-1/2)",
+  "Hot-dip galvanized (ASTM A153 Class D)",
+  "Full round head; ASTM F1667",
+]
+why = "The tie is rated with this nail, and nails in treated lumber must be hot-dip galvanized."
+avoid = [
+  "Bright nails or electro-galvanized joist hanger nails",
+  "0.131 x 1-1/2 in (N8) nails",
+  "Roofing nails or deck screws in the tie holes",
+  "Longer nails: they come through a single 2x rafter",
+]
+substitution = "equal_only"
+substitution_note = "The tie rating in ESR-2613 depends on the 0.148 x 1-1/2 in hot-dip galvanized nail."
+[parts.connector_nail.proposed]
+maker = "Simpson Strong-Tie"
+model = "N10D5HDG-R, Strong-Drive SCN 0.148 x 1-1/2 in HDG hand-drive, 600 per pack"
+where = "big-box retail, lumber yard or connector distributor"
+url = "https://www.buildsite.com/pdf/simpsonstrongtie/Simpson-Strong-Tie-Nails-Product-Data-2249078.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "N10DHDG-R is the pack of 120."
+[parts.connector_nail.alternative]
+maker = "Simpson Strong-Tie"
+model = "N10HDGPT500, same nail, paper-collated, 500 per box"
+where = "connector distributor"
+url = "https://www.buildsite.com/pdf/simpsonstrongtie/Simpson-Strong-Tie-Nails-Product-Data-2249078.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "For a positive-placement nailer. Ties beside the braces are hand-nailed."
+
+[parts.nail_16d]
+title = "Toe-nails, 16d common"
+must = [
+  "16d common: 0.162 in diameter x 3-1/2 in, smooth shank, ASTM F1667",
+  "Hot-dip galvanized (ASTM A153 Class D)",
+  "Head about 0.34 in",
+]
+why = "The toe-nail check for roof thrust uses the value of a 0.162 in nail."
+avoid = [
+  "16d sinkers (0.148 in) and 16d box nails (0.135 in)",
+  "0.131 in gun framing nails",
+  "Electro-galvanized or bright nails",
+  "Grip-Rite 16HGBX5, a box-nail look-alike",
+]
+substitution = "equal_only"
+substitution_note = "The check is for a 16d common nail: any ASTM F1667 0.162 x 3-1/2 in hot-dip galvanized nail."
+[parts.nail_16d.proposed]
+maker = "Simpson Strong-Tie"
+model = "16D5HDG-R, Strong-Drive SCN 0.162 x 3-1/2 in HDG, 200 per pack"
+where = "lumber yard or connector distributor"
+url = "https://www.buildsite.com/pdf/simpsonstrongtie/Simpson-Strong-Tie-Nails-Product-Data-2249078.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+[parts.nail_16d.alternative]
+maker = "Grip-Rite"
+model = "16HGC5, 16d 3-1/2 in common nail, hot-dipped galvanized, 5 lb box"
+where = "lumber yard, hardware store or big-box retail"
+url = "https://www.stinehome.com/home-improvement/hardware/nails/all-nails/grip-rite-16d-3-1-2-in.-common-hot-dipped-galvanized-steel-nail-flat-head-5-lb-214-pk/16HD5.html"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "About 214 to 235 nails per box."
+
+[parts.structural_screw]
+title = "Structural wood screws for plies and blocking"
+must = [
+  "4 in long structural wood screw with its own code report, shank about 0.19 in or more",
+  "Coating recognized in that report for treated wood outdoors",
+  "Self-drilling point, no pre-drilling needed in southern pine",
+  "Washer or flat bearing head preferred; six-lobe or hex drive",
+]
+why = "These screws hold the plies and blocks together so that the beam and the blocks act as one piece, which the beam stability check assumes (open question E-6); no fastener value is claimed for them, but they must not corrode."
+avoid = [
+  "SDWS22412DB (4-1/2 in), still in older lists: not a catalogued Simpson part",
+  "5 in screws: the point comes through a 4-1/2 in beam",
+  "SDWS interior grade (no DB suffix), SDWS Framing screws and deck screws",
+  "Interior-only ply screws such as the SDW series, unless the coating is confirmed",
+]
+substitution = "free"
+[parts.structural_screw.proposed]
+maker = "Simpson Strong-Tie"
+model = "SDWS22400DB, 0.220 x 4 in"
+where = "big-box retail, lumber yard or connector distributor"
+url = "https://supplyhog.nyc3.cdn.digitaloceanspaces.com/orgill/docs/Simpson_Strong_Tie_103682315_Specification_Sheet.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Packs: -R12, -R50, MB (250), bulk (600). The coating is recognized up to UC4A: keep these screws out of the posts. In the post blocks a 4 in screw reaches 1 in into the back ply: the through bolts are what tie that ply."
+[parts.structural_screw.alternative]
+maker = "FastenMaster"
+model = "TimberLOK TLOK04, 4 in"
+where = "big-box retail or lumber yard"
+url = "https://www.fastenmaster.com/products/timberlok"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Lighter screw: shank 0.189 in against 0.22 in. Code report ESR-1078. Its hex head stands proud."
+
+[parts.preservative]
+title = "Copper naphthenate preservative for cuts and holes"
+must = [
+  "Copper naphthenate in oil, at least 2 percent copper as metal (AWPA M4), ready to use",
+  "Label states AWPA M4, or use on end cuts and holes in pressure-treated wood",
+  "Brush-on, 1 gal cans",
+]
+why = "Every cut end, dap, birdsmouth and bored hole exposes wood the pressure treatment did not reach."
+avoid = [
+  "Products under 2 percent copper as metal",
+  "Clear zinc naphthenate unless labeled to AWPA M4",
+  "End sealers with no preservative",
+  "Thinning it, or letting it pool on galvanized hardware or in the post base",
+]
+substitution = "equal_only"
+substitution_note = "Field treatment must meet AWPA M4: 2 percent copper naphthenate, or oxine copper at its M4 strength."
+[parts.preservative.proposed]
+maker = "Copper Care Wood Preservatives"
+model = "Tenino Copper Naphthenate, 1 gal"
+where = "lumber yard, hardware store or online"
+url = "https://coppercare.com/preservatives/copper-naphthenates/tenino"
+verified = "maker_page"
+checked = "2026-12-29"
+[parts.preservative.alternative]
+maker = "Green Products Co."
+model = "Copper-Green Brown Wood Preservative, 1 gal"
+where = "big-box retail"
+verified = "not_verified"
+note = "Copper content not confirmed. Read the label: accept only if it states 2 percent copper as metal or AWPA M4."
+
+[parts.flashing_tape]
+title = "Butyl flashing tape"
+must = [
+  "Butyl rubber adhesive (not asphalt, not acrylic), seals around fasteners",
+  "6 in wide, 50 ft roll, UV-tolerant facing",
+  "Stated compatible with treated lumber",
+]
+why = "Keeps water out of ply joints, bolt holes and end grain on the level tops."
+avoid = [
+  "Asphalt-based window or deck flashing tapes",
+  "Acrylic-adhesive deck tapes",
+  "Tapes narrower than the member without a lap",
+  "Foil-faced HVAC or roof repair tapes",
+]
+substitution = "equal_only"
+substitution_note = "Must be a butyl-adhesive joist or beam tape covering the same width, lapped if narrower."
+[parts.flashing_tape.proposed]
+maker = "Imus Seal"
+model = "Butyl Joist Tape, 6 in x 50 ft"
+where = "online"
+verified = "not_verified"
+note = "Confirm size and butyl adhesive. A 7-1/2 in post top needs two lapped strips."
+[parts.flashing_tape.alternative]
+maker = "Trex"
+model = "Trex Protect butyl tape, 3-1/8 in or 11 in x 50 ft"
+where = "big-box retail or decking dealer"
+verified = "not_verified"
+note = "No 6 in width: lap two 3-1/8 in strips on a 4-1/2 in beam, or slit the 11 in roll."
+
+[parts.isolation_pad]
+title = "Rubber pads under the L-feet"
+must = [
+  "EPDM or butyl rubber, about 60A hardness, 1/16 to 1/8 in thick",
+  "At least 2 x 4 in, covering the whole L-foot so no aluminum touches the wood",
+  "UV and ozone resistant, no metal or foil layer",
+]
+why = "Copper in the treated rafter corrodes aluminum when wet, and the pad is the barrier."
+avoid = [
+  "Neoprene or SBR sold as rubber without the EPDM name",
+  "Cork-rubber or foam weatherstrip",
+  "Asphalt pads",
+  "EPDM and SBR blend strips sold as EPDM: check the compound",
+]
+substitution = "free"
+[parts.isolation_pad.proposed]
+maker = "cut on site"
+verified = "not_applicable"
+note = "Cut 2 x 4 in pads from 60 mil EPDM roofing membrane (any roofing supplier) or use two layers of the butyl flashing tape already on the bill"
+
+[parts.sealant]
+title = "Polyurethane sealant"
+must = [
+  "One-part, non-sag polyurethane, ASTM C920 Type S, Grade NS, Class 25 or higher",
+  "For exterior use on wood and metal",
+  "10 oz (10.1 fl oz) cartridge, in date",
+]
+why = "Fills each L-foot lag hole so water cannot follow the lag into the rafter."
+avoid = [
+  "Acrylic latex or siliconized caulk",
+  "Plain silicone",
+  "Construction adhesive",
+  "Out-of-date cartridges",
+]
+substitution = "equal_only"
+substitution_note = "Needs ASTM C920 Type S, Grade NS, Class 25 or higher, or the sealant the racking maker's manual names."
+[parts.sealant.proposed]
+maker = "Sika"
+model = "Sikaflex-1A, 10.1 fl oz"
+where = "construction or industrial supplier"
+url = "https://usa.sika.com/en/construction-products/department-of-transportationdot/maine/polyurethane-basedsealantsmeetingastmc-920/sikaflex-1a.html"
+verified = "maker_page"
+checked = "2026-12-29"
+[parts.sealant.alternative]
+maker = "Sika"
+model = "Sikaflex Construction Sealant, 10.1 fl oz"
+where = "big-box retail"
+verified = "not_verified"
+note = "Check the cartridge for ASTM C920 Type S, Grade NS."
+
+[parts.concrete]
+title = "Ready-mix concrete for the piers"
+must = [
+  "At least 3,000 psi at 28 days (the design strength)",
+  "Exterior freeze-thaw mix, air-entrained 5 to 7 percent",
+  "3/4 in aggregate (No. 57 or No. 67 stone)",
+  "Slump 4 to 5 in at the truck, with no water added on site",
+  "Delivery ticket showing mix, strength, air and batch time",
+]
+why = "The pier tops are exposed to freezing and thawing, and the concrete must flow round the cage and be vibrated."
+avoid = [
+  "Interior or footer mix with no air entrainment",
+  "Calcium chloride accelerator (corrodes the galvanized base and rebar)",
+  "Water added at the site",
+  "Fast-setting bagged post mix",
+]
+substitution = "free"
+[parts.concrete.proposed]
+maker = "local ready-mix plant"
+where = "local ready-mix plant"
+verified = "not_applicable"
+note = "Ask for: exterior air-entrained concrete, 3/4 in stone, 5 to 7 percent air, 4 to 5 in slump, chute discharge, for drilled piers with rebar cages. Many plants supply 4,000 to 4,500 psi for exterior freeze-thaw work: take it; the durability class is a question for the engineer. Ask about short-load and waiting-time fees: allow about 10 minutes a pier, and check the truck can reach every hole or order a pump or buggy."
+[parts.concrete.alternative]
+maker = "a second ready-mix plant"
+where = "local ready-mix plant"
+verified = "not_applicable"
+note = "Bagged concrete is not a realistic substitute for this quantity."
+
+[parts.form_tube]
+title = "Cardboard form tubes, 30 in"
+must = [
+  "30 in inside diameter, 12 ft long, to be cut on site into three 42 in pieces",
+  "Heavy-wall commercial or rain-resistant column form, not a light builder's tube",
+  "All tubes a true 30 in: nested shipments can differ slightly",
+  "Stored dry, round and off the ground",
+]
+why = "The tube forms the top 42 in of each pier, 6 in above grade, and must stay round with a level top."
+avoid = [
+  "Small retail builder's tube (not made in 30 in)",
+  "Tubes that have been rained on or crushed out of round",
+  "Plastic culvert or drain pipe as a form, unless the engineer agrees",
+]
+substitution = "equal_only"
+substitution_note = "Any maker's 30 in inside diameter fiber column form rated for at least a 4 ft pour; diameter may not shrink."
+[parts.form_tube.proposed]
+maker = "Sonoco"
+model = "Sonotube Commercial concrete form, 30 in x 12 ft (10002799-12)"
+where = "concrete-supply distributor or masonry yard"
+url = "https://www.sonoco.com/na/products/industrial-paper-packaging/tubes-cores/sonotube-concrete-forms/commercial"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "A 30 in x 12 ft tube weighs about 90 lb and needs a trailer. 4 ft tubes also exist if 12 ft cannot be hauled."
+[parts.form_tube.alternative]
+maker = "Sonoco"
+model = "Sonotube RainGuard, 30 in x 12 ft (10002798)"
+where = "Menards, special order or yard pick-up"
+url = "https://www.menards.com/main/building-materials/concrete-cement-masonry/concrete-forms/sonotube-12-rainguard-reg-concrete-form/10002798/p-1642874286301669-c-5653.htm"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Confirm the rated pour height for the 30 in size with the seller."
+
+[parts.rebar]
+title = "Vertical rebar, #4 Grade 60"
+must = [
+  "ASTM A615 Grade 60 deformed bar, #4 (1/2 in), with a 60 or grade-line mark",
+  "Cut to 61-1/2 in with square ends",
+  "Plain black bar; light surface rust is fine, loose flaky rust, oil or mud is not",
+]
+why = "The post-base ratings depend on #4 verticals in the reinforced top of the pier, and the design runs them full depth."
+avoid = [
+  "Grade 40 bar, or bar with no grade line",
+  "#3, smooth round or fiberglass bar for the verticals",
+  "Epoxy-coated bar",
+  "Torch heating to bend or cut",
+]
+substitution = "equal_only"
+substitution_note = "The cage detail assumes Grade 60: ASTM A706 Grade 60 is equal; Grade 80 needs the engineer."
+[parts.rebar.proposed]
+maker = "local rebar fabricator or steel supplier"
+where = "rebar fabricator or concrete-supply yard"
+verified = "not_applicable"
+note = "Give one bar list for verticals and ties: #4 Grade 60 straight bars 61-1/2 in, and the #3 closed ties. Ask for the mill certificate if the inspector wants it. A 20 ft bar yields only three verticals, so buy by the bar or have them cut to length."
+[parts.rebar.alternative]
+maker = "Home Depot or Lowe's"
+model = "1/2 in x 20 ft #4 rebar"
+where = "big-box retail"
+verified = "not_verified"
+note = "A 20 ft bar yields three verticals. Check the bar is marked Grade 60: some retail bar is unbranded."
+
+[parts.rebar_tie]
+title = "Square rebar ties, #3"
+must = [
+  "ASTM A615 Grade 60 deformed #3 (3/8 in) bar",
+  "Closed square 14 x 14 in out-to-out, both ends hooked 135 degrees with at least 3 in extension",
+  "Bent cold on a bender, inside bend diameter at least 1-1/2 in",
+  "All the same size within 1/2 in: make one, try it round the #4 bars and under a post base first",
+]
+why = "The ties hold the eight verticals in a 14 in square under the post base."
+avoid = [
+  "90 degree hooks or plain lapped ends",
+  "Pre-made footing stirrups of another size",
+  "Grade 40 bar",
+]
+substitution = "equal_only"
+substitution_note = "The cage detail fixes bar size, grade and hooks: ASTM A706 Grade 60 is equal; #4 ties change the fit."
+[parts.rebar_tie.proposed]
+maker = "local rebar fabricator"
+model = "#3 Grade 60 closed tie, 14 x 14 in, 135 degree hooks"
+where = "rebar fabricator or concrete-supply yard with a bending table"
+verified = "not_applicable"
+note = "Ask them to bend one sample first. No off-the-shelf retail tie of this size was found."
+[parts.rebar_tie.alternative]
+maker = "Home Depot or Lowe's, with a rented or bought bender"
+model = "3/8 in x 20 ft #3 Grade 60 rebar, bent on site"
+where = "big-box retail and tool rental"
+verified = "not_verified"
+note = "About 6 ft of bar per tie, three per 20 ft bar. Bending them all by hand is about a day's work."
+
+[parts.tie_wire]
+title = "Rebar tie wire"
+must = [
+  "16 or 16-1/2 gauge black annealed steel tie wire",
+  "Soft enough to twist without snapping",
+  "Enough to double the wire where it carries a hanging cage",
+]
+why = "Every bar crossing is tied so the cage keeps its shape while it is lowered and hung."
+avoid = [
+  "Galvanized fence or baling wire",
+  "18 gauge or lighter craft wire",
+  "Plastic zip ties as the only tie on a cage that will be lifted",
+]
+substitution = "free"
+[parts.tie_wire.proposed]
+maker = "any maker"
+model = "16 gauge black annealed rebar tie wire, 3.5 lb roll"
+where = "big-box, farm store or concrete-supply yard"
+verified = "not_verified"
+note = "A 3.5 lb roll is about 330 ft. By estimate two rolls may run short: have spare rolls."
+[parts.tie_wire.alternative]
+maker = "Grip-Rite"
+model = "16 gauge pre-cut loop ties with a twister tool"
+where = "big-box retail"
+verified = "not_verified"
+note = "Faster for the crossings; roll wire is still needed to hang the cages."
+
+[parts.cage_support]
+title = "Concrete pad under each rebar cage"
+must = [
+  "Solid concrete",
+  "At least 16 x 16 in in plan, so all the bars of the cage land on it",
+  "3 in thick",
+  "Flat and unbroken",
+]
+why = "Concrete cast against earth needs 3 in of cover under the steel, and the pad keeps the bar ends off the stone."
+avoid = [
+  "2 in patio stones (the usual 16 x 16 in retail stone)",
+  "Wire chairs standing on stone",
+  "Hollow block",
+  "12 x 12 in pavers, bricks, stones or wood blocks",
+]
+substitution = "equal_only"
+substitution_note = "The 3 in cover fixes it: any solid concrete pad at least 16 in square and 3 in thick."
+[parts.cage_support.proposed]
+maker = "site-cast"
+where = "cast on site"
+verified = "not_applicable"
+note = "Retail 16 x 16 in patio stones are 2 in thick. Cast sixteen pads from bagged concrete a week before the pour, in a form 3 in deep (a 2x4 on edge is 3-1/2 in: rip it down or screed to a 3 in mark). Thicker pads lift the cage and take cover off the bar tops."
+[parts.cage_support.alternative]
+maker = "local precast or masonry yard"
+model = "solid 16 x 16 in pad, 3 in thick"
+where = "block plant or masonry supply yard"
+verified = "not_verified"
+note = "Not confirmed as a stock item: ask the yard."
+
+[parts.gravel]
+title = "Crushed stone"
+must = [
+  "Crushed angular stone, about 3/4 in: ask for No. 57 limestone",
+  "Washed or clean, with no fines",
+  "Nominal No. 57 or No. 67 size, 1/2 to 1 in stone",
+]
+why = "It drains the bottom of each hole and, rodded round the form tube, holds the pier top in place."
+avoid = [
+  "Pea gravel or river rock",
+  "Crusher run or dense-grade stone with fines",
+  "Recycled concrete or slag of unknown grading",
+]
+substitution = "free"
+[parts.gravel.proposed]
+maker = "local quarry or landscape-supply yard"
+where = "quarry or aggregate supplier"
+verified = "not_applicable"
+note = "Ask for washed No. 57 crushed limestone, delivered; 1 yd3 is about 1.4 tons. Ask about minimum load and delivery fee. Have it tipped beside the work on plywood or a tarp."
+[parts.gravel.alternative]
+maker = "big-box retail"
+model = "bagged 3/4 in crushed stone, 0.5 cu ft"
+where = "big-box retail"
+verified = "not_verified"
+note = "Practical only for topping up."
+
+[parts.rail]
+title = "Module mounting rail"
+must = [
+  "IronRidge XR100 profile (not XR10 or XR1000)",
+  "168 in (14 ft) length",
+  "Aluminum, clear (mill) or black anodized",
+  "Same system as the splices, clamps, lug and end caps",
+]
+why = "The span check, splice, clamps and bonding listing are all specific to the XR100 section."
+avoid = [
+  "XR10, XR1000 or Aire rail",
+  "Short shippable cut lengths that add splices",
+  "Storefronts showing very deep discounts",
+]
+substitution = "none"
+substitution_note = "IronRidge system UL 2703 listing and the span check."
+[parts.rail.proposed]
+maker = "IronRidge"
+model = "XR-100-168M"
+where = "solar distributors"
+url = "https://files.ironridge.com/IronRidge_Parts_Catalog.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Sellers may still list it as XR-100-168A; XR-100-168B is black. Ships by freight: get one delivered quote for all racking."
+[parts.rail.alternative]
+maker = "IronRidge"
+model = "XR-100-168A (Soligent SKU 210-1003)"
+where = "Soligent"
+url = "https://connect.soligent.net/IronRidge-XR-Rail-XR-100-168A-168-14-Clear-Rail"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Seller's number for the same clear rail; may have long lead times."
+
+[parts.rail_splice]
+title = "Bonded rail splice"
+must = [
+  "IronRidge BOSS bonded structural splice for XR100",
+  "Internal one-piece splice with bonding spring, no jumper needed",
+  "Part of the UL 2703 listed system",
+]
+why = "The splice carries bending across the rail joint and bonds the rail pieces together."
+avoid = [
+  "XR10 or XR1000 BOSS splices",
+  "Old external splice kits with self-drilling screws",
+  "Third-party splice bars",
+]
+substitution = "none"
+substitution_note = "IronRidge system UL 2703 listing."
+[parts.rail_splice.proposed]
+maker = "IronRidge"
+model = "XR100-BOSS-01-M1"
+where = "solar distributors"
+url = "https://files.ironridge.com/pitched-roof-mounting/resources/cutsheets/IronRidge_Cut_Sheet_XR100_BOSS_Bonded_Structural_Splice.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+[parts.rail_splice.alternative]
+maker = "IronRidge"
+model = "XR100-BOSS-01-M1"
+where = "Northern Arizona Wind & Sun"
+url = "https://www.solar-electric.com/ironridge-xr100-boss-01-m1-bonded-splice.html"
+verified = "seller_page"
+checked = "2026-12-29"
+
+[parts.l_foot]
+title = "L-feet with bonding hardware"
+must = [
+  "IronRidge slotted L-foot, aluminum",
+  "IronRidge 3/8 in T-bolt with serrated bonding flange nut, stainless",
+  "Both part numbers ordered: the hardware is not included with the L-foot",
+  "Base hole for a 5/16 in lag",
+]
+why = "The serrated nut bonds the L-foot to the rail, and IronRidge rates this L-foot for uplift and side load."
+avoid = [
+  "Older hardware numbers ending -02, or FM-LFT-003",
+  "ClickFit L-feet or the flashing-specific LFT-FLSH03 L-foot",
+  "Generic 1/4 in T-bolts or the microinverter kit T-bolt: the rail bolt is 3/8 in",
+]
+substitution = "none"
+substitution_note = "IronRidge system UL 2703 listing and IronRidge's attachment ratings. T-bolt or square bolt is a free choice."
+[parts.l_foot.proposed]
+maker = "IronRidge"
+model = "LFT-03-M1 + BHW-TB-03-A1"
+where = "solar distributors"
+url = "https://ressupply.com/racking-and-mounting/ironridge-lft-03-m1-mill-slotted-l-foot"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Two part numbers, one of each per attachment: L-foot and T-bolt bonding hardware. Torque the rail nut to 300 in-lb."
+[parts.l_foot.alternative]
+maker = "IronRidge"
+model = "LFT-03-M1 + BHW-SQ-03-A1"
+where = "solar distributors"
+url = "https://files.ironridge.com/IronRidge_Parts_Catalog.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Square-bolt hardware that slides in from the rail end. LFT-03-B1 is the black L-foot."
+
+[parts.l_foot_lag]
+title = "Stainless lag screws for the L-feet"
+must = [
+  "5/16 in diameter x 4 in long, hex head",
+  "3 in of thread, measured: the L-foot rating was established with 3 in, and an ordinary 4 in lag has about 2-1/2 in",
+  "18-8 or 316 stainless",
+  "sealing washer or sealant under the head",
+]
+why = "The IronRidge L-foot rating was established with a 5/16 x 4 in lag with 3 in of thread, and stainless resists the copper preservative."
+avoid = [
+  "Zinc-plated or galvanized lags",
+  "Shorter or thinner lags",
+  "Lags with 2-1/2 in of thread or less",
+  "Structural screws of another shank and thread",
+  "Driving stainless lags without the pilot hole: they gall and snap",
+]
+substitution = "equal_only"
+substitution_note = "the IronRidge L-foot rating was established with a 5/16 x 4 in lag with 3 in of thread; a lag with less thread is not covered by the calculation"
+[parts.l_foot_lag.proposed]
+maker = "IronRidge"
+model = "HW-5164-01-M1, sealing washer lag screw, 5/16 x 4 in"
+where = "solar distributors"
+url = "https://files.ironridge.com/IronRidge_Parts_Catalog.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Part number and size are from the maker's catalog. That it is stainless was seen only in search results: confirm before ordering, and confirm with the seller that it has 3 in of thread. Drill a 7/32 in pilot hole."
+[parts.l_foot_lag.alternative]
+maker = "Fastener Superstore"
+model = "item 181105, 5/16 x 4 in lag screw, 18-8 stainless, carton of 50"
+where = "industrial or fastener supplier"
+url = "https://www.fastenersuperstore.com/products/181105/lag-screws"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Accept only if the thread measures 3 in: the page states no thread length and most 4 in lags have 2-1/2 in. Add stainless or EPDM-bonded washers."
+
+[parts.mid_clamp]
+title = "Module mid clamps"
+must = [
+  "IronRidge UFO clamp (30 to 46 mm frames), stainless, clear or black",
+  "Bonding type that bites through the frame anodizing",
+  "Torque 80 in-lb",
+]
+why = "The mid clamp holds the module and bonds its frame to the rail under the system listing."
+avoid = [
+  "Aire or BX system clamps",
+  "Generic universal clamps not listed with XR rail",
+  "Re-using a clamp on the same spot of a frame: shift the module 1/16 in",
+]
+substitution = "none"
+substitution_note = "IronRidge system UL 2703 listing: UFO or IronRidge XR Mid Clamp only."
+[parts.mid_clamp.proposed]
+maker = "IronRidge"
+model = "UFO-CL-01-A1"
+where = "solar distributors"
+url = "https://files.ironridge.com/pitched-roof-mounting/resources/cutsheets/IronRidge_Cut_Sheet_UFO.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "UFO-CL-01-B1 is black."
+[parts.mid_clamp.alternative]
+maker = "IronRidge"
+model = "UFO-CL-01-A1"
+where = "Northern Arizona Wind & Sun"
+url = "https://www.solar-electric.com/ironridge-universal-fastening-object-ufo-cl-01-a1.html"
+verified = "seller_page"
+checked = "2026-12-29"
+
+[parts.end_clamp]
+title = "Module end clamps"
+must = [
+  "IronRidge end clamp for XR rail that fits a 35 mm frame",
+  "Bonding type",
+  "Torque 80 in-lb",
+  "Module edge at least 1 in in from the rail end",
+]
+why = "The end clamp holds and bonds the last module of each row and must match the 35 mm frame."
+avoid = [
+  "Stopper sleeves of another height (30, 32, 38, 40 mm)",
+  "CAMO hidden end clamps unless chosen deliberately",
+]
+substitution = "none"
+substitution_note = "IronRidge system UL 2703 listing."
+[parts.end_clamp.proposed]
+maker = "IronRidge"
+model = "UFO-END-01-A1"
+where = "solar distributors"
+url = "https://www.ironridge.com/component/efo-universal-end-clamp/"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "The EFO end clamp, 30 to 40 mm frames (UFO-END-01-B1 is black). The stopper-sleeve part in older lists is discontinued; this replaces it."
+[parts.end_clamp.alternative]
+maker = "IronRidge"
+model = "UFO-CL-01-A1 + UFO-STP-35MM-M1"
+where = "solar distributor old stock"
+url = "https://www.solar-electric.com/ironridge-ufo-stp-35mm-m1-stopper-sleeve.html"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Discontinued sleeve: only from remaining stock, and each sleeve needs its own UFO clamp."
+
+[parts.ground_lug]
+title = "Grounding lug for the rails"
+must = [
+  "IronRidge rail grounding lug with T-bolt for the XR top slot",
+  "Tin-plated aluminum body with stainless hardware",
+  "Takes one 14 to 4 AWG copper conductor (6 AWG fits)",
+  "Torque: T-bolt nut 80 in-lb, terminal screw 20 in-lb",
+]
+why = "This is where bare copper meets the aluminum rail, and the listed tin-plated lug keeps the two apart."
+avoid = [
+  "XR-LUG-03-A1, superseded number: accept it only as old stock of the same part",
+  "Bare copper or brass lugs on the rail",
+  "Generic lay-in lugs drilled into the rail",
+  "PV-LUG-01-A1 and AE-LUG-01-M1 (other IronRidge systems)",
+]
+substitution = "none"
+substitution_note = "IronRidge system UL 2703 listing."
+[parts.ground_lug.proposed]
+maker = "IronRidge"
+model = "XR-LUG-04-A1"
+where = "solar distributors"
+url = "https://files.ironridge.com/pitched-roof-mounting/resources/cutsheets/IronRidge_Cut_Sheet_Grounding_Lug.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Keep bare copper off the aluminum and zinc-plated steel."
+[parts.ground_lug.alternative]
+maker = "IronRidge"
+model = "XR-LUG-04-A1"
+where = "electrical distributor such as Platt, or solar distributor"
+verified = "not_verified"
+note = "Second seller seen only in search results: confirm stock and part number."
+
+[parts.rail_end_cap]
+title = "Rail end caps"
+must = [
+  "IronRidge end cap for XR100 (not XR10 or XR1000)",
+  "Black UV-stable plastic",
+  "Left and right hands: one of each per rail line",
+]
+why = "Keeps water, debris and wasps out of the rail ends and covers the cut edge."
+avoid = [
+  "XR-10 or XR-1000 caps",
+  "Counting caps as singles: they are sold as left and right pairs",
+]
+substitution = "free"
+substitution_note = "Trim only: it carries no load and is not part of the grounding path. It has to fit the XR100 section."
+[parts.rail_end_cap.proposed]
+maker = "IronRidge"
+model = "XR-100-CAP01-B1"
+where = "solar distributors"
+url = "https://ressupply.com/racking-and-mounting/ironridge-xr-100-cap01-b1-end-cap"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Sold as a left and right pair: 16 caps are 8 left-and-right pairs."
+[parts.rail_end_cap.alternative]
+maker = "IronRidge"
+model = "XR-100-CAP01-B1, bag of 10 pairs"
+where = "Soligent, Renvu or US Solar Supplier"
+verified = "not_verified"
+note = "Seen in search results only: confirm the pack size."
+
+[parts.pv_wire]
+title = "8 AWG PV wire, red and black"
+must = [
+  "Jacket printed PV WIRE or PHOTOVOLTAIC WIRE, UL 4703 listed",
+  "8 AWG copper, 19 strand; 2 kV preferred, 600 V the minimum",
+  "90 C wet and dry, sunlight resistant",
+  "Outside diameter about 0.31 in, and not over 0.337 in (MC4 gland limit)",
+  "Same make as the owned reels if possible, so glands and crimp settings match",
+]
+why = "The wire runs in wet buried conduit and exposed under the modules, and its size sets the gland and connector fit."
+avoid = [
+  "USE-2 or RHW-2 wire with no PV WIRE print",
+  "Copper-clad aluminum solar cable",
+  "Metric solar extension cable with no UL 4703 listing",
+  "Very fine stranded wire unless connectors are rated for it",
+]
+substitution = "equal_only"
+substitution_note = "Needs UL 4703, 8 AWG copper, 90 C wet, sunlight resistant, 600 V or more, outside diameter 0.24 to 0.337 in."
+[parts.pv_wire.proposed]
+maker = "Pacific Coast Wire"
+model = "SKU 1534056, 500 ft red and 500 ft black set"
+where = "Signature Solar"
+url = "https://signaturesolar.com/500-ft-8-awg-copper-pv-wire-black-and-red-30-amp/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Same SKU as the owned wire; sold as a two-reel set. The page does not state UL 4703, voltage, stranding or diameter: read the owned jacket and ask for a data sheet."
+[parts.pv_wire.alternative]
+maker = "ADC"
+model = "3082ANPV-500R (red), 500 ft, with the matching black reel"
+where = "PowerStore"
+url = "https://powerstore.com/8-awg-19-str-copper-ul4703-pv-rated-2kv-500-red.html"
+verified = "not_verified"
+note = "Only the red reel page was read (UL 4703, 2 kV, 19 strand). Get the black part number, diameter and sunlight rating from the seller."
+
+[parts.mc4]
+title = "MC4 connectors for the string ends"
+must = [
+  "Genuine Staubli MC4 barrel-crimp for 8 AWG: female 32.0080-UR and male 32.0081-UR",
+  "Cable gland range 6.05 to 8.56 mm: the wire diameter must fall inside it",
+  "Crimped with the Staubli tool for this contact",
+]
+why = "The field-made ends plug into the modules' Staubli connectors and must be the same maker and family."
+avoid = [
+  "MC4-compatible connectors of any other brand",
+  "10 to 14 AWG or 6 AWG versions on 8 AWG wire",
+  "Generic open-crimp or ratchet crimpers on the barrel contact",
+  "Sellers with no traceable Staubli packaging",
+]
+substitution = "none"
+substitution_note = "Connectors must match the make on the modules (Staubli MC4 or MC4-Evo 2)."
+[parts.mc4.proposed]
+maker = "Staubli"
+model = "32.0080-UR (female) + 32.0081-UR (male)"
+where = "solar or electrical distributor such as Stellavolta"
+url = "https://www.stellavolta.com/staubli-32-0080-ur-mc4-connector-w-boot-6-05-8-56mm-female/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Crimp tool: Staubli pliers PV-CZM-22100 (32.6020-22100) with insert 32.6021-22100 and locator PV-LOC-B 32.6055. Do not assume the owned tool kit has it: check. Borrow or rent it, or have a distributor make up the leads."
+[parts.mc4.alternative]
+maker = "Staubli"
+model = "32.0080-UR + 32.0081-UR"
+where = "Signature Solar or Crescent Electric"
+verified = "not_verified"
+note = "Same parts from a second seller; seen in search results only. No other brand is acceptable."
+
+[parts.wire_clip]
+title = "Stainless wire clips"
+must = [
+  "Stainless steel (304, or 316 near salt or fertilizer)",
+  "Fits the measured wire diameter: the maker's own documents give both 0.30 in and 0.33 in as the upper limit of the proposed clip, and the wire is about 0.31 in: try one on the owned wire before buying the lot",
+  "Grip range fits the frame flange or rail lip: measure it first",
+  "Smooth rolled edges that do not cut insulation",
+]
+why = "The clips keep the module leads and string wires off the timber for the life of the system."
+avoid = [
+  "Nylon zip ties as the only support",
+  "Plastic clips that hold only 10 to 12 AWG",
+  "Zinc-plated steel clips",
+  "SunRunner 4 (S6443): too small for 8 AWG",
+]
+substitution = "equal_only"
+substitution_note = "Any stainless PV clip whose cable range includes the measured wire and whose grip fits the edge."
+[parts.wire_clip.proposed]
+maker = "Heyco"
+model = "HEYClip SunRunner S6405, 100-pack (S6490 is 316 stainless)"
+where = "electronics or industrial distributor"
+url = "https://www.heyco.com/wp-content/uploads/2024/08/Sun_Products_Catalog.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "For a 0.06 to 0.09 in flange."
+[parts.wire_clip.alternative]
+maker = "Heyco"
+model = "SunRunner EZ S6407"
+where = "same distributors, or solar distributors"
+url = "https://www.heyco.com/wp-content/uploads/2024/08/Sun_Products_Catalog.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "For a thicker edge, 0.09 to 0.25 in."
+
+[parts.ground_wire_insulated]
+title = "Green insulated ground wire, 6 AWG"
+must = [
+  "THHN/THWN-2 copper, UL 83, 600 V, 90 C wet",
+  "6 AWG stranded",
+  "Green insulation its whole length",
+  "One continuous length per conduit, no underground splices",
+]
+why = "The ground runs with the PV wires in buried, wet conduit, so it must be wet rated."
+avoid = [
+  "THHN not also marked THWN or THWN-2",
+  "Bare copper in the conduit with the PV wire",
+  "Black wire taped green",
+  "Aluminum or copper-clad aluminum",
+]
+substitution = "free"
+[parts.ground_wire_insulated.proposed]
+maker = "Southwire"
+model = "SIMpull THHN/THWN-2 6 AWG 19 strand green, 500 ft reel, stock 20497401"
+where = "big-box retail or electrical distributor"
+url = "https://www.southwire.com/wire-cable/building-wire/simpull-sup-sup-thhn-thwn-2-copper/p/20497401"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "The job needs more than one 500 ft reel: plan two reels, or a reel plus a cut length, so each run stays unspliced."
+[parts.ground_wire_insulated.alternative]
+maker = "Cerrowire"
+model = "112-4205J, 6 AWG stranded green THHN/THWN-2, 500 ft"
+where = "big-box retail"
+verified = "not_verified"
+note = "Seen in search results only."
+
+[parts.pvc_conduit_40]
+title = "Buried PVC conduit, Schedule 40"
+must = [
+  "Rigid PVC electrical conduit, UL 651 or NEMA TC-2 listing mark on the pipe",
+  "Schedule 40, 1-1/2 in trade size, 10 ft belled lengths",
+  "Marked for 90 C wire, underground use and sunlight resistance",
+]
+why = "Schedule 40 is allowed for the buried runs where the pipe is not exposed to damage."
+avoid = [
+  "White plumbing pipe",
+  "Schedule 40 above grade where it can be hit",
+  "Flexible corrugated duct or ENT",
+  "Plumbing cement or short plumbing elbows",
+]
+substitution = "free"
+[parts.pvc_conduit_40.proposed]
+maker = "Cantex"
+model = "A52BE12"
+where = "big-box retail or electrical distributor"
+verified = "not_verified"
+note = "Part number from a search result: ask for 1-1/2 in x 10 ft Schedule 40 listed conduit."
+[parts.pvc_conduit_40.alternative]
+maker = "any listed maker (JM Eagle, Carlon, Prime Conduit)"
+model = "1-1/2 in x 10 ft Schedule 40 PVC electrical conduit"
+where = "big-box retail"
+verified = "not_verified"
+note = "Check the listing mark on the pipe."
+
+[parts.pvc_conduit_80]
+title = "Exposed PVC conduit, Schedule 80"
+must = [
+  "Rigid PVC electrical conduit, listed (UL 651 or NEMA TC-2), printed SCHEDULE 80",
+  "1-1/2 in for the risers; 1-1/4 in for the short guard down the post",
+  "Sunlight resistant, 90 C",
+  "Guard fitted with a listed adapter and locknut or hub into the pull box, and UV-rated straps",
+]
+why = "These lengths are above ground where equipment can hit them, so the code calls for Schedule 80."
+avoid = [
+  "Schedule 40 on any exposed length",
+  "Plumbing pipe",
+  "1 in pipe for the post guard: the four string wires overfill it",
+  "An open top end with no bushing or weather head",
+]
+substitution = "free"
+[parts.pvc_conduit_80.proposed]
+maker = "Cantex"
+model = "A53BE12 (1-1/2 in x 10 ft) and A53BC12 (1-1/4 in x 10 ft)"
+where = "big-box retail"
+verified = "not_verified"
+note = "Part numbers from the maker's catalog."
+[parts.pvc_conduit_80.alternative]
+maker = "any listed maker (JM Eagle)"
+model = "1-1/2 in x 10 ft Schedule 80 PVC conduit"
+where = "big-box retail"
+verified = "not_verified"
+note = "Same for the 1-1/4 in length."
+
+[parts.pvc_fittings]
+title = "PVC conduit fittings"
+must = [
+  "1-1/2 in sweeps of 24 in radius or more, listed for conduit (Schedule 80 where exposed)",
+  "Expansion coupling on each riser, set for the temperature on the day",
+  "Listed couplings, adapters and locknuts, plus 1-1/4 in fittings for the post guard",
+  "Grey electrical PVC cement",
+  "Removable, non-hardening duct seal",
+]
+why = "Wide sweeps ease a long pull, the risers move with frost and heat, and the building end must be sealed."
+avoid = [
+  "Plumbing elbows and drain sweeps",
+  "Expanding foam as a conduit seal",
+  "Standard-radius elbows without re-checking the pull",
+  "Expansion couplings glued at both ends or installed fully closed",
+]
+substitution = "free"
+[parts.pvc_fittings.proposed]
+maker = "Carlon"
+model = "E945H expansion coupling; Cantex 5233873 or 5133873 24 in sweeps; Gardner Bender DS-110 duct seal"
+where = "big-box retail; electrical distributor for the sweeps"
+verified = "not_verified"
+note = "Seen in search results only: confirm numbers with the distributor. Order the 24 in sweeps early; big-box stores seldom stock them."
+[parts.pvc_fittings.alternative]
+maker = "any listed maker"
+model = "1-1/2 in expansion coupling; Cantex R5233827 standard elbow if 24 in sweeps cannot be had"
+where = "big-box retail or electrical distributor"
+verified = "not_verified"
+note = "A standard-radius elbow pulls harder."
+
+[parts.handhole]
+title = "Underground pull box"
+must = [
+  "ANSI/SCTE 77 Tier 22 box AND cover (Tier 15 the least, and only off the traffic path)",
+  "Polymer concrete type, open bottom on gravel to drain",
+  "About 13 x 24 x 18 in deep",
+  "Bolted cover marked ELECTRIC",
+  "Wires pass straight through: no splices unless listed for wet locations",
+]
+why = "Farm equipment may drive over it, so both the box and the lid need a published load rating."
+avoid = [
+  "Green irrigation, valve or lawn splice boxes",
+  "A Tier 22 box with a lighter lid",
+  "Solid-bottom boxes with no drain",
+  "Covers marked for water, irrigation or communications",
+]
+substitution = "equal_only"
+substitution_note = "Load rating: box and cover certified to ANSI/SCTE 77 Tier 22 (Tier 15 minimum off the traffic path)."
+[parts.handhole.proposed]
+maker = "Hubbell Quazite"
+model = "PG1324BA18 box with Tier 22 cover PG1324HH0017 or PG1324HH0009"
+where = "electrical distributor"
+verified = "not_verified"
+note = "Ask the distributor to confirm the box is open bottom and the cover is marked ELECTRIC."
+[parts.handhole.alternative]
+maker = "Hubbell Quazite"
+model = "PG1324BA18 box with Tier 15 cover PG1324HA0017"
+where = "electrical or industrial supplier"
+verified = "not_verified"
+note = "Only if the box sits where equipment does not normally run."
+
+[parts.pull_box]
+title = "Outdoor pull box under each isolator"
+must = [
+  "Type 3R, 4 or 4X, UL 50 listed, screw cover",
+  "At least 8 x 8 x 4 in inside",
+  "Steel box with a ground lug so it can be bonded, or a PVC or fiberglass box",
+  "Holes only in the bottom and sides below live parts, with listed hubs or sealing locknuts",
+]
+why = "It sits outdoors under the array where the string leads, buried conduit and surge protectors meet."
+avoid = [
+  "Wiegmann SC080804RC (no leading R): indoor NEMA 1 look-alike sold at big-box stores",
+  "Indoor screw-cover boxes of any brand",
+  "Top entries into a 3R box",
+]
+substitution = "equal_only"
+substitution_note = "Enclosure rating: UL 50 listed Type 3R, 4 or 4X of at least 8 x 8 x 4 in."
+[parts.pull_box.proposed]
+maker = "Hubbell Wiegmann"
+model = "RSC080804 (also RSC080804RC)"
+where = "industrial supplier or electrical distributor"
+verified = "not_verified"
+note = "For a steel box also buy a ground lug or bonding bushing. The space is tight: a bigger box is worth a look."
+[parts.pull_box.alternative]
+maker = "Milbank or nVent Hoffman"
+model = "Milbank 884-SC3R-NP or Hoffman A8R84"
+where = "electrical distributor"
+verified = "not_verified"
+note = "Seen in search results only."
+
+[parts.cable_gland]
+title = "Two-hole cable glands for the isolators"
+must = [
+  "M25 x 1.5 thread, with locknut and sealing O-ring",
+  "Two-hole insert sized to the measured wire diameter (8 mm for 2 kV 8 AWG)",
+  "UV-rated black nylon or nickel-plated brass",
+  "IP66 or better when assembled; UL recognized or listed",
+]
+why = "Two wires share each M25 entry, and a single-hole gland cannot seal round two wires."
+avoid = [
+  "Grey nylon glands",
+  "Two wires through a single-hole gland",
+  "Unbranded solar glands with no UL mark or UV rating",
+  "3/4 in NPT cord grips forced into an M25 hole",
+  "Holes much larger than the wire",
+]
+substitution = "equal_only"
+substitution_note = "Must be a UL recognized M25 multi-hole cord grip, UV rated, IP66 or better, holes matched to the wire."
+[parts.cable_gland.proposed]
+maker = "Sealcon"
+model = "CD25M3-BK, M25 black nylon, two 8 mm holes"
+where = "Sealcon direct, by quote"
+url = "https://www.sealconusa.com/product/cd25m3-bk/"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Locknut and O-ring are sold separately. Ask for the IP rating and hole sealing range. First measure the wire and count the isolator's push-outs."
+[parts.cable_gland.alternative]
+maker = "Sealcon"
+model = "CF25M9-BK, M25 flex gland, two 7.4 mm holes"
+where = "industrial supplier"
+url = "https://www.sealconusa.com/product/cf25m9-bk/"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "For thinner wire only. CF25M3-BK is the flex version with 8 mm holes."
+
+[parts.surge_protector]
+title = "DC surge protector"
+must = [
+  "UL 1449 listed",
+  "For DC PV circuits, 600 V DC or higher",
+  "Outdoor enclosure, or mounted in the pull box",
+  "Protects positive to negative and each to ground; works with ungrounded arrays",
+  "Status indicator; keep leads under 12 in",
+]
+why = "Long buried runs between two structures pick up surges that can damage modules and inverter inputs."
+avoid = [
+  "AC surge protectors on a PV circuit",
+  "DIN-rail PV modules with only an IEC mark and no UL 1449",
+  "300 V models, or continuous voltage rating under about 500 V DC",
+  "1000 or 1500 V models: they clamp too high",
+  "Long coiled leads",
+]
+substitution = "equal_only"
+substitution_note = "UL 1449 DC PV device, 600 V DC, continuous rating 500 V DC or more, 20 kA nominal."
+[parts.surge_protector.proposed]
+maker = "MidNite Solar"
+model = "MNSPD-600"
+where = "solar distributors"
+url = "https://www.solar-electric.com/mnspd600.html"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Mounts through a 1/2 in knockout on the outside of the box."
+[parts.surge_protector.alternative]
+maker = "Citel"
+model = "DS50PVS-600 (part 480411)"
+where = "industrial supplier or Citel direct"
+verified = "not_verified"
+note = "A DIN-rail part that must sit inside a listed enclosure, so it needs a larger box."
+
+[parts.ground_rod]
+title = "Ground rods"
+must = [
+  "Copper-bonded steel, 5/8 in x 8 ft, pointed",
+  "UL 467 listed, marked on the rod",
+  "Copper coating at least 10 mil",
+  "Driven the full 8 ft",
+]
+why = "A listed copper-bonded rod meets the code electrode rule and suits the bare copper and bronze clamp."
+avoid = [
+  "Galvanized rods",
+  "1/2 in rods",
+  "4 ft, 6 ft or sectional rods",
+  "Unlisted rods",
+]
+substitution = "equal_only"
+substitution_note = "Electrode listing: any UL 467 listed 5/8 in x 8 ft copper-bonded rod."
+[parts.ground_rod.proposed]
+maker = "nVent ERICO"
+model = "615880 (retail 615880UPC)"
+where = "big-box retail or electrical distributor"
+url = "https://www.truevalue.com/product/5-8-in-x-8-ft-bonded-ground-rod/"
+verified = "not_verified"
+note = "Model number and listing not confirmed on the page: check the UL mark on the rod before buying."
+[parts.ground_rod.alternative]
+maker = "any listed maker (Galvan, Harger, nVent ERICO)"
+model = "5/8 in x 8 ft copper-bonded rod, UL 467 listed"
+where = "electrical distributor, Menards or Lowe's"
+verified = "not_verified"
+note = "No alternative model confirmed."
+
+[parts.bare_copper]
+title = "Bare copper grounding wire, 6 AWG"
+must = [
+  "6 AWG bare soft-drawn copper, solid or 7 strand",
+  "Solid copper metal, not copper-clad aluminum or steel",
+  "Long enough that runs have no splices",
+]
+why = "It ties rods, pier cage and rail lugs, and fits every listed connector chosen here."
+avoid = [
+  "Copper-clad aluminum or steel wire",
+  "Hard-drawn antenna or fence copper",
+  "Insulated wire for the buried or concrete-encased tail",
+  "Bare copper resting on aluminum rails or galvanized hardware",
+]
+substitution = "free"
+[parts.bare_copper.proposed]
+maker = "Southwire"
+model = "6 AWG solid soft-drawn bare copper, by the foot (Home Depot 10638590)"
+where = "big-box retail"
+verified = "not_verified"
+note = "Model number from a search result."
+[parts.bare_copper.alternative]
+maker = "Cerrowire"
+model = "6 AWG solid bare copper, 315 ft roll (050-2215I)"
+where = "big-box retail or electrical distributor"
+verified = "not_verified"
+note = "Any distributor's 6 AWG bare soft-drawn copper by the foot will do."
+
+[parts.ground_rod_clamp]
+title = "Ground rod clamps"
+must = [
+  "Bronze acorn clamp for 5/8 in copper-bonded rod",
+  "UL 467 listed and marked for direct burial",
+  "Takes 6 AWG copper",
+  "One conductor per clamp",
+]
+why = "The clamp is buried with the rod top and must be a copper alloy listed for that."
+avoid = [
+  "Zinc die-cast or plated steel clamps",
+  "Clamps for 1/2 in rod only",
+  "Two conductors under one clamp",
+  "Water-pipe clamps not marked for direct burial",
+]
+substitution = "equal_only"
+substitution_note = "Listing: bronze 5/8 in rod clamp, UL 467, marked for direct burial, taking 6 AWG."
+[parts.ground_rod_clamp.proposed]
+maker = "nVent ERICO"
+model = "CP58"
+where = "electrical distributor or big-box retail"
+url = "https://assets.unilogcorp.com/267/ITEM/DOC/nVent_ERICO_CP58_Specification_Sheet.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Tighten to 150 in-lb."
+[parts.ground_rod_clamp.alternative]
+maker = "nVent ERICO"
+model = "HDC58"
+where = "electrical distributor"
+verified = "not_verified"
+note = "Seen in search results only. A store-brand bronze 5/8 in clamp must say direct burial or DB."
+
+[parts.rebar_ground_clamp]
+title = "Rebar ground clamps"
+must = [
+  "Bronze body with bronze or stainless screws",
+  "UL 467 listed for direct burial in earth and concrete",
+  "Rebar range includes #4; wire range includes 6 AWG",
+  "Clamped to a #4 vertical, not to a #3 tie",
+]
+why = "The clamp is cast into the pier and joins bare copper to steel."
+avoid = [
+  "Ordinary acorn rod clamps on rebar",
+  "Clamps whose rebar range starts at #5",
+  "Zinc or plated steel pipe clamps",
+  "Copper tied to the bar with tie wire alone",
+]
+substitution = "equal_only"
+substitution_note = "Listing: UL 467 clamp for rebar and concrete encasement taking #4 bar and 6 AWG."
+[parts.rebar_ground_clamp.proposed]
+maker = "nVent ERICO"
+model = "EK16 (EK17 is the perpendicular version)"
+where = "industrial supplier or electrical distributor"
+url = "https://cx1.unilogcorp.com/cx1/view/catalogs/api/asset/v1/dam/assets/ITEM/DOC/file/187/Erico_100032674_Specification_Sheet.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Sleeve the copper in PVC where it leaves the concrete."
+[parts.rebar_ground_clamp.alternative]
+maker = "NSi Industries"
+model = "GLC-12DB or G-1-SDBR"
+where = "big-box retail"
+verified = "not_verified"
+note = "Search results only: confirm on the package that it is listed for rebar in concrete and takes #4."
+
+[parts.warning_tape]
+title = "Underground warning tape"
+must = [
+  "Red, printed buried electric line warning",
+  "Polyethylene, 3 in or wider",
+  "Detectable (foil core)",
+  "Laid about 12 in above the conduit along the whole trench",
+]
+why = "It is what a future digger meets before reaching the conduit."
+avoid = [
+  "Yellow barricade tape",
+  "Other utility colors",
+  "Laying it directly on the conduit",
+]
+substitution = "free"
+[parts.warning_tape.proposed]
+maker = "IDEAL"
+model = "42-201, 3 in x 1000 ft, detectable"
+where = "Elliott Electric or big-box retail"
+url = "https://www.elliottelectric.com/P/Item/IDE/42201/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "Sold in 1000 ft rolls."
+
+[parts.metal_conduit]
+title = "Metal conduit inside the building"
+must = [
+  "Galvanized steel EMT (or rigid or IMC), 1-1/2 in, listed",
+  "Listed steel fittings; raintight compression type where damp",
+  "Insulated grounding bushing (UL 467) at each end that enters a box or inverter knockout",
+  "Listed PVC-to-metal transition at the building entry",
+  "Straps within 3 ft of each box and every 10 ft",
+]
+why = "PV circuits inside the building must be in metal raceway, bonded at knockouts at this voltage."
+avoid = [
+  "Plain plastic bushings (they do not bond)",
+  "Flexible conduit or ENT in place of EMT",
+  "Relying on ordinary locknuts through concentric knockouts",
+]
+substitution = "free"
+[parts.metal_conduit.proposed]
+maker = "Arlington"
+model = "454 grounding bushing, with any listed 1-1/2 in EMT and Halex 62315 steel connectors"
+where = "electrical distributor; EMT at big-box retail"
+verified = "not_verified"
+note = "Confirm the UL 467 mark on the bushing. No secure maker link; EMT and connector numbers are from search results."
+[parts.metal_conduit.alternative]
+maker = "Halex"
+model = "29525, 1-1/2 in insulated grounding bushing, 2-pack"
+where = "big-box retail"
+verified = "not_verified"
+note = "Seen in search results only."
+
+[parts.labels]
+title = "Safety labels and wire tags"
+must = [
+  "UV-stable outdoor labels, red with white letters where the code says so",
+  "NEC 2023 wording: PV circuit, PV disconnect, rapid shutdown and power-source directory labels",
+  "A maximum DC voltage label that can be filled in with 464 V",
+  "Wire markers that stay legible, numbered by string and polarity at both ends",
+]
+why = "The inspector checks the labels, and identical red and black wires must be told apart at both ends."
+avoid = [
+  "Paper or indoor label-maker tape",
+  "Kits printed for NEC 2014 or 2017",
+  "Marker on tape as the permanent wire identification",
+  "A blank voltage field left unfilled",
+]
+substitution = "free"
+[parts.labels.proposed]
+maker = "Renvu"
+model = "PV Safety Labels NEC 2023 Label Pack, 88 pieces"
+where = "solar distributor"
+verified = "not_verified"
+note = "Compare with the owned label pack before buying. Also buy a wire-marker book."
+[parts.labels.alternative]
+maker = "HellermannTyton"
+model = "single labels 596-00999, 596-00241 or 596-00891, 596-00887; Brady, 3M or Panduit wire markers"
+where = "solar distributor; industrial supplier for markers"
+verified = "not_verified"
+note = "Part numbers seen in search results only."
+
+[parts.rapid_shutdown_receiver]
+title = "Rapid-shutdown receivers, one per module"
+must = [
+  "Tigo TS4 F (rapid shutdown only) unit listed by Tigo for the FlexBOSS18 transmitter",
+  "Short-circuit current rating at least 21.9 A (25 A gives margin)",
+  "Voltage and power range covering the module, including rear-side gain",
+  "UL listed for PV rapid shutdown; MC4 connectors",
+]
+why = "Receivers must understand the inverter's built-in transmitter and carry the module's boosted current."
+avoid = [
+  "TS4-A-F 15 A or 20 A, and the outgoing 25 A TS4-A-F (part 486-00252): Tigo's part-number list rates it 20 A short-circuit current",
+  "TS4 O or S versions (need extra Tigo equipment)",
+  "A separate Tigo transmitter: the inverter has one built in",
+  "Other brands unless EG4 approves them in writing",
+]
+substitution = "equal_only"
+substitution_note = "Rating and listing: Tigo TS4 F of at least 22 A listed for the FlexBOSS18, or EG4's written approval."
+[parts.rapid_shutdown_receiver.proposed]
+maker = "Tigo Energy"
+model = "TS4-X-F 25 A, 509-340612-2501 or 509-341220-2501 (longer cables)"
+where = "solar distributor"
+url = "https://www.tigoenergy.com/partners/eg4"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "Buy only if the module-level method is chosen and EG4 confirms. Confirm the MC4 end may mate with the module connectors. No US seller page was found. On XR rail each unit may need an IronRidge T-bolt kit."
+[parts.rapid_shutdown_receiver.alternative]
+maker = "Tigo Energy"
+model = "TS4-A-F 22 A, 519-340112-2201"
+where = "Signature Solar (SKU 1594037)"
+url = "https://signaturesolar.com/tigo-ts4-a-f-rapid-shutdown-22a/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "22 A is a bare pass against 21.9 A. Remove its stainless clip before mounting on XR rail. Same conditions: module-level method chosen and EG4 confirms."
+
+[parts.stop_contact]
+title = "Second emergency-stop contact"
+must = [
+  "Normally-closed contact that opens when the button is pressed",
+  "Same make and series as the owned emergency-stop button",
+  "UL listed or recognized",
+  "Maintained, twist-to-release red mushroom button",
+  "Outdoor-rated enclosure if mounted outside (NEMA 3R, 4 or 4X)",
+]
+why = "Each inverter has a shutdown loop, and whether one contact serves both decides if this is needed."
+avoid = [
+  "Normally-open contacts",
+  "Contact blocks from another maker's series",
+  "Momentary push buttons",
+  "Indoor-only enclosures outdoors",
+]
+substitution = "equal_only"
+substitution_note = "it starts rapid shutdown: a listed contact block of the same make and series as the owned button, rated for the inverter's shutdown circuit"
+[parts.stop_contact.proposed]
+maker = "EG4"
+model = "wiring method, probably no part to buy"
+where = "not applicable"
+url = "https://eg4electronics.com/wp-content/uploads/2025/04/EG4-Hybrid-Series-Rapid-Shutdown-RSD-Wiring-Guide.pdf"
+verified = "maker_page"
+checked = "2026-12-29"
+note = "EG4's wiring guide suggests one contact on the master inverter may serve both. Keep this as an allowance until EG4 confirms."
+[parts.stop_contact.alternative]
+maker = "IMO"
+model = "emergency-stop station, 1 NO + 1 NC, twist to release (Signature Solar SKU 1566006)"
+where = "Signature Solar"
+url = "https://signaturesolar.com/emergency-stop-twist-button-500vac-1no-1nc-bg10p34-11-emergency-stop-station/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "A second station if EG4 says each inverter needs its own. It is IP65 / Type 12: ask the inspector before using outdoors. Confirm its listing and that its make and series match the owned button."
+
+[parts.temporary_timber]
+title = "Temporary bracing lumber and plumbing mast"
+must = [
+  "Sound, straight, dry 2x4 (any softwood, No.2 or stud grade); 14 ft, or 16 ft cut down",
+  "One 8 ft 8x8 dressed 7-1/2 x 7-1/2 in, like the posts, for the plumbing mast",
+  "The 8x8 straight and square over each 4 ft half; its grade and treatment do not matter",
+]
+why = "The 2x4s brace and set out the work, and the two 4 ft mast halves plumb each post base before the pour."
+avoid = [
+  "Treated 2x4 for temporary work",
+  "Spliced short lengths as post braces",
+  "A 6x6 shimmed out, or a bowed 8x8",
+]
+substitution = "free"
+[parts.temporary_timber.proposed]
+maker = "local lumber yard"
+where = "same order and delivery as the treated lumber and posts"
+verified = "not_applicable"
+note = "Ask for untreated No.2 2x4s, and add one 8 ft 8x8 from the same lot as the posts so it fits the base the same way."
+[parts.temporary_timber.alternative]
+maker = "big-box retail"
+model = "kiln-dried 2x4; a rough-sawn 8x8 x 8 ft planed to fit"
+where = "big-box retail"
+verified = "not_verified"
+note = "A rough 8x8 must be planed to 7-1/2 in over the foot to enter the base."
+
+[parts.stakes]
+title = "Wood stakes"
+must = [
+  "24 in pointed stakes, sound and not brittle",
+  "2x2 or heavier where a brace or template frame is nailed on; 1x2 only for marking",
+  "Buy by count: bundle sizes vary",
+]
+why = "Stakes hold batter boards, string lines, tube braces and template frames."
+avoid = [
+  "12 or 18 in garden stakes",
+  "1x2 lath stakes under a brace",
+]
+substitution = "free"
+[parts.stakes.proposed]
+maker = "any maker"
+model = "24 in wood hub or grade stakes"
+where = "big-box, farm store or concrete-supply yard"
+verified = "not_verified"
+note = "Stakes can also be cut from 2x4."
+[parts.stakes.alternative]
+maker = "any maker"
+model = "3/4 x 24 in steel form stakes with nail holes"
+where = "concrete-supply yard or rental chain"
+verified = "not_verified"
+note = "Reusable and better in stony ground."
+
+[parts.plywood]
+title = "Plywood for hole covers and templates"
+must = [
+  "3/4 in (23/32 in) plywood with exterior glue; CDX is enough",
+  "Flat sheets, so post-base templates hold square within 1/8 in",
+  "Covers at least 48 x 48 in over a 30 in hole, marked HOLE and weighted or staked",
+]
+why = "Covers keep people out of the open holes, and templates position the post bases."
+avoid = [
+  "OSB left out in rain as a hole cover",
+  "1/2 in or thinner covers",
+  "Holes left uncovered or only taped off",
+]
+substitution = "free"
+[parts.plywood.proposed]
+maker = "local lumber yard"
+model = "23/32 in CDX sheathing, 4 x 8 ft"
+where = "lumber yard or big-box retail"
+verified = "not_applicable"
+note = "A sheet makes two covers. If all sixteen holes are open at once, covers alone take eight sheets: buy to suit the pour plan."
+[parts.plywood.alternative]
+maker = "big-box retail"
+model = "23/32 in CDX or BCX plywood, 4 x 8 ft"
+where = "big-box retail"
+verified = "not_verified"
+note = "Stock item."
+
+[parts.bollard]
+title = "Steel pipe bollards"
+must = [
+  "4 in nominal Schedule 40 steel pipe (4-1/2 in outside, 0.237 in wall), 7 ft long",
+  "Set about 3 ft in a concrete footing, filled with concrete and domed on top",
+  "Painted safety yellow over primer, or galvanized",
+]
+why = "They protect the lane-side posts and conduit riser from farm equipment."
+avoid = [
+  "Thin-wall fence post, EMT or exhaust tube",
+  "Bolt-down bollards on a thin slab",
+  "Plastic or decorative bollards, or thin-wall catalog pour-in bollards",
+  "Unfilled pipe open at the top",
+]
+substitution = "equal_only"
+substitution_note = "Impact strength: steel pipe of at least 4-1/2 in outside diameter and Schedule 40 wall, set 3 ft deep."
+[parts.bollard.proposed]
+maker = "local steel supplier"
+model = "4 in Schedule 40 steel pipe cut to 7 ft"
+where = "steel service center, pipe yard or fabricator"
+verified = "not_applicable"
+note = "Ask for 7 ft cuts (a 21 ft length makes three); offcuts are often cheaper. Buy footing and fill concrete too."
+[parts.bollard.alternative]
+maker = "farm fence or welding supplier"
+where = "any supplier of the same pipe"
+verified = "not_applicable"
+note = "Ask for the same size and wall; check the wall with a tape before cutting used pipe."
+
+[parts.rental_auger]
+title = "Auger rig for the pier holes"
+must = [
+  "Full-size skid steer or compact track loader with an auger drive rated for a 30 in bit",
+  "30 in dirt bit whose collar matches the drive",
+  "Extension of 2 ft or more, so the bit reaches 66 in below grade",
+  "Loader lift height enough to clear the bit and extension, or add the extension partway",
+  "Call 811 for utility locates before it arrives",
+]
+why = "Sixteen holes 30 in across and 66 in deep must be drilled close to their marks."
+avoid = [
+  "One-man, two-man or towable post-hole augers",
+  "Stand-on mini skid steer drives not rated for a 30 in bit",
+  "Drilling 24 in and widening by hand",
+  "A bit with no extension",
+]
+substitution = "equal_only"
+substitution_note = "Hole size is designed at 30 in: smaller is not acceptable; a 36 in bit changes tubes and concrete."
+[parts.rental_auger.proposed]
+maker = "rental yard"
+where = "rental chain or independent equipment rental yard"
+verified = "not_applicable"
+note = "Ask for: track loader with a high-torque auger drive, a 30 in bit and at least a 2 ft extension, to drill 66 in deep. Confirm a 30 in bit is available before booking."
+[parts.rental_auger.alternative]
+maker = "drilling or post-frame contractor"
+where = "local pole-barn builder, fence or foundation driller"
+verified = "not_applicable"
+note = "Ask for 30 in holes priced per hole, 66 in deep."
+
+[parts.rental_lift_posts]
+title = "Lifting machine for standing the posts"
+must = [
+  "Compact telehandler (about 5,000 lb class) or skid steer with lifting jib",
+  "A rated hook or truss boom with its load chart",
+  "Hook height at least 12 ft with slings on, rated over 500 lb at that reach",
+  "Two rated slings, a shackle and a tag line",
+  "Operator familiar with the machine",
+]
+why = "The posts weigh 250 to 330 lb and must be lowered plumb into closed steel sleeves."
+avoid = [
+  "A chain over a bare fork or bucket edge",
+  "A tractor loader with no load chart for a jib",
+  "Tilting posts up by hand into the sleeve",
+]
+substitution = "free"
+[parts.rental_lift_posts.proposed]
+maker = "rental yard"
+where = "rental chain or independent equipment rental yard"
+verified = "not_applicable"
+note = "Ask for a telehandler with truss boom or fork-mounted hook and load chart, 12 ft hook height. Check the ground will carry 10,000 to 12,000 lb."
+[parts.rental_lift_posts.alternative]
+maker = "Sunbelt Rentals"
+model = "5.5K 19 ft telehandler, class 0560230"
+where = "Sunbelt Rentals"
+url = "https://www.sunbeltrentals.com/equipment-rental/forklifts/5k-telehandler-forklift-19/0560230/"
+verified = "seller_page"
+checked = "2026-12-29"
+note = "The page lists no jib or hook: ask for one."
+
+[parts.rental_scissor_lift]
+title = "Rough-terrain scissor lift"
+must = [
+  "Rough-terrain 4WD scissor lift, 26 ft platform height (the 25 to 27 ft class)",
+  "Platform capacity 1,000 lb or more, with roll-out deck",
+  "Outriggers or auto-leveling if the ground slopes",
+  "Harness anchors, current inspection tag and operator walk-through at delivery",
+]
+why = "Work above 8 ft is done from a guarded platform on unpaved ground."
+avoid = [
+  "Electric slab scissor lifts",
+  "Working from a bucket, forks or a pallet",
+  "Ladders for beam and rafter work",
+  "Driving elevated across a slope",
+]
+substitution = "equal_only"
+substitution_note = "Needs a rough-terrain guarded platform: a larger RT scissor or a towable or 4WD boom lift also serves."
+[parts.rental_scissor_lift.proposed]
+maker = "rental yard"
+where = "rental chain or independent equipment rental yard"
+verified = "not_applicable"
+note = "Ask for a 25 to 27 ft rough-terrain scissor at the four-week rate, with delivery and pick-up quoted."
+[parts.rental_scissor_lift.alternative]
+maker = "Sunbelt Rentals"
+model = "25 to 27 ft rough terrain scissor lift, class 0070253 (with outriggers: 0070255)"
+where = "Sunbelt Rentals"
+url = "https://www.sunbeltrentals.com/equipment-rental/aerial-work-platforms-scaffolding-and-ladders/25-27-rough-terrain-scissor-lift/0070253/"
+verified = "seller_page"
+checked = "2026-12-29"
+
+[parts.rental_vibrator]
+title = "Concrete vibrator"
+must = [
+  "Electric internal flexible-shaft vibrator, 1 to 2 hp",
+  "Head 1 to 1-3/8 in across, to pass the cage and post base",
+  "Shaft at least 7 ft to reach the bottom of the pier",
+  "GFCI-protected power",
+]
+why = "It consolidates concrete round the cage and post base, where voids would weaken the base."
+avoid = [
+  "Heads 2 in or larger",
+  "3 ft or 5 ft shafts",
+  "Rodding only around the post base",
+  "Over-vibrating, which drives out the entrained air",
+]
+substitution = "free"
+[parts.rental_vibrator.proposed]
+maker = "rental yard"
+where = "rental chain or independent rental yard"
+verified = "not_applicable"
+note = "Ask by head size and shaft length: yards often hand out a 2 in head on a short shaft."
+[parts.rental_vibrator.alternative]
+maker = "any maker (purchase)"
+model = "pencil vibrator, 1 in head, 7 to 10 ft shaft"
+where = "big-box or industrial supplier"
+verified = "not_verified"
+note = "No product checked."
+
+[parts.auger_bit_clamps]
+title = "Long auger bit and bar clamps"
+must = [
+  "13/16 in x 24 in ship or utility-pole auger with screw point, 7/16 in hex shank",
+  "Low-speed 1/2 in right-angle or joist drill with side handle and clutch",
+  "Six bar clamps, 24 in capacity, throat 3 in or more",
+  "Buy two bits: one will meet a knot or a screw",
+]
+why = "Holes for 3/4 in bolts run through up to 15-1/2 in of wood and must stay straight."
+avoid = [
+  "Spade bits, or spade bits on extensions",
+  "18 in ship augers: too short",
+  "Self-feed or Forstner bits, and 3/4 or 7/8 in sizes",
+  "A high-speed drill with no side handle",
+  "Light F-clamps or spring clamps",
+]
+substitution = "equal_only"
+substitution_note = "Hole size is set by the bolt design: any 13/16 x 24 in screw-point auger. Clamps may be any make."
+[parts.auger_bit_clamps.proposed]
+maker = "Irwin"
+model = "48213 utility pole auger bit, 13/16 x 24 in"
+where = "industrial and lineman's suppliers, online tool dealers"
+verified = "not_verified"
+note = "Search results only: confirm the 24 in overall length. Not a big-box shelf item, so order early."
+[parts.auger_bit_clamps.alternative]
+maker = "WoodOwl"
+model = "Deep Cut 01010 or ship auger 06110, 13/16 x 24 in"
+where = "online tool or timber-framing suppliers"
+verified = "not_verified"
+note = "Search results only; 01010 may be discontinued."
+
+[parts.rental_trencher]
+title = "Trencher"
+must = [
+  "Walk-behind chain trencher digging 24 in or deeper, 4 to 6 in wide",
+  "Depth matched to the wiring method the electrician and inspector settle",
+  "Tracked if the ground is soft or stony",
+  "811 locates marked first; hand-dig near marked lines and the building",
+]
+why = "The DC run to the inverters is buried in conduit."
+avoid = [
+  "18 in bed edgers or cable-layer trenchers",
+  "Trenching before route, depth and conduit size are agreed",
+]
+substitution = "free"
+[parts.rental_trencher.proposed]
+maker = "rental yard"
+where = "rental chain or local rental yard"
+verified = "not_applicable"
+note = "Ask for a walk-behind trencher, 24 to 36 in depth; a 36 in machine gives margin."
+[parts.rental_trencher.alternative]
+maker = "rental yard"
+where = "any rental chain"
+verified = "not_applicable"
+note = "A 1 to 2 ton mini excavator with a 12 in bucket is better in stony or rooty ground and near buried lines."

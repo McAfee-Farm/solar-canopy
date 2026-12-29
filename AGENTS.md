@@ -56,6 +56,12 @@ These were adopted while building the proposal. They are how the repository stay
   engineer, manufacturers, authorities) and of open work on the package. Add a line when a question comes up; when one is
   answered, record the answer, who gave it and the date on its line and keep the line. Do not keep a second list elsewhere:
   the generated documents and `docs/review.md` point to it.
+- What each part must be when it is bought lives in `design/sourcing.toml`, one entry per `sourcing_key` of the bill of
+  materials (`bom.SOURCING_KEYS`); `docs/sourcing.md` and `bom/sourcing.csv` are generated from it. A product is named as
+  checked only if its maker's or a seller's page was read, with the URL and the date; otherwise it is marked not verified.
+  A part whose rating or listing a check relies on is `substitution = "none"` or `"equal_only"` with the reason named. No
+  prices in that file: the estimate is in the bill of materials. When research shows a product differs from what a check
+  assumes, change the parameter and re-run the checks; do not adjust the text.
 - Regeneration is reproducible: running the report twice must leave `git status` unchanged, and the checksums of every file
   under `docs/` (except the two hand-written files), `bom/` and `cad/` identical (check the checksums while those folders are untracked). The
   STEP files are rewritten only when the geometry fingerprint in `cad/model_manifest.json` changes.
@@ -193,6 +199,13 @@ These were adopted while building the proposal. They are how the repository stay
   commit message. Saved weather and API responses have their coordinates and grid-cell numbers removed before they are added.
 - Do not send names, e-mail addresses or the street address to outside services. Site coordinates were sent once to NREL's
   public PVWatts service to obtain weather data; that is recorded in `docs/assumptions.md`.
+
+### Delegating work (agents)
+
+- Owner's rule (2026-12-29): hand tasks to sub-agents running a model that matches the task's difficulty (Sonnet for
+  look-ups, searches and mechanical edits; Opus for research that needs judgement and for reviews), and keep the final
+  review with the lead agent. A sub-agent's result is checked before it goes into the repository: it does not edit
+  tracked files unless the task says so, and its part numbers, ratings and figures are verified against the source.
 
 ### Git
 

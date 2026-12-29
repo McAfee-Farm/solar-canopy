@@ -380,9 +380,11 @@ this model at that tilt, before tree shading, is within {abs(100 * (s.crosscheck
 
 {table(["Category", "Estimate"], cost_rows)}
 
-Prices are rough late-2026 retail figures for budgeting. Lumber is priced kiln-dried after treatment. Rental of an auger, a machine to
+Prices are rough late-2026 retail figures for budgeting. Lumber is priced as ordinary wet treated stock: kiln-dried-after-treatment lumber and surfaced 8x8 posts cost more and need a
+quote, and the long bolts are made to order (also a quote). Rental of an auger, a machine to
 stand the posts, a scissor lift and a trencher is included as an allowance. Not included: the PE review, permits and fees, gravel
-for the floor, and labour. The full list is in [bom/bom.csv](../bom/bom.csv), with the lumber cut list in
+for the floor, and labour. What each part has to be, with a proposed product and an alternative, is in the
+[sourcing guide](sourcing.md). The full list is in [bom/bom.csv](../bom/bom.csv), with the lumber cut list in
 [bom/cut_list.csv](../bom/cut_list.csv) and bolt lengths in [bom/hardware.csv](../bom/hardware.csv). Concrete: {b.concrete_yd3:.1f} yd3 for all
 {2 * (f.bays + 1) * n_mod} piers before waste ({pr.volume_ft3:.0f} ft3 each).
 
@@ -442,6 +444,7 @@ The full list of what is not yet settled, with who has to answer each point and 
 | [docs/calcs/](calcs/) | Structural, solar and electrical calculations; `checks.csv`, `reactions.csv`, `members.csv`, `results.json` for tools |
 | [docs/build_guide.md](build_guide.md) | Illustrated build guide: one picture per step, parts and fasteners for each |
 | [docs/assembly.md](assembly.md) | Build sequence, set-out table, tolerances and hold points |
+| [docs/sourcing.md](sourcing.md) | What to look for when buying each part: required properties, a proposed product, an alternative |
 | [docs/assumptions.md](assumptions.md) | Assumptions and open items for the engineer |
 | [docs/review.md](review.md) | Independent reviews and what was done about each finding |
 | [docs/open_questions.md](open_questions.md) | Everything not yet settled, by who has to answer; answers are recorded there |
@@ -870,7 +873,7 @@ crimp die for that size; check the tool kit. The connector gland takes cable up 
 - Wire each string through one pole in the positive and one in the negative; in that configuration the switch is rated
   {el.isolator_rating_a} A at 600 V DC. Terminal torque 1.7 to 1.8 N m. The manual lists 8 AWG for flexible conductors; use ferrules if the wire is
   fine-stranded, here and at the inverter (the inverter manual asks for them; strip 13 to 17 mm).
-- Surge protectors (recommended): one 600 V DC Type 2 device per string in the pull box, and again at the building entry.
+- Surge protectors (recommended): one UL 1449 listed 600 V DC photovoltaic device per string at the pull box, and again at the building entry.
 - The conduit leaves the bottom of the pull box. The west canopy's conduit crosses the lane at {el.burial_cover_lane_in} in cover to join the east
   canopy's in one trench.
 
@@ -896,7 +899,7 @@ Ways to comply, to be agreed with the inspector in writing:
 
 | Option | What it takes | Comment |
 |---|---|---|
-| A. Module-level receivers | A receiver on each of the 40 panels, rated for at least 18 A short-circuit current (the 15 A version is too small for these panels); the built-in transmitters and the emergency-stop button do the rest | Works with what is installed and is the least open to argument. Budgeted in the bill of materials as an allowance. Ask EG4 which receivers they approve, whether the 220 m round trip is within the signal's range, and whether two transmitters may share a trench |
+| A. Module-level receivers | A receiver on each of the 40 panels, rated for at least {e.i_max:.1f} A short-circuit current (the maximum circuit current; the 15 A and 20 A versions are too small for these panels); the built-in transmitters and the emergency-stop button do the rest | Works with what is installed and is the least open to argument. Budgeted in the bill of materials as an allowance. Ask EG4 which receivers they approve, whether the 220 m round trip is within the signal's range, and whether two transmitters may share a trench |
 | B. Shutdown contactor at the canopies | A listed string-level rapid-shutdown switch in each pull box, held closed by a control circuit from the building | Fewer parts on the roof; needs a control cable (the two-conduit trench has room) and a listed device rated 600 V DC and 22 A |
 | C. End the PV circuits outside the building | Listed DC disconnects on the outside wall at the point of entry, with the inverters directly inside | Some inspectors accept this for ground-mounted arrays; others do not, since the conductors past the disconnect are still on or in the building. Only with written agreement |
 
@@ -1146,8 +1149,8 @@ the post. If a hole has wandered further, widen it by hand on the short side.
    Level all eight tops to each other. Fill the gap around the outside of the tube with crushed stone and rod it down: loose
    soil here lets the pier top move.
 5. Stake a 2x4 frame over each hole, **independent of the tube**. In this order:
-   - lower the cage into the hole first (it will not pass the base afterwards) onto a 16 in paver or 3 in wired bar supports, so
-     the bars stop {fd.rebar_cover_in} in above the stone. A 12 in paver is too small: the bars would miss it;
+   - lower the cage into the hole first (it will not pass the base afterwards) onto a 16 x 16 in solid concrete pad 3 in thick, so
+     the bars stop {fd.rebar_cover_in} in above the stone. A 12 in pad is too small (the bars would miss it) and a 2 in patio stone is too thin;
    - hang the {f.post_base} from the frame, exactly on the string lines, square to them, at its embedment mark with its 1 in standoff
      above the finished concrete, fixed through the form-board holes in its flanges;
    - centre the cage on the base (not on the hole) and tie it off to the frame: bar tops {frac(fd.rebar_top_cover_in)} in below the top of the tube, at least
@@ -1215,7 +1218,7 @@ now. A top more than 1/8 in low leaves the top screws short of the 4 in of post 
 2. Measure the post spacing at beam height and cut the beam plies to it. Lift the first ply onto the seat blocks of one bay and clamp
    it to the posts; then the second and third. Plies butt on the centreline of the interior posts and run {frac(g.beam_end_ext)} in past the centre
    of the end posts.
-3. Screw the plies together with the 4-1/2 in structural screws, two rows at 16 in, from both faces.
+3. Screw the plies together with the 4 in structural wood screws (not the SDS screws), two rows at 16 in, from both faces.
 4. With the beams still clamped, nail a {cn.strap} strap across each butt joint **before drilling for the bolts**: on the outer face of
    the beam at mid-depth, centred on the joint, {cn.strap_nails_per_side} 10d x 2-1/2 in hot-dip galvanized nails each side, in every hole except the
    one nearest the joint (it is too close to the beam end). The strap is what stops a brace pulling a beam end off its bolts. Do
@@ -1291,8 +1294,8 @@ now. A top more than 1/8 in low leaves the top screws short of the 4 in of post 
 ### 10. Panels
 
 1. Work from the scissor lift. If module-level rapid-shutdown receivers are used, clip one to each panel frame on the ground first.
-2. **Upper row first, then the lower row**, so that no clamp has to be reached over glass. Start at one end with the end clamps and
-   stopper sleeves, then mid clamps between panels.
+2. **Upper row first, then the lower row**, so that no clamp has to be reached over glass. Start at one end with the end clamps,
+   then mid clamps between panels.
 3. Leave the gap the clamps set between panels and 1 in between the two rows. Torque every clamp as you go; never leave a panel unclamped.
 4. Stop panel work when the wind is above 15 mph.
 5. Clip leads to the rails and panel frames; nothing hangs or rubs.
@@ -1413,7 +1416,7 @@ For the reviewing engineer and for anyone changing the design. Items marked **co
   transfer to the post equally, so the block carries a quarter of it between neighbouring bolts ({max(float(r.ratio) for r in d.rows if r.item.startswith("Foot block at the E-W brace bolts")):.2f}). If the brace bolts passed
   nothing to the post directly the row would be at {max(float(d.info.brace["EW"][k].block_upper) for k in "SN"):.2f}. They do pass through the post, so the lower figure is used; NDS 3.4.3.3 is
   written for beams, and is applied to the block by analogy. Two more things the row assumes: the three plies of the block act
-  as one piece (they are tied by the four bolts and the laminating screws only), and the bolts share equally, which holes
+  as one piece (they are tied by the four bolts and the laminating screws only; a 4 in screw from the outer face reaches 1 in into the back ply, so there the bolts do the work), and the bolts share equally, which holes
   1/16 in oversize do not guarantee (if one brace bolt bore alone the block would be far over). Drilling the block and the post
   together, with the holes no more than 1/32 in over the bolt, makes the sharing real. **For the engineer to confirm.**
 - **Torsional stiffness of the posts.** The frame is analysed with the solid section's Saint-Venant stiffness and again with

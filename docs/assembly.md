@@ -185,8 +185,8 @@ the post. If a hole has wandered further, widen it by hand on the short side.
    Level all eight tops to each other. Fill the gap around the outside of the tube with crushed stone and rod it down: loose
    soil here lets the pier top move.
 5. Stake a 2x4 frame over each hole, **independent of the tube**. In this order:
-   - lower the cage into the hole first (it will not pass the base afterwards) onto a 16 in paver or 3 in wired bar supports, so
-     the bars stop 3 in above the stone. A 12 in paver is too small: the bars would miss it;
+   - lower the cage into the hole first (it will not pass the base afterwards) onto a 16 x 16 in solid concrete pad 3 in thick, so
+     the bars stop 3 in above the stone. A 12 in pad is too small (the bars would miss it) and a 2 in patio stone is too thin;
    - hang the Simpson MPB88Z from the frame, exactly on the string lines, square to them, at its embedment mark with its 1 in standoff
      above the finished concrete, fixed through the form-board holes in its flanges;
    - centre the cage on the base (not on the hole) and tie it off to the frame: bar tops 1-1/2 in below the top of the tube, at least
@@ -254,7 +254,7 @@ now. A top more than 1/8 in low leaves the top screws short of the 4 in of post 
 2. Measure the post spacing at beam height and cut the beam plies to it. Lift the first ply onto the seat blocks of one bay and clamp
    it to the posts; then the second and third. Plies butt on the centreline of the interior posts and run 7-1/2 in past the centre
    of the end posts.
-3. Screw the plies together with the 4-1/2 in structural screws, two rows at 16 in, from both faces.
+3. Screw the plies together with the 4 in structural wood screws (not the SDS screws), two rows at 16 in, from both faces.
 4. With the beams still clamped, nail a Simpson MSTA36Z strap across each butt joint **before drilling for the bolts**: on the outer face of
    the beam at mid-depth, centred on the joint, 12 10d x 2-1/2 in hot-dip galvanized nails each side, in every hole except the
    one nearest the joint (it is too close to the beam end). The strap is what stops a brace pulling a beam end off its bolts. Do
@@ -330,8 +330,8 @@ now. A top more than 1/8 in low leaves the top screws short of the 4 in of post 
 ### 10. Panels
 
 1. Work from the scissor lift. If module-level rapid-shutdown receivers are used, clip one to each panel frame on the ground first.
-2. **Upper row first, then the lower row**, so that no clamp has to be reached over glass. Start at one end with the end clamps and
-   stopper sleeves, then mid clamps between panels.
+2. **Upper row first, then the lower row**, so that no clamp has to be reached over glass. Start at one end with the end clamps,
+   then mid clamps between panels.
 3. Leave the gap the clamps set between panels and 1 in between the two rows. Torque every clamp as you go; never leave a panel unclamped.
 4. Stop panel work when the wind is above 15 mph.
 5. Clip leads to the rails and panel frames; nothing hangs or rubs.

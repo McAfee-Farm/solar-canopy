@@ -1890,16 +1890,16 @@
  "bom": {
   "cost_by_category": {
    "Lumber": 7714.8,
-   "Structural hardware": 9334.72,
-   "Foundations": 6506.8,
-   "Racking": 3148.8,
+   "Structural hardware": 11201.52,
+   "Foundations": 6471.8,
+   "Racking": 3197.6,
    "Electrical (owned)": 0.0,
-   "Electrical": 3552.68,
+   "Electrical": 6200.93,
    "Rapid shutdown (allowance)": 1740.0,
-   "Site and temporary works": 1178.0,
-   "Equipment rental (allowance)": 4620.0
+   "Site and temporary works": 1398.0,
+   "Equipment rental (allowance)": 5120.0
   },
-  "cost_total": 37795.8,
+  "cost_total": 43044.65,
   "concrete_yd3": 15.9989
  },
  "layout_options": [

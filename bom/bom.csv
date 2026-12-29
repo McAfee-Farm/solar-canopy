@@ -1,84 +1,85 @@
-category,item,description,qty_per_module,qty_total,unit,owned,to_buy,unit_cost_usd,ext_cost_usd,note
-Lumber,2x10 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",10,20,ea,0,20,22.8,456.0,seat blocking (over the beams); includes one spare
-Lumber,2x12 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",10,20,ea,0,20,28.8,576.0,mid-span rafter blocking; includes one spare
-Lumber,2x12 x 12 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",21,42,ea,0,42,43.2,1814.4,"beam ply, bent rafter (at posts), field rafter; includes one spare"
-Lumber,2x12 x 14 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",13,26,ea,0,26,50.4,1310.4,beam ply; includes one spare
-Lumber,2x8 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",7,14,ea,0,14,16.8,235.2,seat block ply (under the beam); includes one spare
-Lumber,2x8 x 10 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",2,4,ea,0,4,21.0,84.0,seat block ply (under the beam)
-Lumber,2x8 x 12 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",3,6,ea,0,6,25.2,151.2,foot block ply (behind the east-west brace foot)
-Lumber,4x6 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",9,18,ea,0,18,26.4,475.2,"knee brace, north-south; includes one spare"
-Lumber,4x6 x 10 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",5,10,ea,0,10,33.0,330.0,"knee brace, east-west; includes one spare"
-Lumber,4x6 x 12 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",7,14,ea,0,14,39.6,554.4,"knee brace, east-west, knee brace, north-south; includes one spare"
-Lumber,8x8 x 10 ft,"No.2 SYP timber, pressure treated UC4B (ground contact, heavy duty); straight, measured at the yard",4,8,ea,0,8,90.0,720.0,south post
-Lumber,8x8 x 14 ft,"No.2 SYP timber, pressure treated UC4B (ground contact, heavy duty); straight, measured at the yard",4,8,ea,0,8,126.0,1008.0,north post
-Structural hardware,Hex bolt 0.75 x 5.5 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 3.75 in long (thread no longer than 1.75 in); not threaded rod, not carriage bolts",40,80,ea,0,80,6.16,492.8,"see hardware.csv for where each length goes, which end takes the nut and how many washers"
-Structural hardware,Hex bolt 0.75 x 10 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 8 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",16,32,ea,0,32,9.4,300.8,"see hardware.csv for where each length goes, which end takes the nut and how many washers"
-Structural hardware,Hex bolt 0.75 x 14 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 12 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",56,112,ea,0,112,12.28,1375.36,"see hardware.csv for where each length goes, which end takes the nut and how many washers"
-Structural hardware,Hex bolt 0.75 x 16 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 14 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",16,32,ea,0,32,13.72,439.04,"see hardware.csv for where each length goes, which end takes the nut and how many washers"
-Structural hardware,Hex bolt 0.75 x 18 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 16 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",16,32,ea,0,32,15.16,485.12,"see hardware.csv for where each length goes, which end takes the nut and how many washers"
-Structural hardware,0.75 in heavy hex nut,"hot-dip galvanized, tapped oversize for galvanized bolts",152,304,ea,0,304,0.75,228.0,5 % spare included
-Structural hardware,"0.75 in round washer, 2 in OD","hot-dip galvanized; under every head and nut, with extra under the nut where hardware.csv says so",400,800,ea,0,800,0.6,480.0,15 % spare: more go on when the bolts are re-tightened after the posts dry
-Structural hardware,3 x 3 x 1/4 in plate washer for 0.75 in bolt,"hot-dip galvanized; both ends of every beam-to-post bolt, and under the nut of the long east-west brace bolts",64,128,ea,0,128,2.4,307.2,
-Structural hardware,Simpson SDS25412 structural screw,"Strong-Drive SDS 1/4 x 4.5 in, double-barrier coating; 6 through each bent rafter into the post (96), and 8 through the beam plies at each beam end of a butt joint (64)",176,352,ea,0,352,1.1,387.2,8 % spare. Not the 3 in SDS screws that come with the post bases
-Structural hardware,Simpson MSTA36Z,"strap tie, 16 gauge, 36 in, ZMAX; across each beam butt joint, on the outer face at mid-depth",4,8,ea,0,8,9.5,76.0,confirm the ZMAX (Z) version is stocked; otherwise order hot-dip galvanized
-Structural hardware,"10d common nail, 0.148 x 2-1/2 in",hot-dip galvanized; 24 per strap: every hole but the one nearest the joint on each side,120,240,ea,0,240,0.07,16.8,25 % spare
-Structural hardware,Simpson MPB88Z,"moment post base for 8x8, ZMAX, with (36) SDS 1/4 x 3 screws",8,16,ea,0,16,210.0,3360.0,fixed to a template before the pour; do not wet-set (ESR-3050). Ask Simpson about stainless screws for UC4B posts before ordering
-Structural hardware,Simpson H10AZ,"hurricane tie, ZMAX; at every field-rafter seat, one on each face of the beam",24,48,ea,0,48,3.8,182.4,
-Structural hardware,0.148 x 1-1/2 in connector nail,"hot-dip galvanized, 18 per tie",500,1000,ea,0,1000,0.06,60.0,10 % spare
-Structural hardware,"16d common nail, 0.162 x 3-1/2 in",hot-dip galvanized; every rafter to every beam: 4 toe-nails; seat blocking: 3 toe-nails each end and 4 to the beam,400,800,ea,0,800,0.09,72.0,20 % spare
-Structural hardware,Structural wood screw 0.22 x 4-1/2 in,"exterior coated (Simpson SDWS22412DB or equal); beam plies: 2 rows at 16 in from each face; post blocks: 8 from the outer face only, so nothing stands proud of the face that beds on the post",370,740,ea,0,740,0.7,518.0,10 % spare
-Structural hardware,Structural wood screw 0.22 x 4 in,"exterior coated; mid-span blocking, 3 each end (toe-screwed at the bent rafters)",120,240,ea,0,240,0.6,144.0,10 % spare
-Structural hardware,"Wood preservative, copper naphthenate","brush on every cut end, dap, birdsmouth and bored hole",1,2,gal,0,2,45.0,90.0,
-Structural hardware,"Butyl flashing tape, 6 in x 50 ft","over the beam tops, block tops, post tops, brace leaf tops and lap tops",3,6,roll,0,6,38.0,228.0,40 % allowance for laps and the brace tops
-Structural hardware,"EPDM or butyl pad, 2 x 4 in",under every L-foot: keeps aluminium off the copper-treated rafter,56,112,ea,0,112,0.5,56.0,
-Structural hardware,"Polyurethane sealant, 10 oz",L-foot lag holes,2,4,tube,0,4,9.0,36.0,
-Foundations,"Concrete, 3000 psi, air-entrained","8 piers, 30 in dia x 66 in",9.0,18.0,yd3,0,18.0,185.0,3330.0,12 % allowance for over-size holes; ready-mix
-Foundations,"Form tube, 30 in dia x 12 ft",top 42 in of each pier: above grade and down below the frost line; 3 pieces from each length,,6,ea,0,6,264.0,1584.0,widen the top of the hole to take the tube; brace it; fill round it with crushed stone
-Foundations,"#4 rebar, grade 60","8 verticals per pier, 61.5 in long",336.0,672.0,ft,0,672.0,0.95,638.4,ESR-3050 Fig. 11A cage carried down the pier
-Foundations,"#3 rebar ties, 14 in square, 135-degree hooks","7 per pier: 3 at 4 in from 1.5 in below the top, rest at 12 in (6 ft of bar each)",56,112,ea,0,112,5.5,616.0,
-Foundations,"Tie wire, 16 gauge, 3.5 lb roll",cage tying and hanging the cage from the template frame,1,2,roll,0,2,9.0,18.0,
-Foundations,"Concrete paver, 16 x 16 in, 3 in thick (or 3 in wired bar supports)","one under each cage, on the gravel: gives the bars their 3 in of cover at the bottom. A 12 in paver is too small: the bars of the 14 in cage would miss it",8,16,ea,0,16,9.0,144.0,
-Foundations,"Gravel, 3/4 in crushed","6 in drainage layer at the base of each hole, tamped from the surface; and rodded into the gap round each form tube",1.47,2.94,yd3,0,2.94,60.0,176.4,allows 2.5 ft3 per pier round the tube
-Racking,"IronRidge XR100 rail, 14 ft","4 rail lines of 37'-10""; 3 pieces per line",12,24,ea,0,24,68.0,1632.0,
-Racking,XR100 bonded splice,,8,16,ea,0,16,12.0,192.0,"anywhere within a span, never in the end cantilever, 1 in clear of any clamp (IronRidge manual)"
-Racking,L-foot with T-bolt and nut,"IronRidge slotted L-foot (or FlashFoot base omitted), one per rail per rafter",56,112,ea,0,112,6.0,672.0,
-Racking,"Lag screw 0.3125 x 4 in, stainless","into the rafter top edge, 7/32 in pilot hole",56,112,ea,0,112,1.6,179.2,
-Racking,UFO mid clamp,between panels on each rail,36,72,ea,0,72,4.2,302.4,
-Racking,UFO end clamp with stopper sleeve (35 mm),rail ends,8,16,ea,0,16,5.2,83.2,
-Racking,Grounding lug,one per rail line,4,8,ea,0,8,9.0,72.0,
-Racking,Rail end cap,,8,16,ea,0,16,1.0,16.0,
-Electrical (owned),Aptos DNA-120-BF10-460W,460 W bifacial module,20,40,ea,40,0,0.0,0.0,
-Electrical (owned),"IMO SI32 DC isolator, 4-pole, 2-string","one per canopy, on the north post nearest the lane, on the face away from the lane",1,2,ea,2,0,0.0,0.0,
-Electrical,"8 AWG PV wire, red","string home runs, returns and leads",,1433,ft,1000,433,0.771,333.84,buy 1 more 500 ft red + 500 ft black set; 5 % waste included
-Electrical,"8 AWG PV wire, black","string home runs, returns and leads",,1433,ft,1000,433,0.771,333.84,
-Electrical,"Staubli MC4 connector pair, 8 AWG",field-made string ends,,6,pair,5,1,5.65,5.65,4 needed; hold 2 spare. Crimp with the Staubli die for 8 AWG
-Electrical,"PV wire clips, stainless, for 8 AWG and module leads",about 4 per module plus the string returns at 24 in,,208,ea,100,108,0.6,64.8,
-Electrical,"6 AWG THWN-2 copper, green","equipment ground, one in each conduit",,661,ft,0,661,1.05,694.05,
-Electrical,"1-1/2 in Schedule 40 PVC conduit, 10 ft","2 conduits in one trench, 18 in cover (24 in under the lane)",,55,ea,0,55,11.0,605.0,
-Electrical,"1-1/2 in Schedule 80 PVC conduit, 10 ft",exposed risers at the canopies and the building,,5,ea,0,5,17.0,85.0,
-Electrical,1-1/2 in PVC fittings,"long sweeps, expansion couplings at every riser, couplings, cement, duct seal",,1,lot,0,1,220.0,220.0,
-Electrical,Underground pull box (handhole),"mid-run, so no pull exceeds 360 degrees of bend",,1,ea,0,1,95.0,95.0,
-Electrical,"NEMA 3R pull box, 8 x 8 x 4 in","under each isolator: array leads in, conduit out",1,2,ea,0,2,45.0,90.0,
-Electrical,M25 two-hole cable gland for 8 AWG PV wire,"isolator entries, close-coupled to the pull box",4,8,ea,0,8,9.0,72.0,confirm the entry count on the isolator enclosure
-Electrical,"1 in Schedule 80 PVC conduit, 10 ft",guards the string leads down the post to the pull box (NEC 690.31(A)),1,2,ea,0,2,12.0,24.0,
-Electrical,"DC surge protective device, Type 2, 600 V DC",one per string at the canopy pull box and one per string at the building entry,,8,ea,0,8,55.0,440.0,"recommended, not required by code"
-Electrical,"Ground rod 5/8 in x 8 ft, copper clad","two per canopy, 6 ft apart minimum",2,4,ea,0,4,18.0,72.0,
-Electrical,6 AWG bare copper,rods and one pier cage per canopy to the rail lugs and the equipment ground; in PVC sleeve where exposed,50,100,ft,0,100,1.3,130.0,keep bare copper off the aluminium rails; use the listed lugs
-Electrical,"Ground rod clamp (acorn), direct burial",,2,4,ea,0,4,4.0,16.0,
-Electrical,"Rebar ground clamp, listed for concrete encasement, for #4 bar and 6 AWG",ties the bare copper tail to the pier cage that serves as an electrode,1,2,ea,0,2,12.0,24.0,
-Electrical,Underground warning tape,12 in above the conduits,,275,ft,0,275,0.1,27.5,
-Electrical,"EMT or rigid metal conduit, 1-1/2 in, with bonding bushings","DC circuits inside the building (NEC 690.31(D), 250.97)",,1,lot,0,1,180.0,180.0,length depends on inverter location
-Electrical,"NEC labels beyond the owned pack, conductor tags",see the label list in docs/calcs/electrical.md,,1,lot,0,1,40.0,40.0,
-Rapid shutdown (allowance),"Module-level rapid-shutdown receiver, 25 A",Tigo TS4-A-F 25 A or as EG4 approves for the inverter's built-in transmitter,,40,ea,0,40,42.0,1680.0,only if the module-level option is chosen; see docs/calcs/electrical.md
-Rapid shutdown (allowance),"Second normally-closed contact block for the emergency-stop button, weatherproof enclosure",one shutdown loop per inverter,,1,lot,0,1,60.0,60.0,confirm with EG4
-Site and temporary works,"2x4 x 14 ft, untreated","post and tube braces, batter boards, template frames; reused on the second canopy",,20,ea,0,20,8.5,170.0,
-Site and temporary works,"Wood stakes, 24 in, bundle of 25",,,2,bundle,0,2,18.0,36.0,
-Site and temporary works,"Plywood 3/4 in, 4 x 8 ft",covers for open holes (two from a sheet) and post-base templates,,6,sheet,0,6,55.0,330.0,
-Site and temporary works,8x8 x 8 ft,"cut in half: two 4 ft plumbing masts, stood in each post base in turn to plumb it and lifted out before the pour",,1,ea,0,1,72.0,72.0,
-Site and temporary works,"Steel pipe bollard, 4 in x 7 ft, concrete filled","lane side of each canopy, protecting the posts and the conduit riser",,4,ea,0,4,95.0,380.0,
-Equipment rental (allowance),"Skid steer with 30 in auger and extension, 2 days",16 holes to 66 in,,1,lot,0,1,750.0,750.0,
-Equipment rental (allowance),"Telehandler or skid steer with lifting jib, 1 day per canopy",standing the posts into the closed post bases; hook height 12 ft,,2,day,0,2,450.0,900.0,
-Equipment rental (allowance),"Rough-terrain scissor lift, 26 ft, 4 weeks","all work above 8 ft: beams, rafters, braces, rails, panels (about 8 working days per canopy, weekends included)",,1,lot,0,1,2600.0,2600.0,
-Equipment rental (allowance),"Concrete vibrator, 1 day per pour",consolidates the concrete around the cage and inside the post-base sleeve,,2,day,0,2,60.0,120.0,
-Site and temporary works,"Ship auger bit 13/16 in x 24 in, and six 24 in bar clamps",the longest holes pass through 15-1/2 in of wood; clamps hold braces and blocks while drilling,,1,lot,0,1,190.0,190.0,
-Equipment rental (allowance),"Walk-behind trencher, 24 in, 1 day",,,1,day,0,1,250.0,250.0,
+category,item,description,qty_per_module,qty_total,unit,owned,to_buy,unit_cost_usd,ext_cost_usd,note,sourcing_key
+Lumber,2x10 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",10,20,ea,0,20,22.8,456.0,seat blocking (over the beams); includes one spare,lumber_kdat
+Lumber,2x12 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",10,20,ea,0,20,28.8,576.0,mid-span rafter blocking; includes one spare,lumber_kdat
+Lumber,2x12 x 12 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",21,42,ea,0,42,43.2,1814.4,"beam ply, bent rafter (at posts), field rafter; includes one spare",lumber_kdat
+Lumber,2x12 x 14 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",13,26,ea,0,26,50.4,1310.4,beam ply; includes one spare,lumber_kdat
+Lumber,2x8 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",7,14,ea,0,14,16.8,235.2,seat block ply (under the beam); includes one spare,lumber_kdat
+Lumber,2x8 x 10 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",2,4,ea,0,4,21.0,84.0,seat block ply (under the beam),lumber_kdat
+Lumber,2x8 x 12 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",3,6,ea,0,6,25.2,151.2,foot block ply (behind the east-west brace foot),lumber_kdat
+Lumber,4x6 x 8 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",9,18,ea,0,18,26.4,475.2,"knee brace, north-south; includes one spare",lumber_kdat
+Lumber,4x6 x 10 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",5,10,ea,0,10,33.0,330.0,"knee brace, east-west; includes one spare",lumber_kdat
+Lumber,4x6 x 12 ft,"No.2 SYP, pressure treated (UC4A), kiln-dried after treatment (KDAT) or dried to 19 % or less before drilling",7,14,ea,0,14,39.6,554.4,"knee brace, east-west, knee brace, north-south; includes one spare",lumber_kdat
+Lumber,8x8 x 10 ft,"No.2 SYP timber, surfaced four sides to 7-1/2 x 7-1/2 in (rough-sawn posts do not enter the post base), pressure treated UC4B (ground contact, heavy duty); straight, measured at the yard",4,8,ea,0,8,90.0,720.0,south post,lumber_post
+Lumber,8x8 x 14 ft,"No.2 SYP timber, surfaced four sides to 7-1/2 x 7-1/2 in (rough-sawn posts do not enter the post base), pressure treated UC4B (ground contact, heavy duty); straight, measured at the yard",4,8,ea,0,8,126.0,1008.0,north post,lumber_post
+Structural hardware,Hex bolt 0.75 x 5.5 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 3.75 in long (thread no longer than 1.75 in); not threaded rod, not carriage bolts",40,80,ea,0,80,6.16,492.8,"see hardware.csv for where each length goes, which end takes the nut and how many washers",hex_bolt
+Structural hardware,Hex bolt 0.75 x 10 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 8 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",16,32,ea,0,32,9.4,300.8,"see hardware.csv for where each length goes, which end takes the nut and how many washers",hex_bolt
+Structural hardware,Hex bolt 0.75 x 14 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 12 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",56,112,ea,0,112,12.28,1375.36,"see hardware.csv for where each length goes, which end takes the nut and how many washers",hex_bolt
+Structural hardware,Hex bolt 0.75 x 16 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 14 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",16,32,ea,0,32,13.72,439.04,"see hardware.csv for where each length goes, which end takes the nut and how many washers",hex_bolt
+Structural hardware,Hex bolt 0.75 x 18 in,"hot-dip galvanized ASTM A307 Grade A, plain shank 16 in long (thread no longer than 2 in); not threaded rod, not carriage bolts",16,32,ea,0,32,15.16,485.12,"see hardware.csv for where each length goes, which end takes the nut and how many washers",hex_bolt
+Structural hardware,0.75 in heavy hex nut,"hot-dip galvanized, tapped oversize for galvanized bolts",152,304,ea,0,304,0.75,228.0,5 % spare included,hex_nut
+Structural hardware,"0.75 in round washer, 2 in OD","hot-dip galvanized; under every head and nut, with extra under the nut where hardware.csv says so",400,800,ea,0,800,0.6,480.0,15 % spare: more go on when the bolts are re-tightened after the posts dry,round_washer
+Structural hardware,3 x 3 x 1/4 in plate washer for 0.75 in bolt,"hot-dip galvanized; both ends of every beam-to-post bolt, and under the nut of the long east-west brace bolts",64,128,ea,0,128,6.0,768.0,,plate_washer
+Structural hardware,Simpson SDS25412 structural screw,"Strong-Drive SDS 1/4 x 4.5 in, double-barrier coating; 6 through each bent rafter into the post (96), and 8 through the beam plies at each beam end of a butt joint (64)",176,352,ea,0,352,1.1,387.2,8 % spare. Not the 3 in SDS screws that come with the post bases,sds_screw
+Structural hardware,Simpson MSTA36Z,"strap tie, 16 gauge, 36 in, ZMAX; across each beam butt joint, on the outer face at mid-depth",4,8,ea,0,8,4.5,36.0,"the ZMAX (Z) version only: the plain G90 strap is not for treated lumber, and no hot-dip galvanized MSTA36 is made",strap
+Structural hardware,Strap nail 0.148 x 2-1/2 in (10d x 2-1/2),hot-dip galvanized; not the 3 in nail sold as 10d common; 24 per strap: every hole but the one nearest the joint on each side,120,240,ea,0,240,0.07,16.8,25 % spare,nail_10d
+Structural hardware,Simpson MPB88Z,"moment post base for 8x8, ZMAX, with (36) SDS 1/4 x 3 screws",8,16,ea,0,16,300.0,4800.0,fixed to a template before the pour; do not wet-set (ESR-3050). Ask Simpson about stainless screws for UC4B posts before ordering,post_base
+Structural hardware,Simpson H10AZ,"hurricane tie, ZMAX; at every field-rafter seat, one on each face of the beam",24,48,ea,0,48,3.8,182.4,,hurricane_tie
+Structural hardware,0.148 x 1-1/2 in connector nail,"hot-dip galvanized, 18 per tie",500,1000,ea,0,1000,0.06,60.0,10 % spare,connector_nail
+Structural hardware,"16d common nail, 0.162 x 3-1/2 in",hot-dip galvanized; every rafter to every beam: 4 toe-nails; seat blocking: 3 toe-nails each end and 4 to the beam,400,800,ea,0,800,0.09,72.0,20 % spare,nail_16d
+Structural hardware,Structural wood screw 0.22 x 4 in,"exterior coated for treated lumber (Simpson SDWS22400DB or equal); holds plies and blocks together, no rated value is claimed for it: beam plies, 2 rows at 16 in from each face; post blocks, 8 from the outer face only (4 in stops short of the face that beds on the post); mid-span blocking, 3 each end (toe-screwed at the bent rafters)",480,960,ea,0,960,0.65,624.0,10 % spare,structural_screw
+Structural hardware,"Wood preservative, copper naphthenate","at least 2 % copper as metal (AWPA M4 field treatment); brush on every cut end, dap, birdsmouth and bored hole",1,2,gal,0,2,67.0,134.0,,preservative
+Structural hardware,"Butyl flashing tape, 6 in x 50 ft","over the beam tops, block tops, post tops, brace leaf tops and lap tops",3,6,roll,0,6,38.0,228.0,40 % allowance for laps and the brace tops,flashing_tape
+Structural hardware,"EPDM or butyl pad, 2 x 4 in",under every L-foot: keeps aluminium off the copper-treated rafter,56,112,ea,0,112,0.5,56.0,,isolation_pad
+Structural hardware,"Polyurethane sealant, 10 oz",L-foot lag holes,2,4,tube,0,4,9.0,36.0,,sealant
+Foundations,"Concrete, 3000 psi, air-entrained","8 piers, 30 in dia x 66 in",9.0,18.0,yd3,0,18.0,185.0,3330.0,12 % allowance for over-size holes; ready-mix,concrete
+Foundations,"Form tube, 30 in dia x 12 ft",top 42 in of each pier: above grade and down below the frost line; 3 pieces from each length,,6,ea,0,6,264.0,1584.0,widen the top of the hole to take the tube; brace it; fill round it with crushed stone,form_tube
+Foundations,"#4 rebar, grade 60","8 verticals per pier, 61.5 in long",336.0,672.0,ft,0,672.0,0.95,638.4,"ESR-3050 Fig. 11A cage carried down the pier. This is the cut length: a 20 ft bar gives 3 verticals, so buy 43 bars or have them cut to length",rebar
+Foundations,"#3 rebar ties, 14 in square, 135-degree hooks","7 per pier: 3 at 4 in from 1.5 in below the top, rest at 12 in (6 ft of bar each)",56,112,ea,0,112,5.5,616.0,,rebar_tie
+Foundations,"Tie wire, 16 gauge, 3.5 lb roll",cage tying and hanging the cage from the template frame,2,4,roll,0,4,9.0,36.0,,tie_wire
+Foundations,"Concrete pad, 16 x 16 in, 3 in thick, solid","one under each cage, on the gravel: gives the bars their 3 in of cover at the bottom. A 12 in pad is too small: the bars of the 14 in cage would miss it. Cast on site a week ahead (retail patio stones are 2 in)",8,16,ea,0,16,0.0,0.0,,cage_support
+Foundations,"Bagged concrete mix, 80 lb","for the 16 cage pads (about 0.6 ft3 a bag, 10 % over); more is needed for the bollard footings and fill",,14,bag,0,14,6.5,91.0,"ordinary 4,000 psi bagged mix; not fast-setting post mix",cage_support
+Foundations,"Gravel, 3/4 in crushed","6 in drainage layer at the base of each hole, tamped from the surface; and rodded into the gap round each form tube",1.47,2.94,yd3,0,2.94,60.0,176.4,allows 2.5 ft3 per pier round the tube,gravel
+Racking,"IronRidge XR100 rail, 14 ft","4 rail lines of 37'-10""; 3 pieces per line",12,24,ea,0,24,68.0,1632.0,,rail
+Racking,XR100 bonded splice,IronRidge BOSS bonded structural splice for XR100 (an internal splice with a bonding spring; no screws),8,16,ea,0,16,12.0,192.0,"anywhere within a span, never in the end cantilever, 1 in clear of any clamp (IronRidge manual)",rail_splice
+Racking,L-foot with T-bolt and nut,"IronRidge slotted L-foot and its bonding T-bolt hardware (two part numbers), one per rail per rafter",56,112,ea,0,112,6.3,705.6,,l_foot
+Racking,"Lag screw 0.3125 x 4 in, stainless","into the rafter top edge, 7/32 in pilot hole",56,112,ea,0,112,1.6,179.2,,l_foot_lag
+Racking,UFO mid clamp,between panels on each rail,36,72,ea,0,72,4.2,302.4,,mid_clamp
+Racking,End clamp for 35 mm frames,IronRidge end clamp for 30 to 40 mm frames (the earlier clamp with a stopper sleeve is discontinued); one at each rail end,8,16,ea,0,16,5.8,92.8,,end_clamp
+Racking,Grounding lug,"IronRidge lug for XR rails, tin-plated, for the 6 AWG bare copper; one per rail line",4,8,ea,0,8,9.0,72.0,,ground_lug
+Racking,Rail end cap,"for XR100; sold as left and right pairs, so these are half as many pairs",8,16,ea,0,16,1.35,21.6,,rail_end_cap
+Electrical (owned),Aptos DNA-120-BF10-460W,460 W bifacial module,20,40,ea,40,0,0.0,0.0,,owned
+Electrical (owned),"IMO SI32 DC isolator, 4-pole, 2-string","one per canopy, on the north post nearest the lane, on the face away from the lane",1,2,ea,2,0,0.0,0.0,,owned
+Electrical,"8 AWG PV wire, red","string home runs, returns and leads",,1433,ft,1000,433,1.33,575.89,buy 1 more 500 ft red + 500 ft black set; 5 % waste included,pv_wire
+Electrical,"8 AWG PV wire, black","string home runs, returns and leads",,1433,ft,1000,433,1.33,575.89,,pv_wire
+Electrical,"Staubli MC4 connector pair, 8 AWG",field-made string ends,,6,pair,5,1,5.65,5.65,4 needed; hold 2 spare. Crimp with the Staubli die for 8 AWG,mc4
+Electrical,Staubli crimping pliers with the 8 AWG insert (PV-CZM-22100),the 8 AWG MC4 barrel needs this tool; buy only if the owned tool kit does not have it,,1,ea,0,1,450.0,450.0,allowance; check the owned kit first,mc4
+Electrical,"PV wire clips, stainless, for 8 AWG and module leads",about 4 per module plus the string returns at 24 in,,208,ea,100,108,0.6,64.8,,wire_clip
+Electrical,"6 AWG THWN-2 copper, green","equipment ground, one in each conduit",,661,ft,0,661,1.45,958.45,,ground_wire_insulated
+Electrical,"1-1/2 in Schedule 40 PVC conduit, 10 ft","2 conduits in one trench, 18 in cover (24 in under the lane)",,55,ea,0,55,19.5,1072.5,,pvc_conduit_40
+Electrical,"1-1/2 in Schedule 80 PVC conduit, 10 ft",exposed risers at the canopies and the building,,5,ea,0,5,31.0,155.0,,pvc_conduit_80
+Electrical,1-1/2 in PVC fittings,"long sweeps, expansion couplings at every riser, couplings, cement, duct seal",,1,lot,0,1,330.0,330.0,,pvc_fittings
+Electrical,Underground pull box (handhole),"polymer concrete, about 13 x 24 x 18 in, with a cover rated for occasional vehicles (ANSI/SCTE 77 Tier 22); mid-run, so no pull exceeds 360 degrees of bend",,1,ea,0,1,425.0,425.0,,handhole
+Electrical,"NEMA 3R pull box, 8 x 8 x 4 in","under each isolator: array leads in, conduit out",1,2,ea,0,2,45.0,90.0,,pull_box
+Electrical,M25 two-hole cable gland for 8 AWG PV wire,"isolator entries, close-coupled to the pull box",4,8,ea,0,8,9.0,72.0,confirm the entry count on the isolator enclosure,cable_gland
+Electrical,"1-1/4 in Schedule 80 PVC conduit, 10 ft","guards the string leads down the post to the pull box (NEC 690.31(A)); a protective sleeve, sized so four leads pull easily",1,2,ea,0,2,24.0,48.0,,pvc_conduit_80
+Electrical,"DC surge protective device, UL 1449, 600 V DC",listed for DC photovoltaic circuits; one per string at the canopy pull box and one per string at the building entry,,8,ea,0,8,110.0,880.0,"recommended, not required by code",surge_protector
+Electrical,"Ground rod 5/8 in x 8 ft, copper clad","two per canopy, 6 ft apart minimum",2,4,ea,0,4,18.0,72.0,,ground_rod
+Electrical,6 AWG bare copper,rods and one pier cage per canopy to the rail lugs and the equipment ground; in PVC sleeve where exposed,50,100,ft,0,100,1.3,130.0,keep bare copper off the aluminium rails; use the listed lugs,bare_copper
+Electrical,"Ground rod clamp (acorn), direct burial",,2,4,ea,0,4,4.0,16.0,,ground_rod_clamp
+Electrical,"Rebar ground clamp, listed for concrete encasement, for #4 bar and 6 AWG",ties the bare copper tail to the pier cage that serves as an electrode,1,2,ea,0,2,12.0,24.0,,rebar_ground_clamp
+Electrical,Underground warning tape,"detectable, red, 'buried electric line'; 12 in above the conduits",,275,ft,0,275,0.13,35.75,,warning_tape
+Electrical,"EMT or rigid metal conduit, 1-1/2 in, with bonding bushings","DC circuits inside the building (NEC 690.31(D), 250.97)",,1,lot,0,1,180.0,180.0,length depends on inverter location,metal_conduit
+Electrical,"NEC labels beyond the owned pack, conductor tags",see the label list in docs/calcs/electrical.md,,1,lot,0,1,40.0,40.0,,labels
+Rapid shutdown (allowance),"Module-level rapid-shutdown receiver, 25 A",25 A module-level receiver that EG4 approves for the inverter's built-in transmitter (see the sourcing guide for the current Tigo model),,40,ea,0,40,42.0,1680.0,only if the module-level option is chosen; see docs/calcs/electrical.md,rapid_shutdown_receiver
+Rapid shutdown (allowance),"Second normally-closed contact block for the emergency-stop button, weatherproof enclosure",one shutdown loop per inverter,,1,lot,0,1,60.0,60.0,confirm with EG4,stop_contact
+Site and temporary works,"2x4 x 14 ft, untreated","post and tube braces, batter boards, template frames; reused on the second canopy",,20,ea,0,20,8.5,170.0,,temporary_timber
+Site and temporary works,"Wood stakes, 24 in, bundle of 25",,,2,bundle,0,2,18.0,36.0,,stakes
+Site and temporary works,"Plywood 3/4 in, 4 x 8 ft","covers for open holes (two from a sheet, one for every hole of both canopies) and post-base templates",,10,sheet,0,10,55.0,550.0,,plywood
+Site and temporary works,8x8 x 8 ft,"cut in half: two 4 ft plumbing masts, stood in each post base in turn to plumb it and lifted out before the pour",,1,ea,0,1,72.0,72.0,,temporary_timber
+Site and temporary works,"Steel pipe bollard, 4 in x 7 ft, concrete filled","lane side of each canopy, protecting the posts and the conduit riser",,4,ea,0,4,95.0,380.0,,bollard
+Equipment rental (allowance),"Skid steer with 30 in auger and extension, 2 days",16 holes to 66 in,,1,lot,0,1,1250.0,1250.0,,rental_auger
+Equipment rental (allowance),"Telehandler or skid steer with lifting jib, 1 day per canopy",standing the posts into the closed post bases; hook height 12 ft,,2,day,0,2,450.0,900.0,,rental_lift_posts
+Equipment rental (allowance),"Rough-terrain scissor lift, 26 ft, 4 weeks","all work above 8 ft: beams, rafters, braces, rails, panels (about 8 working days per canopy, weekends included)",,1,lot,0,1,2600.0,2600.0,,rental_scissor_lift
+Equipment rental (allowance),"Concrete vibrator, 1 day per pour",consolidates the concrete around the cage and inside the post-base sleeve,,2,day,0,2,60.0,120.0,,rental_vibrator
+Site and temporary works,"Ship auger bit 13/16 in x 24 in, and six 24 in bar clamps",the longest holes pass through 15-1/2 in of wood; clamps hold braces and blocks while drilling,,1,lot,0,1,190.0,190.0,,auger_bit_clamps
+Equipment rental (allowance),"Walk-behind trencher, 24 in, 1 day",,,1,day,0,1,250.0,250.0,,rental_trencher

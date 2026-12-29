@@ -83,10 +83,9 @@ def hardware_codes(p: P, g: P, q: P) -> list[P]:
         ("washer", f"Round washer {d} in", q.round_washers),
         ("plate", "Plate washer 3 x 3 in", q.plate_washers),
         ("sds", f"{f.rafter_post_screw} screw, 1/4 x {frac(f.rafter_post_screw_length_in)} in", q.sds_rafter + q.sds_ply),
-        ("sdws", "Structural wood screw, 4-1/2 in", q.ply_row_screws + q.block_screws),
-        ("screw4", "Structural wood screw, 4 in", q.blocking_screws),
+        ("sdws", "Structural wood screw, 4 in", q.ply_row_screws + q.block_screws + q.blocking_screws),
         ("nail16", "16d nail, 3-1/2 in", q.nails_16d_rafters + q.nails_16d_blocking),
-        ("nail10", "10d nail, 2-1/2 in", q.strap_nails),
+        ("nail10", "Strap nail, 0.148 x 2-1/2 in", q.strap_nails),
         ("nail_conn", "Connector nail, 1-1/2 in", q.tie_nails),
         ("strap", f"{cn.strap} strap, {cn.strap_length_in} in", q.straps),
         ("tie", f"{f.rafter_tie} hurricane tie", q.ties),
@@ -97,14 +96,14 @@ def hardware_codes(p: P, g: P, q: P) -> list[P]:
         ("rail", f"{r.model} rail, {r.stock_length_in // 12} ft", q.rail_pieces),
         ("splice", "Rail splice", q.rail_splices),
         ("mid", "Mid clamp", q.mid_clamps),
-        ("end", "End clamp with stopper sleeve", q.end_clamps),
+        ("end", "End clamp", q.end_clamps),
         ("lug", "Grounding lug", q.lugs),
         ("cap", "Rail end cap", q.end_caps),
         ("panel", "Solar panel", q.panels),
         ("vertical", f"{fd.rebar_vertical} bar, {frac(foundation.cage(p, g).vertical_len_in)} in", q.rebar_verticals),
         ("rebar_tie", f"{fd.rebar_tie} tie, {fd.rebar_cage_square_in} in square", q.rebar_ties),
         ("tube", f"Form tube, {fd.pier_dia_in} in x {fd.form_tube_length_in} in", q.posts),
-        ("paver", "Paver, 16 x 16 x 3 in", q.posts),
+        ("paver", "Concrete pad, 16 x 16 x 3 in", q.posts),
     ]
     return [P(code=str(i + 1), key=k, name=n, qty=qty) for i, (k, n, qty) in enumerate(rows)]
 
@@ -358,6 +357,7 @@ def _draw_base(kit: Kit, pic: Pic, st: Step):
     pic.dim(v, (-r - 0.5, 0, top - fd.form_tube_length_in), (-r - 0.5, 0, top), (-190, 0), f"{fd.form_tube_length_in} in")
     pic.tag(v, (-r - 0.5, 0, top - 16), kit.hw["tube"].code, (-70, 40))
     pic.tag(v, (g.post_w / 2 + 0.2, -g.post_w / 2, g.z_post_bot + cn.mpb_sleeve_height_in / 2), kit.hw["base"].code, (150, -30))
+    pic.tag(v, (6, -8, -fd.pier_depth_in + fd.rebar_cover_in / 2), kit.hw["paver"].code, (150, 30))
     pic.note(v, (0, -g.post_w / 2 - 0.2, g.z_post_bot), f"standoff plate {frac(kit.p.frame.post_base_standoff_in)} in above\nthe finished concrete", (-270, -60), ha="right")
     pic.note(v, (-r - 18, -g.post_w / 2 - 2, g.z_post_bot + 1.5), "2x4 frame on stakes,\nnot touching the tube", (-60, -190), ha="right")
     pic.note(v, (0, -g.post_w / 2, g.z_post_bot + 40), "4 ft mast: plumb both ways,\nthen lift it out before the pour", (120, -30))
@@ -879,7 +879,7 @@ def _draw_panels(row: str):
         mid = tuple((p0 + p1) / 2 for p0, p1 in zip(a, b))
         pic.note(v, mid, "mid clamp between panels,\non each rail", (-60, 150) if row == "lower" else (-30, -150))
         e = pv[-1].center
-        pic.note(v, (e[0] + g.panel_w / 2, e[1], e[2]), "end clamp with stopper sleeve\nat each rail end", (60, 60 if row == "upper" else 90))
+        pic.note(v, (e[0] + g.panel_w / 2, e[1], e[2]), "end clamp\nat each rail end", (60, 60 if row == "upper" else 90))
         if row == "lower":
             pic.note(v, tuple((p0 + p1) / 2 for p0, p1 in zip(pv[5].center, [q for q in g.panels if q.row == 1][5].center)), f"{frac(kit.p.layout.row_gap_in)} in between the rows", (140, -200))
     return draw
@@ -981,8 +981,8 @@ def _icon(kit: Kit, key: str) -> tuple[list, str]:
         return [r3.box((0, 0, 0), (1, 0, 0), up, (0.25, 3, 3))], "steel"
     if key == "sds":
         return pin(p.frame.rafter_post_screw_length_in, 0.12, 0.3, 0.18, True), "steel"
-    if key in ("sdws", "screw4"):
-        return pin(4.5 if key == "sdws" else 4.0, 0.11, 0.26, 0.1), "steel"
+    if key == "sdws":
+        return pin(4.0, 0.11, 0.26, 0.1), "steel"
     if key.startswith("nail"):
         return pin({"nail16": 3.5, "nail10": 2.5, "nail_conn": 1.5}[key], 0.075, 0.17, 0.05), "steel"
     if key == "strap":
@@ -1095,15 +1095,16 @@ def steps(kit: Kit) -> list[Step]:
              [f"For each pier tie {len(cg.tie_z)} square ties round the outside of {fd.rebar_vertical_count} upright bars: one upright in each corner, the rest between.",
               f"First tie at the top of the bars, then {fd.rebar_tie_top_count - 1} more {fd.rebar_tie_top_spacing_in} in apart, then the rest {fd.rebar_tie_spacing_in} in apart.",
               "If the inspector wants the cages used as grounding electrodes, clamp a 6 AWG bare copper tail to one cage per canopy now, with a clamp listed for rebar in concrete, and bring the tail out above grade. Tie wire is not a connection.",
-              f"The counts in the box are for all {q.posts} cages: {fd.rebar_vertical_count} bars and {len(cg.tie_z)} ties in each."],
+              f"The counts in the box are for all {q.posts} cages: {fd.rebar_vertical_count} bars and {len(cg.tie_z)} ties in each.",
+              f"Now also cast the {q.posts} concrete pads the cages will stand on (step 4): 16 x 16 in and {fd.rebar_cover_in} in thick, from bagged concrete, in a form {fd.rebar_cover_in} in deep. A 2x4 on edge is 3-1/2 in: too deep. Give them a week before they are lowered in."],
              parts=[(q.rebar_verticals, "vertical"), (q.rebar_ties, "rebar_tie")],
-             extra=[("", "tie wire")],
-             tools=["tie wire and pliers"]),
+             extra=[("", "tie wire"), ("", "bagged concrete for the pads")],
+             tools=["tie wire and pliers", "a form 3 in deep and 16 in square inside"]),
         Step("Foundations", "Set the form tube, the cage and the post base", _draw_base,
              [(f"Before any base is cast in: try the foot of every post in a loose base, on the ground. The sleeve is 7-9/16 in inside and a wet 8x8 can be 7-5/8 in. "
                f"Plane the bottom 8 in of a tight post to {frac(g.post_w)} in and brush preservative on the planed faces."),
               f"Cut the form tubes {fd.form_tube_length_in} in long. Set one in the widened top of each hole, its top level at {frac(g.z_pier_top)} in above grade. Brace it. Level all {q.posts} tube tops to each other. Rod crushed stone into the gap round the tube.",
-              f"Lower the paver onto the stone on two cords, flat and centred, and pull the cords out. Lower the cage in next, onto the paver, so the bars stop {fd.rebar_cover_in} in above the stone. It will not pass the base afterwards.",
+              f"Lower the concrete pad onto the stone on two cords, flat and centred, and pull the cords out. Lower the cage in next, onto the pad, so the bars stop {fd.rebar_cover_in} in above the stone. It will not pass the base afterwards.",
               ("Stake a 2x4 frame over the hole, not touching the tube. Hang the post base from it, screwed through the form-board holes in its flanges: exactly on the string lines, square to them, standoff plate "
               f"{frac(f.post_base_standoff_in)} in above the finished concrete."),
               f"Centre the cage on the base, not on the hole, and tie it to the frame: bar tops {frac(fd.rebar_top_cover_in)} in below the top of the tube.",
@@ -1151,7 +1152,7 @@ def steps(kit: Kit) -> list[Step]:
                f"and the top of a south brace ends {frac(tie_gap)} in from the rafter. If the tie reaches more than {frac(tie_gap - TIE_ROOM)} in, stop and ask before cutting."),
               "On the south posts the seat block and the foot block are one long piece (E). On the north posts they are two (F above, G below).",
               (f"Post blocks: screw {f.seat_block_plies} plies together with {bom.BLOCK_SCREWS} structural screws, driven flush from the face that will be outermost and clear of the bolt positions. "
-              "Nothing may stand proud of the face that beds on the post: check the back of each block and file off any screw point that shows."),
+              "Nothing may stand proud of the face that beds on the post: check the back of each block. A 4 in screw stops short of it; if a point shows, a longer screw was used: take it out."),
               "Preservative on every cut end."],
              makes=[(L("brace_ew", "S").qty, L("brace_ew", "S")), (L("brace_ew", "N").qty, L("brace_ew", "N")), *[(lc.qty, lc) for lc in blocks]],
              parts=[(q.block_screws, "sdws")],
@@ -1284,7 +1285,7 @@ def steps(kit: Kit) -> list[Step]:
              [f"Two lines of blocks between the rafters, at {' and '.join(ftin(u) for u in g.blocking_u)} from the low end along the top edge. Cut each block to the gap it fills; preservative on the cut ends.",
               f"Stagger them a rafter thickness so each end can be screwed through the rafter: {bom.BLOCKING_SCREWS // 2} screws each end. Toe-screw at the bent rafters. (The picture draws each line straight; the stagger is not drawn.)",
               blocking_stagger_note(p, g)],
-             parts=[(L("blocking").qty, L("blocking")), (q.blocking_screws, "screw4")],
+             parts=[(L("blocking").qty, L("blocking")), (q.blocking_screws, "sdws")],
              tools=["low-speed drill", "saw"]),
         Step("Rails and panels", "Lag the L-feet to the rafters", _draw_lfeet,
              [(f"Snap lines across the rafter tops at the {len(g.rail_u)} rail positions: {', '.join(ftin(u) for u in g.rail_u)} from the low (south) end of the rafters, along the top edge. "
@@ -1303,7 +1304,7 @@ def steps(kit: Kit) -> list[Step]:
              check=["Torques against the sheet packed with the parts (IronRidge manual in references/racking/)."]),
         Step("Rails and panels", "Clamp the upper row of panels", _draw_panels("upper"),
              ["Work from the scissor lift. If module-level shutdown receivers are used, clip one to each panel frame on the ground first.",
-              "Upper row first, so that no clamp has to be reached over glass. Start at one end with the end clamps and stopper sleeves, then mid clamps between panels.",
+              "Upper row first, so that no clamp has to be reached over glass. Start at one end with the end clamps, then mid clamps between panels.",
               f"Torque every clamp to {p.rail.torque_clamp_in_lb} in-lb as you go. Never leave a panel unclamped.",
               "A panel makes voltage whenever light falls on it. Keep the lead ends capped and apart; never join two panels' leads here."],
              parts=[(lay.cols, "panel"), (q.mid_clamps // lay.rows, "mid"), (q.end_clamps // lay.rows, "end")],
@@ -1438,7 +1439,7 @@ North is always away from the low edge of the roof: the panels face south.
 ## The parts
 
 Quantities in this guide are exact counts for **one canopy**. Buy from the [bill of materials](../bom/bom.csv), which covers both
-canopies and adds spares.
+canopies and adds spares, with the [sourcing guide](sourcing.md) beside it: it says what each part must be and what not to accept.
 
 ![Lumber for one canopy](guide/parts_lumber.png)
 

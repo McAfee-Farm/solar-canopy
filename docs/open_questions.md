@@ -58,6 +58,9 @@ ruling. The author does not set it.
 | O-10 | Choose the rapid-shutdown method with the electrician and the inspector (A-3, M-5). | Ordering shutdown parts | Open |
 | O-11 | Confirm which utility serves the farm. | Interconnection application | Open |
 | O-12 | Call 811 for locates. | Drilling or trenching | Open |
+| O-13 | Get written quotes for the three special orders found while sourcing (2026-12-29): the 8x8 posts surfaced four sides to 7-1/2 in and treated UC4B (a rough-sawn 8x8 does not enter the post base); the kiln-dried 4x6 (no dealer lists it as stock) and 2x12 in 14 ft (one dealer lists only 10, 12 and 16 ft: buy 16 ft if so); and the 10 to 18 in bolts made with a 2 in thread. See [sourcing.md](sourcing.md). | Ordering anything | Open |
+| O-14 | On the two isolators already owned: count the M25 push-outs top and bottom (the gland layout under each isolator assumes four two-wire entries), and check the terminal marking for 8 AWG stranded wire (M-7). | Ordering glands and pull boxes | Open |
+| O-15 | Check the owned MC4 tool kit for Staubli's crimping pliers with the 8 AWG insert (PV-CZM-22100); the bill of materials carries an allowance in case it is not there. Replaces part of O-9. | Wiring | Open |
 
 ## 3. For the engineer of record
 
@@ -79,6 +82,9 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | E-12 | The 3 in bolt spacing across the beam grain at the east-west brace tops (S5-16), and the brace lap on the bent rafter. | Brace top detail | Open |
 | E-13 | The beam plies and the tight butt joint at each strap. | Beam joint detail | Open |
 | E-14 | The roof's height-to-length ratio is just above the range of the wind figure used. | Wind coefficients | Open |
+| E-15 | Concrete durability: the piers are designed for 3,000 psi; is that enough for the freeze-thaw exposure class of pier tops outdoors (ACI 318 Table 19.3.2.1), or should a stronger exterior mix be specified? The sourcing guide tells the buyer to accept the plant's 4,000 to 4,500 psi exterior mix. | Mix specification; no check gets worse | Open (found while sourcing, 2026-12-29) |
+| E-16 | The beam splice strap (MSTA36Z) on pressure-treated beams: the sourcing researcher reports that ESR-2105 puts use with preservative-treated lumber outside its scope (section 5.5) and limits moisture to 19 % (section 3.5.2). Is the ZMAX strap with hot-dip galvanized nails acceptable on Simpson's own recommendation? | Strap or another splice detail | Open (2026-12-29) |
+| E-17 | The L-foot rating comes from IronRidge's letter for an L-foot on a flashing over roof decking. Here it sits on a rubber pad on the top edge of a treated rafter. Is the rating usable, and does IronRidge agree (M-6)? | L-foot row is at 0.85 | Open (2026-12-29) |
 
 ## 4. For manufacturers
 
@@ -90,6 +96,9 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | M-4 | Simpson Strong-Tie | G185 coating (bases, ties, straps) and the SDS screw coating against UC4A and UC4B lumber outdoors; the flange width of the H10A (O-5). | Ordering hardware | Open |
 | M-5 | EG4 | Start-up and curtailment at 464 V open-circuit; approved rapid-shutdown receivers and signal range; one stop contact for two inverters; arc-fault detection on 300 ft runs. | Ordering shutdown parts | Open |
 | M-6 | IronRidge | XR100 rails, L-feet and clamps on a timber canopy: acceptance and bonding listing. | Ordering racking | Open |
+| M-7 | IMO | SI32 isolator: the number of M25 entries on the 4-pole enclosure, and whether its terminals accept 8 AWG 19-strand PV wire directly or need ferrules (their table lists 12 to 6 AWG for flexible conductors only). | Ordering glands | Open (2026-12-29) |
+| M-8 | Simpson Strong-Tie | Their general guidance recommends stainless steel for connectors and fasteners against UC4B-treated wood, the MPB88Z is not made in stainless, and neither is the 4-1/2 in SDS screw at the post tops (the base's own 3 in screw is: SDS25300SS, ESR-2236 Table 1). The SDS coating is recognized only up to ACQ at 0.40 pcf (ESR-2236 section 4.2). May the stainless 3 in screw be used in the base, and what do they recommend for a ZMAX MPB88Z on a UC4B 8x8 post outdoors (adds to M-4)? | Ordering bases | Open (2026-12-29) |
+| M-9 | EG4 | Does the FlexBOSS18 have surge protection on its PV inputs, and of what rating (the manual lists "surge protection" without one)? Is a second stop contact needed for two inverters, or is the stop button wired to the master only as their rapid-shutdown wiring guide shows (adds to M-5)? | Ordering surge protectors and shutdown parts | Open (2026-12-29) |
 
 ## 5. For authorities and the utility
 
@@ -107,4 +116,5 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | W-1 | The build-guide corrections made after its first review (round 6, G-1 to G-30) have not been reviewed again. | Open |
 | W-2 | Build-guide pictures still to draw or improve: ply-screw layout (G-6), temporary brace layout (G-14), hurricane tie (G-22), clamp and splice detail (G-23); smaller label points G-27, G-28, G-30. | Open |
 | W-3 | No Simpson document for the three-term post-base sum is in `references/`; the documents call it this design's reading until M-3 is answered. | Open |
-| W-4 | Prices are estimates, not quotes. | Open |
+| W-4 | Prices are estimates, not quotes. Several were corrected on 2026-12-29 from sellers' pages (the estimate rose from about $37,800 to about $43,000); kiln-dried lumber, surfaced posts and made-to-order bolts still need quotes (O-13). | Open |
+| W-5 | Sourcing guide: products whose page could not be read (most big-box sites refuse automated reading) are marked "not verified" in [sourcing.md](sourcing.md). Confirm each with the seller when ordering. | Open |

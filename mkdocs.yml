@@ -41,6 +41,7 @@ nav:
   - Proposal: docs/proposal.md
   - Build guide: docs/build_guide.md
   - Assembly notes: docs/assembly.md
+  - Sourcing guide: docs/sourcing.md
   - Calculations:
       - Structural: docs/calcs/structural.md
       - Solar production: docs/calcs/solar.md

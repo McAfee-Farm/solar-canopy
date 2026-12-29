@@ -138,7 +138,7 @@ def test_new_joints_are_checked_and_counted(p, g, result, materials_list):
     need = (len(g.screws) + len(g.ply_screws)) * p.layout.modules
     assert need <= screws["qty_total"] <= 1.15 * need
     assert items[p.connectors.strap]["qty_total"] == g.beam_splices * p.layout.modules == 4 * p.layout.modules
-    nails = next(v for k, v in items.items() if k.startswith("10d common nail"))
+    nails = next(v for k, v in items.items() if k.startswith("Strap nail"))
     assert nails["qty_total"] >= g.beam_splices * 2 * p.connectors.strap_nails_per_side * p.layout.modules
 
 

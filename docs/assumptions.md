@@ -87,7 +87,7 @@ For the reviewing engineer and for anyone changing the design. Items marked **co
   transfer to the post equally, so the block carries a quarter of it between neighbouring bolts (0.47). If the brace bolts passed
   nothing to the post directly the row would be at 0.95. They do pass through the post, so the lower figure is used; NDS 3.4.3.3 is
   written for beams, and is applied to the block by analogy. Two more things the row assumes: the three plies of the block act
-  as one piece (they are tied by the four bolts and the laminating screws only), and the bolts share equally, which holes
+  as one piece (they are tied by the four bolts and the laminating screws only; a 4 in screw from the outer face reaches 1 in into the back ply, so there the bolts do the work), and the bolts share equally, which holes
   1/16 in oversize do not guarantee (if one brace bolt bore alone the block would be far over). Drilling the block and the post
   together, with the holes no more than 1/32 in over the bolt, makes the sharing real. **For the engineer to confirm.**
 - **Torsional stiffness of the posts.** The frame is analysed with the solid section's Saint-Venant stiffness and again with

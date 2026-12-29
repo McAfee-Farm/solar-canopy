@@ -57,7 +57,7 @@ North is always away from the low edge of the roof: the panels face south.
 ## The parts
 
 Quantities in this guide are exact counts for **one canopy**. Buy from the [bill of materials](../bom/bom.csv), which covers both
-canopies and adds spares.
+canopies and adds spares, with the [sourcing guide](sourcing.md) beside it: it says what each part must be and what not to accept.
 
 ![Lumber for one canopy](guide/parts_lumber.png)
 
@@ -91,28 +91,27 @@ canopies and adds spares.
 | 7 | Round washer 3/4 in | 344 |
 | 8 | Plate washer 3 x 3 in | 64 |
 | 9 | Simpson SDS25412 screw, 1/4 x 4-1/2 in | 160 |
-| 10 | Structural wood screw, 4-1/2 in | 328 |
-| 11 | Structural wood screw, 4 in | 108 |
-| 12 | 16d nail, 3-1/2 in | 292 |
-| 13 | 10d nail, 2-1/2 in | 96 |
-| 14 | Connector nail, 1-1/2 in | 432 |
-| 15 | Simpson MSTA36Z strap, 36 in | 4 |
-| 16 | Simpson H10AZ hurricane tie | 24 |
-| 17 | Simpson MPB88Z post base, with its 36 screws | 8 |
-| 18 | L-foot with T-bolt and nut | 56 |
-| 19 | Lag screw 5/16 x 4 in, stainless | 56 |
-| 20 | Rubber pad, 2 x 4 in | 56 |
-| 21 | IronRidge XR100 rail, 14 ft | 12 |
-| 22 | Rail splice | 8 |
-| 23 | Mid clamp | 36 |
-| 24 | End clamp with stopper sleeve | 8 |
-| 25 | Grounding lug | 4 |
-| 26 | Rail end cap | 8 |
-| 27 | Solar panel | 20 |
-| 28 | #4 bar, 61-1/2 in | 64 |
-| 29 | #3 tie, 14 in square | 56 |
-| 30 | Form tube, 30 in x 42 in | 8 |
-| 31 | Paver, 16 x 16 x 3 in | 8 |
+| 10 | Structural wood screw, 4 in | 436 |
+| 11 | 16d nail, 3-1/2 in | 292 |
+| 12 | Strap nail, 0.148 x 2-1/2 in | 96 |
+| 13 | Connector nail, 1-1/2 in | 432 |
+| 14 | Simpson MSTA36Z strap, 36 in | 4 |
+| 15 | Simpson H10AZ hurricane tie | 24 |
+| 16 | Simpson MPB88Z post base, with its 36 screws | 8 |
+| 17 | L-foot with T-bolt and nut | 56 |
+| 18 | Lag screw 5/16 x 4 in, stainless | 56 |
+| 19 | Rubber pad, 2 x 4 in | 56 |
+| 20 | IronRidge XR100 rail, 14 ft | 12 |
+| 21 | Rail splice | 8 |
+| 22 | Mid clamp | 36 |
+| 23 | End clamp | 8 |
+| 24 | Grounding lug | 4 |
+| 25 | Rail end cap | 8 |
+| 26 | Solar panel | 20 |
+| 27 | #4 bar, 61-1/2 in | 64 |
+| 28 | #3 tie, 14 in square | 56 |
+| 29 | Form tube, 30 in x 42 in | 8 |
+| 30 | Concrete pad, 16 x 16 x 3 in | 8 |
 
 **Which bolt goes where.** All bolts are 3/4 in hot-dip galvanized hex bolts with a plain shank. Do not use threaded rod or carriage
 bolts. The head goes against the first piece listed. The washers under the nut matter: they let the nut tighten with room left for a
@@ -192,16 +191,18 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 64 | 28 | #4 bar, 61-1/2 in |
-| 56 | 29 | #3 tie, 14 in square |
+| 64 | 27 | #4 bar, 61-1/2 in |
+| 56 | 28 | #3 tie, 14 in square |
 |  |  | tie wire |
+|  |  | bagged concrete for the pads |
 
-Tools: tie wire and pliers.
+Tools: tie wire and pliers; a form 3 in deep and 16 in square inside.
 
 1. For each pier tie 7 square ties round the outside of 8 upright bars: one upright in each corner, the rest between.
 2. First tie at the top of the bars, then 2 more 4 in apart, then the rest 12 in apart.
 3. If the inspector wants the cages used as grounding electrodes, clamp a 6 AWG bare copper tail to one cage per canopy now, with a clamp listed for rebar in concrete, and bring the tail out above grade. Tie wire is not a connection.
 4. The counts in the box are for all 8 cages: 8 bars and 7 ties in each.
+5. Now also cast the 8 concrete pads the cages will stand on (step 4): 16 x 16 in and 3 in thick, from bagged concrete, in a form 3 in deep. A 2x4 on edge is 3-1/2 in: too deep. Give them a week before they are lowered in.
 
 ### Step 4. Set the form tube, the cage and the post base
 
@@ -211,16 +212,16 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 8 | 30 | Form tube, 30 in x 42 in |
-| 8 | 31 | Paver, 16 x 16 x 3 in |
-| 8 | 17 | Simpson MPB88Z post base, with its 36 screws |
+| 8 | 29 | Form tube, 30 in x 42 in |
+| 8 | 30 | Concrete pad, 16 x 16 x 3 in |
+| 8 | 16 | Simpson MPB88Z post base, with its 36 screws |
 | 1 |  | 4 ft mast cut from an 8x8, used at each pier in turn |
 
 Tools: 4 ft level; string lines; 2x4s and stakes.
 
 1. Before any base is cast in: try the foot of every post in a loose base, on the ground. The sleeve is 7-9/16 in inside and a wet 8x8 can be 7-5/8 in. Plane the bottom 8 in of a tight post to 7-1/2 in and brush preservative on the planed faces.
 2. Cut the form tubes 42 in long. Set one in the widened top of each hole, its top level at 6 in above grade. Brace it. Level all 8 tube tops to each other. Rod crushed stone into the gap round the tube.
-3. Lower the paver onto the stone on two cords, flat and centred, and pull the cords out. Lower the cage in next, onto the paver, so the bars stop 3 in above the stone. It will not pass the base afterwards.
+3. Lower the concrete pad onto the stone on two cords, flat and centred, and pull the cords out. Lower the cage in next, onto the pad, so the bars stop 3 in above the stone. It will not pass the base afterwards.
 4. Stake a 2x4 frame over the hole, not touching the tube. Hang the post base from it, screwed through the form-board holes in its flanges: exactly on the string lines, square to them, standoff plate 1 in above the finished concrete.
 5. Centre the cage on the base, not on the hole, and tie it to the frame: bar tops 1-1/2 in below the top of the tube.
 6. Stand a 4 ft length of 8x8 in the base as a mast and fix it with two of the base's screws. Plumb it both ways, brace the base (not the mast), check again. Then take the screws out and lift the mast out.
@@ -330,14 +331,14 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 96 | 10 | Structural wood screw, 4-1/2 in |
+| 96 | 10 | Structural wood screw, 4 in |
 
 Tools: circular saw; low-speed drill.
 
 1. East-west braces: square ends. Do not trim the corners: the bolts need the end distance.
 2. Before cutting the south braces, measure a hurricane tie. The part that nails to the beam face is drawn reaching 1-3/4 in to each side of the rafter, and the top of a south brace ends 2-1/2 in from the rafter. If the tie reaches more than 2 in, stop and ask before cutting.
 3. On the south posts the seat block and the foot block are one long piece (E). On the north posts they are two (F above, G below).
-4. Post blocks: screw 3 plies together with 8 structural screws, driven flush from the face that will be outermost and clear of the bolt positions. Nothing may stand proud of the face that beds on the post: check the back of each block and file off any screw point that shows.
+4. Post blocks: screw 3 plies together with 8 structural screws, driven flush from the face that will be outermost and clear of the bolt positions. Nothing may stand proud of the face that beds on the post: check the back of each block. A 4 in screw stops short of it; if a point shows, a longer screw was used: take it out.
 5. Preservative on every cut end.
 
 ## Posts
@@ -428,7 +429,7 @@ You need:
 |---|---|---|
 | 12 | C | Beam ply, end bays, 2x12 x 12'-4 1/2" |
 | 6 | D | Beam ply, middle bay, 2x12 x 11'-9" |
-| 232 | 10 | Structural wood screw, 4-1/2 in |
+| 232 | 10 | Structural wood screw, 4 in |
 
 Tools: scissor lift; bar clamps; low-speed drill; saw.
 
@@ -445,8 +446,8 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 4 | 15 | Simpson MSTA36Z strap, 36 in |
-| 96 | 13 | 10d nail, 2-1/2 in |
+| 4 | 14 | Simpson MSTA36Z strap, 36 in |
+| 96 | 12 | Strap nail, 0.148 x 2-1/2 in |
 | 64 | 9 | Simpson SDS25412 screw, 1/4 x 4-1/2 in |
 
 Tools: scissor lift; palm nailer; low-speed 1/2 in drill with a 3/8 in hex driver (not an impact driver).
@@ -509,7 +510,7 @@ You need:
 | Qty | Code | Part |
 |---|---|---|
 | 8 | H | Rafter, 2x12 x 12'-0" |
-| 64 | 12 | 16d nail, 3-1/2 in |
+| 64 | 11 | 16d nail, 3-1/2 in |
 
 Tools: scissor lift; bar clamps; palm nailer.
 
@@ -621,7 +622,7 @@ You need:
 | Qty | Code | Part |
 |---|---|---|
 | 6 | H | Rafter, 2x12 x 12'-0" |
-| 48 | 12 | 16d nail, 3-1/2 in |
+| 48 | 11 | 16d nail, 3-1/2 in |
 
 Tools: scissor lift; palm nailer.
 
@@ -637,8 +638,8 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 24 | 16 | Simpson H10AZ hurricane tie |
-| 432 | 14 | Connector nail, 1-1/2 in |
+| 24 | 15 | Simpson H10AZ hurricane tie |
+| 432 | 13 | Connector nail, 1-1/2 in |
 
 Tools: scissor lift; palm nailer; hammer.
 
@@ -655,7 +656,7 @@ You need:
 | Qty | Code | Part |
 |---|---|---|
 | 18 | N | Seat blocking, 2x10 x 3'-6 1/2" |
-| 180 | 12 | 16d nail, 3-1/2 in |
+| 180 | 11 | 16d nail, 3-1/2 in |
 
 Tools: scissor lift; palm nailer; saw.
 
@@ -672,7 +673,7 @@ You need:
 | Qty | Code | Part |
 |---|---|---|
 | 18 | P | Mid-span blocking, 2x12 x 3'-6 1/2" |
-| 108 | 11 | Structural wood screw, 4 in |
+| 108 | 10 | Structural wood screw, 4 in |
 
 Tools: scissor lift; low-speed drill; saw.
 
@@ -690,9 +691,9 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 56 | 18 | L-foot with T-bolt and nut |
-| 56 | 20 | Rubber pad, 2 x 4 in |
-| 56 | 19 | Lag screw 5/16 x 4 in, stainless |
+| 56 | 17 | L-foot with T-bolt and nut |
+| 56 | 19 | Rubber pad, 2 x 4 in |
+| 56 | 18 | Lag screw 5/16 x 4 in, stainless |
 |  |  | roofing sealant |
 
 Tools: scissor lift; chalk line; drill with 7/32 in bit; socket wrench; sealant gun.
@@ -709,9 +710,9 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 12 | 21 | IronRidge XR100 rail, 14 ft |
-| 8 | 22 | Rail splice |
-| 4 | 25 | Grounding lug |
+| 12 | 20 | IronRidge XR100 rail, 14 ft |
+| 8 | 21 | Rail splice |
+| 4 | 24 | Grounding lug |
 
 Tools: scissor lift; torque wrench; string; metal-cutting saw.
 
@@ -733,14 +734,14 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 10 | 27 | Solar panel |
-| 18 | 23 | Mid clamp |
-| 4 | 24 | End clamp with stopper sleeve |
+| 10 | 26 | Solar panel |
+| 18 | 22 | Mid clamp |
+| 4 | 23 | End clamp |
 
 Tools: scissor lift; torque wrench.
 
 1. Work from the scissor lift. If module-level shutdown receivers are used, clip one to each panel frame on the ground first.
-2. Upper row first, so that no clamp has to be reached over glass. Start at one end with the end clamps and stopper sleeves, then mid clamps between panels.
+2. Upper row first, so that no clamp has to be reached over glass. Start at one end with the end clamps, then mid clamps between panels.
 3. Torque every clamp to 80 in-lb as you go. Never leave a panel unclamped.
 4. A panel makes voltage whenever light falls on it. Keep the lead ends capped and apart; never join two panels' leads here.
 
@@ -752,10 +753,10 @@ You need:
 
 | Qty | Code | Part |
 |---|---|---|
-| 10 | 27 | Solar panel |
-| 18 | 23 | Mid clamp |
-| 4 | 24 | End clamp with stopper sleeve |
-| 8 | 26 | Rail end cap |
+| 10 | 26 | Solar panel |
+| 18 | 22 | Mid clamp |
+| 4 | 23 | End clamp |
+| 8 | 25 | Rail end cap |
 
 Tools: scissor lift; torque wrench; wire clips; metal-cutting saw.
 
