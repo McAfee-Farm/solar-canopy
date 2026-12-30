@@ -1,0 +1,718 @@
+# Study variants for the comparison of framing and access options:  python -m canopy.study
+#
+# Each [[variant]] starts from design/params.toml and changes only the keys under its `set` table (dotted names).
+# NONE OF THESE IS AN APPROVED CONSTRUCTION DIMENSION. The design as filed is design/params.toml with no change
+# (variant "filed"). Results are written to docs/study/. See docs/study/comparison.md and docs/review.md rounds 8 to 11.
+#
+# loads = "adopted": the variant also takes every key of [adopted_loads] below (its own `set` wins where both name a key).
+# kind = "rows"   : every check row of canopy/design.py (the frame keeps its filed joints, so the rows apply)
+# kind = "screen" : frame model only (post bases, piers, sway, diagonal forces). Used where the bracing is ideal members
+#                   with no designed connection: the joint rows would mean nothing.
+# kind = "open"   : the centred open frame: every row of canopy/open_frame.py instead of design.py
+# target          : the figure an earlier in-memory trial reported (docs/review.md), to be reproduced. Text only.
+
+# The loading adopted for design development (review round 11). It differs from the design as filed in three ways:
+# the roof load reaches the rafters where the rails sit, shared as a continuous rail shares it; north-south wind also
+# acts on the posts, both beam lines and the knee braces, without shelter (review S8-1, question E-18); and the posts' share of the east-west force
+# acts along the posts. The shelter factor for the rafters behind the windward one stays at the filed 0.3 (E-9).
+[adopted_loads]
+"model.roof_load_path" = "rails"
+"model.ns_member_drag" = "framing"
+"model.ew_drag_at" = "members"
+
+# --------------------------------------------------------------------------- reproduction of review rounds 8 to 10
+[[variant]]
+id = "filed"
+group = "reproduce"
+title = "Design as filed"
+target = "round 8: tight base 0.894, play in both directions 1.30"
+
+[[variant]]
+id = "r8_shelter_050"
+group = "reproduce"
+title = "Filed, sheltered rafters at 0.50 of full drag (east-west wind)"
+target = "round 8 S8-1: base 1.032, interior beam bolts 1.049, splice strap 1.010, ply screws 1.018"
+[variant.set]
+"design_criteria.ew_shielding_factor" = 0.5
+
+[[variant]]
+id = "r8_post_drag"
+group = "reproduce"
+title = "Filed, direct north-south wind on the posts"
+target = "round 8 S8-1: base 1.028, D+0.6W180CA"
+[variant.set]
+"model.ns_member_drag" = "posts"
+
+[[variant]]
+id = "r8_clear_96"
+group = "reproduce"
+title = "Filed, 96 in clear under the south beam"
+target = "round 8 B8-1: base 0.952, worst play estimate 1.33"
+[variant.set]
+"frame.clear_height_in" = 96
+
+[[variant]]
+id = "r10_long_rafters"
+group = "reproduce"
+title = "14 ft rafters and 36 in piers, nothing else changed"
+target = "round 10 S10-3: field and bent rafter 1.269 and 1.081"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+
+[[variant]]
+id = "r10_wide"
+group = "reproduce"
+title = "Wide trial: 14 ft rafters, 36 in piers, blocking at 43, 78 and 121 in, rails at the quarter points"
+target = "round 10 S10-3: rafters 0.832 and 0.794, tight base 0.986, play 1.352"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795   # 477 mm, the nominal quarter point: a trial position, not a verified clamp location (M-10)
+
+[[variant]]
+id = "r10_wide_field_drag_050"
+group = "reproduce"
+title = "Wide trial, loads on the panel field only, north-south post drag, shelter factor 0.50"
+target = "round 10 S10-3: rafters 0.937 and 0.949, tight base 1.164"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"model.roof_load_path" = "panel_field"
+"model.ns_member_drag" = "posts"
+"design_criteria.ew_shielding_factor" = 0.5
+
+[[variant]]
+id = "r10_wide_roof_cross"
+group = "reproduce"
+title = "The same with ideal crossing diagonals between the post tops of each roof bay"
+target = "round 10 S10-3: base 1.087, beam splice transfer screws 1.611"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"model.roof_load_path" = "panel_field"
+"model.ns_member_drag" = "posts"
+"design_criteria.ew_shielding_factor" = 0.5
+"model.roof_cross_area_factor" = 1.0
+
+[[variant]]
+id = "r10_wide_mirrored"
+group = "reproduce"
+kind = "screen"
+title = "Wide trial with the beams and east-west braces mirrored on the inner post faces, base twist free, full rafter drag, roof crosses"
+target = "round 10 S10-3: tight spring base about 1.29 (loosely specified: ideal links, loads spread along the rafters)"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"design_criteria.ew_shielding_factor" = 1.0
+"model.ew_system" = "paired"
+"model.base_twist_free" = true
+"model.roof_cross_area_factor" = 1.0
+
+[[variant]]
+id = "r9_stalls_100"
+group = "reproduce"
+kind = "screen"
+title = "Option A screening (round 9): knee braces idle, ideal X in every bent and both sides of the middle bay, roof X, 100 % stiffness"
+target = "round 9 S9-1: 0.736 all through the base, 0.302 post only, uplift 3,703 lb, movement 0.037 in"
+[variant.set]
+"model.knee_ew_idle" = true
+"model.knee_ns_idle" = true
+"model.base_twist_free" = true
+"model.ns_member_drag" = "posts"
+"design_criteria.ew_shielding_factor" = 1.0
+"model.roof_cross_area_factor" = 1.0
+"model.wall_x" = "stalls"
+"model.wall_x_area_factor" = 1.0
+"model.diag_release_rx" = true
+
+[[variant]]
+id = "r9_stalls_025"
+group = "reproduce"
+kind = "screen"
+title = "The same at 25 % of the diagonal stiffness"
+target = "round 9 S9-1: 0.742, 0.326, 3,649 lb, 0.128 in"
+[variant.set]
+"model.knee_ew_idle" = true
+"model.knee_ns_idle" = true
+"model.base_twist_free" = true
+"model.ns_member_drag" = "posts"
+"design_criteria.ew_shielding_factor" = 1.0
+"model.roof_cross_area_factor" = 0.25
+"model.wall_x" = "stalls"
+"model.wall_x_area_factor" = 0.25
+"model.diag_release_rx" = true
+
+[[variant]]
+id = "r9_stalls_010"
+group = "reproduce"
+kind = "screen"
+title = "The same at 10 %"
+target = "round 9 S9-1: 0.800, 0.384, 3,539 lb, 0.291 in"
+[variant.set]
+"model.knee_ew_idle" = true
+"model.knee_ns_idle" = true
+"model.base_twist_free" = true
+"model.ns_member_drag" = "posts"
+"design_criteria.ew_shielding_factor" = 1.0
+"model.roof_cross_area_factor" = 0.10
+"model.wall_x" = "stalls"
+"model.wall_x_area_factor" = 0.10
+"model.diag_release_rx" = true
+
+[[variant]]
+id = "r9_stalls_005"
+group = "reproduce"
+kind = "screen"
+title = "The same at 5 %"
+target = "round 9 S9-1: 0.928, 0.577, 3,377 lb, 0.519 in"
+[variant.set]
+"model.knee_ew_idle" = true
+"model.knee_ns_idle" = true
+"model.base_twist_free" = true
+"model.ns_member_drag" = "posts"
+"design_criteria.ew_shielding_factor" = 1.0
+"model.roof_cross_area_factor" = 0.05
+"model.wall_x" = "stalls"
+"model.wall_x_area_factor" = 0.05
+"model.diag_release_rx" = true
+
+[[variant]]
+id = "filed_rails"
+group = "loading"
+title = "Filed, roof load at the rails with continuous-rail reactions (nothing else changed)"
+[variant.set]
+"model.roof_load_path" = "rails"
+
+# --------------------------------------------------------------------------- design development (review round 11)
+# Access letters as in CLAUDE_HANDOFF.md and docs/open_questions.md O-17: C = three open bays and an east-west passage
+# under the roof; B = three stalls entered from the south or north, no east-west passage; A = two stalls and a braced
+# middle bay. (Proposal section 3 uses the same letters for array arrangements: unrelated.)
+
+[[variant]]
+id = "filed_adopted"
+group = "develop"
+loads = "adopted"
+access = "filed"
+title = "Design as filed, adopted loading"
+
+[[variant]]
+id = "filed_all_drag"
+group = "sensitivity"
+loads = "adopted"
+access = "filed"
+title = "Design as filed, adopted loading plus wind on every rib inside the roof depth"
+[variant.set]
+"model.ns_member_drag" = "all"
+
+[[variant]]
+id = "c_wide96"
+group = "develop"
+loads = "adopted"
+access = "C"
+title = "C: 14 ft rafters, 36 in piers, 96 in under the south beam, filed knee braces"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+
+[[variant]]
+id = "c_wide96_twist_free"
+group = "develop"
+loads = "adopted"
+access = "C"
+title = "C, post bases free to twist"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"model.base_twist_free" = true
+
+[[variant]]
+id = "c_wide96_paired"
+group = "develop"
+kind = "screen"
+loads = "adopted"
+access = "C"
+title = "C with a second beam and east-west brace on the inner post faces, post bases free to twist"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"model.base_twist_free" = true
+"model.ew_system" = "paired"
+
+[[variant]]
+id = "c_wide96_soft_base"
+group = "sensitivity"
+loads = "adopted"
+access = "C"
+title = "C, post bases at a quarter of the published rotational stiffness (what a near-hinge would do; not a product)"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"connectors.mpb_rot_stiffness_lbin_per_rad" = 1378750
+
+[[variant]]
+id = "b_bents_on_post"
+group = "develop"
+loads = "adopted"
+access = "B"
+title = "B: a 6x6 diagonal in every bent, on the posts' centreline, joined to the posts 18 in above the piers, north-south knee braces left out, 96 in"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "bents"
+
+[[variant]]
+id = "b_bents_pier_anchor"
+group = "develop"
+loads = "adopted"
+access = "B"
+title = "B with each diagonal on the posts' centreline and anchored to its pier (no anchor designed), 36 in piers 6 ft deep"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "bents"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+
+[[variant]]
+id = "b_bents_pier_anchor_twist_free"
+group = "develop"
+loads = "adopted"
+access = "B"
+title = "The same, post bases free to twist"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "bents"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.base_twist_free" = true
+
+[[variant]]
+id = "b_bents_pier_anchor_050"
+group = "sensitivity"
+loads = "adopted"
+access = "B"
+title = "B anchored to the piers, sheltered rafters at 0.50"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "bents"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"design_criteria.ew_shielding_factor" = 0.5
+
+[[variant]]
+id = "b_bents_pier_anchor_all_drag"
+group = "sensitivity"
+loads = "adopted"
+access = "B"
+title = "B anchored to the piers, wind on every rib inside the roof depth"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "bents"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.ns_member_drag" = "all"
+
+[[variant]]
+id = "a_stalls_pier_anchor"
+group = "develop"
+loads = "adopted"
+access = "A"
+title = "A: diagonals on the posts' centreline in every bent and on both long sides of the middle bay, anchored to the piers, no knee braces, 36 in piers 6 ft deep"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.knee_ew_idle" = true
+"model.wall_brace" = "stalls"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+
+[[variant]]
+id = "a_stalls_pier_anchor_knees"
+group = "develop"
+loads = "adopted"
+access = "A"
+title = "A with the east-west knee braces kept"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "stalls"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+
+[[variant]]
+id = "a_stalls_pier_anchor_twist_free"
+group = "develop"
+loads = "adopted"
+access = "A"
+title = "A without knee braces, post bases free to twist"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.knee_ew_idle" = true
+"model.wall_brace" = "stalls"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.base_twist_free" = true
+
+# ---- added after the independent review of round 11 (F11-2, F11-3, F11-6)
+
+[[variant]]
+id = "filed_leeward_shelter_030"
+group = "sensitivity"
+loads = "adopted"
+access = "filed"
+title = "Design as filed, leeward beam and knee braces at 0.30 of the full wind"
+[variant.set]
+"model.ns_framing_shelter" = 0.3
+
+[[variant]]
+id = "c_wide96_leeward_shelter_030"
+group = "sensitivity"
+loads = "adopted"
+access = "C"
+title = "C, leeward beam and knee braces at 0.30 of the full wind"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"model.ns_framing_shelter" = 0.3
+
+[[variant]]
+id = "c_wide96_twist_free_grip"
+group = "sensitivity"
+loads = "adopted"
+access = "C"
+title = "C, bases free to twist, bent rafters gripping the posts rigidly (upper bound)"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"model.base_twist_free" = true
+"model.rafter_weak_axis_factor" = 1.0
+
+[[variant]]
+id = "b_bents_pier_anchor_twist_free_grip"
+group = "sensitivity"
+loads = "adopted"
+access = "B"
+title = "B anchored to the piers, bases free to twist, bent rafters gripping the posts rigidly (upper bound)"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "bents"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.base_twist_free" = true
+"model.rafter_weak_axis_factor" = 1.0
+
+[[variant]]
+id = "a_stalls_pier_anchor_twist_free_grip"
+group = "sensitivity"
+loads = "adopted"
+access = "A"
+title = "A without knee braces, bases free to twist, bent rafters gripping the posts rigidly (upper bound)"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.knee_ew_idle" = true
+"model.wall_brace" = "stalls"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.base_twist_free" = true
+"model.rafter_weak_axis_factor" = 1.0
+
+[[variant]]
+id = "b_bents_pier_anchor_lapped"
+group = "develop"
+loads = "adopted"
+access = "B"
+title = "B anchored to the piers, each diagonal a single 6x6 lapped on one post face"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.wall_brace" = "bents"
+"model.wall_brace_foot_in" = 0.0
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.wall_brace_offset_in" = 6.5
+
+[[variant]]
+id = "a_stalls_pier_anchor_lapped"
+group = "develop"
+loads = "adopted"
+access = "A"
+title = "A without knee braces, each diagonal a single 6x6 lapped on one post face"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.knee_ew_idle" = true
+"model.wall_brace" = "stalls"
+"model.wall_brace_foot_in" = 0.0
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.wall_brace_offset_in" = 6.5
+
+[[variant]]
+id = "a_stalls_pier_anchor_050"
+group = "sensitivity"
+loads = "adopted"
+access = "A"
+title = "A without knee braces, anchored to the piers, sheltered rafters at 0.50"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.knee_ew_idle" = true
+"model.wall_brace" = "stalls"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"design_criteria.ew_shielding_factor" = 0.5
+
+[[variant]]
+id = "a_stalls_pier_anchor_all_drag"
+group = "sensitivity"
+loads = "adopted"
+access = "A"
+title = "A without knee braces, anchored to the piers, wind on every rib inside the roof depth"
+[variant.set]
+"frame.clear_height_in" = 96
+"model.knee_ns_idle" = true
+"model.knee_ew_idle" = true
+"model.wall_brace" = "stalls"
+"model.wall_brace_foot_in" = 0.0
+"model.wall_brace_foot_clear_in" = 4.25
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"model.ns_member_drag" = "all"
+
+# ---- review round 13: the open frame on hinged bases. Its rows come from canopy/open_frame.py and the steel parts of
+# design/open_frame.toml; every row is the worst of five assumptions about the bases and the posts' torsional stiffness.
+
+[[variant]]
+id = "d_open_8x8"
+group = "develop"
+kind = "open"
+loads = "adopted"
+access = "D"
+title = "D: open frame with beams, braces and posts in one plane, joined by fabricated steel, on hinged bases free to twist; 8x8 No.1 posts"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"frame.beam_on_post_line" = true
+"frame.brace_ns" = "8x8"
+"frame.brace_ns_drop_south_in" = 50
+"frame.brace_ns_run_south_in" = 50
+"frame.brace_ns_drop_north_in" = 63
+"frame.brace_ns_run_north_in" = 54
+"frame.brace_ew_drop_south_in" = 27.5
+"frame.brace_ew_drop_north_in" = 62.5
+"model.ew_system" = "centred"
+"model.bent_rafter_plies" = 4
+"model.beam_end_bolts_in" = 5.5
+"frame.brace_ew" = "steel pair of 2x1.5x3/16 tubes"
+"model.diag_release_rx" = true
+"model.base_twist_free" = true
+"frame.post" = "8x8 No.1"
+
+[[variant]]
+id = "d_open_10x10"
+group = "develop"
+kind = "open"
+loads = "adopted"
+access = "D"
+title = "D: open frame with beams, braces and posts in one plane, joined by fabricated steel, on hinged bases free to twist; 10x10 No.2 posts"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"frame.beam_on_post_line" = true
+"frame.brace_ns" = "10x10"
+"frame.brace_ns_drop_south_in" = 50
+"frame.brace_ns_run_south_in" = 50
+"frame.brace_ns_drop_north_in" = 63
+"frame.brace_ns_run_north_in" = 54
+"frame.brace_ew_drop_south_in" = 27.5
+"frame.brace_ew_drop_north_in" = 62.5
+"model.ew_system" = "centred"
+"model.bent_rafter_plies" = 4
+"model.beam_end_bolts_in" = 5.5
+"frame.brace_ew" = "steel pair of 2x1.5x3/16 tubes"
+"model.diag_release_rx" = true
+"model.base_twist_free" = true
+"frame.post" = "10x10"
+
+[[variant]]
+id = "d_open_8x8_all_drag"
+group = "sensitivity"
+kind = "open"
+loads = "adopted"
+access = "D"
+title = "D with 8x8 No.1 posts, wind on every rib inside the roof depth"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"frame.beam_on_post_line" = true
+"frame.brace_ns" = "8x8"
+"frame.brace_ns_drop_south_in" = 50
+"frame.brace_ns_run_south_in" = 50
+"frame.brace_ns_drop_north_in" = 63
+"frame.brace_ns_run_north_in" = 54
+"frame.brace_ew_drop_south_in" = 27.5
+"frame.brace_ew_drop_north_in" = 62.5
+"model.ew_system" = "centred"
+"model.bent_rafter_plies" = 4
+"model.beam_end_bolts_in" = 5.5
+"frame.brace_ew" = "steel pair of 2x1.5x3/16 tubes"
+"model.diag_release_rx" = true
+"model.base_twist_free" = true
+"frame.post" = "8x8 No.1"
+"model.ns_member_drag" = "all"
+
+[[variant]]
+id = "d_open_10x10_all_drag"
+group = "sensitivity"
+kind = "open"
+loads = "adopted"
+access = "D"
+title = "D with 10x10 posts, wind on every rib inside the roof depth"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"frame.beam_on_post_line" = true
+"frame.brace_ns" = "10x10"
+"frame.brace_ns_drop_south_in" = 50
+"frame.brace_ns_run_south_in" = 50
+"frame.brace_ns_drop_north_in" = 63
+"frame.brace_ns_run_north_in" = 54
+"frame.brace_ew_drop_south_in" = 27.5
+"frame.brace_ew_drop_north_in" = 62.5
+"model.ew_system" = "centred"
+"model.bent_rafter_plies" = 4
+"model.beam_end_bolts_in" = 5.5
+"frame.brace_ew" = "steel pair of 2x1.5x3/16 tubes"
+"model.diag_release_rx" = true
+"model.base_twist_free" = true
+"frame.post" = "10x10"
+"model.ns_member_drag" = "all"
+
+[[variant]]
+id = "d_open_8x8_050"
+group = "sensitivity"
+kind = "open"
+loads = "adopted"
+access = "D"
+title = "D with 8x8 No.1 posts, sheltered rafters at 0.50"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"frame.beam_on_post_line" = true
+"frame.brace_ns" = "8x8"
+"frame.brace_ns_drop_south_in" = 50
+"frame.brace_ns_run_south_in" = 50
+"frame.brace_ns_drop_north_in" = 63
+"frame.brace_ns_run_north_in" = 54
+"frame.brace_ew_drop_south_in" = 27.5
+"frame.brace_ew_drop_north_in" = 62.5
+"model.ew_system" = "centred"
+"model.bent_rafter_plies" = 4
+"model.beam_end_bolts_in" = 5.5
+"frame.brace_ew" = "steel pair of 2x1.5x3/16 tubes"
+"model.diag_release_rx" = true
+"model.base_twist_free" = true
+"frame.post" = "8x8 No.1"
+"design_criteria.ew_shielding_factor" = 0.5
+
+[[variant]]
+id = "d_open_8x8_no2"
+group = "sensitivity"
+kind = "open"
+loads = "adopted"
+access = "D"
+title = "D with ordinary 8x8 No.2 posts"
+[variant.set]
+"frame.rafter_length_in" = 168
+"foundation.pier_dia_in" = 36
+"foundation.pier_depth_in" = 72
+"frame.rafter_blocking_u_in" = [43.0, 78.0, 121.0]
+"layout.rail_from_panel_end_in" = 18.7795
+"frame.clear_height_in" = 96
+"frame.beam_on_post_line" = true
+"frame.brace_ns" = "8x8"
+"frame.brace_ns_drop_south_in" = 50
+"frame.brace_ns_run_south_in" = 50
+"frame.brace_ns_drop_north_in" = 63
+"frame.brace_ns_run_north_in" = 54
+"frame.brace_ew_drop_south_in" = 27.5
+"frame.brace_ew_drop_north_in" = 62.5
+"model.ew_system" = "centred"
+"model.bent_rafter_plies" = 4
+"model.beam_end_bolts_in" = 5.5
+"frame.brace_ew" = "steel pair of 2x1.5x3/16 tubes"
+"model.diag_release_rx" = true
+"model.base_twist_free" = true
+"frame.post" = "8x8"

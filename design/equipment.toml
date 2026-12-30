@@ -1,0 +1,95 @@
+# Vehicles that may pass under or between the canopies, for canopy/access.py. Inches unless the key says otherwise.
+# A profile is a list of steps up the vehicle: over the height range z_in the vehicle is full_width_in wide, centred on
+# its own centreline. "source" says where a number was read; ASSUMED marks a number that is on no sheet: measure the
+# machine (docs/open_questions.md, O-18). Rollover protection (ROPS) is always taken UPRIGHT, never folded.
+
+[allowances]                    # taken off the bare geometric room to give the room left for driving
+steering_each_side_in = 6.0     # ASSUMED: wander of a driver going straight at walking speed; no turning
+tolerance_each_side_in = 1.0    # ASSUMED: piers, posts and timber out of position, and bow
+cross_slope_pct = 2.0           # ASSUMED: ground falling sideways leans the vehicle by this share of the height, to either side.
+                                # Covers the lean only: the clear heights must be held above the highest ground on the path
+vertical_in = 2.0               # ASSUMED: ruts, bounce, tire size and beam sag, taken off the headroom
+
+[hardware]                      # what stands out from the timber and concrete
+post_base_each_face_in = 0.5    # ASSUMED: steel sleeve and screw heads beyond each post face (ESR-3050 gives the sleeve height; within the pier outline)
+
+[bollards]                      # the bill of materials has four, on the lane side; their positions are NOT in the geometry
+diameter_in = 4.5               # design/sourcing.toml: 4 in Schedule 40 pipe, 4-1/2 in outside
+height_in = 48.0                # 7 ft pipe set about 3 ft deep (design/sourcing.toml)
+gap_from_pier_in = 6.0          # ASSUMED: clear gap between the pier's face and the bollard, on the lane side, in line with the post row
+
+[conduit_guard]                 # isolator, pull box and riser on the north post nearest the lane, on the face away from the lane
+depth_in = 8.0                  # ASSUMED: how far the boxes and any guard stand out from the post face, into the end bay
+width_in = 10.0                 # ASSUMED: along the face, centred on the post
+top_in = 72.0                   # ASSUMED: top above grade
+
+# ---- New Holland T2410 ------------------------------------------------------------------------------------------------
+# references/datasheets/New_Holland_T2410_dimensions_p1.png, block "DIMENSIONS (with R4 TIRES)", column BOOMER 4055/T2410:
+#   Overall length, 3-pt. raised   137.3 in
+#   Overall width (minimum)         71.6 in   (the narrowest wheel setting: other settings and tires are wider)
+#   Height to top of ROPS           91.4 in
+#   Height to top of cab            88.25 in
+# The sheet gives no width for the ROPS or the cab, no height for tires or fenders, and no loader or implement.
+
+[[vehicles]]
+key = "t2410_rops_box"
+name = "New Holland T2410, ROPS upright, full width to the top"
+source = "New_Holland_T2410_dimensions_p1.png: overall width (minimum), height to top of ROPS, overall length"
+note = "Screening case: the whole height is taken as wide as the tires, so no width is guessed. No loader or implement."
+length_in = 137.3
+drawing = true                  # the vehicle shown on the access drawing
+steps = [{ part = "whole tractor", z_in = [0.0, 91.4], full_width_in = 71.6 }]
+
+[[vehicles]]
+key = "t2410_rops"
+name = "New Holland T2410, ROPS upright, narrower above the fenders"
+source = "as above; the step is ASSUMED"
+note = "The height of the step and the ROPS width are ASSUMED."
+length_in = 137.3
+steps = [
+  { part = "tires, fenders and body", z_in = [0.0, 60.0], full_width_in = 71.6 },   # 60 in ASSUMED: about the height of an 18.4-24 rear tire with its fender
+  { part = "ROPS", z_in = [60.0, 91.4], full_width_in = 56.0 },                     # 56 in ASSUMED: not on the sheet
+]
+
+[[vehicles]]
+key = "t2410_cab"
+name = "New Holland T2410, cab"
+source = "New_Holland_T2410_dimensions_p1.png: height to top of cab; the step is ASSUMED"
+note = "The height of the step and the cab width are ASSUMED; mirrors are not included."
+length_in = 137.3
+steps = [
+  { part = "tires, fenders and body", z_in = [0.0, 60.0], full_width_in = 71.6 },   # 60 in ASSUMED
+  { part = "cab", z_in = [60.0, 88.25], full_width_in = 64.0 },                     # 64 in ASSUMED: not on the sheet
+]
+
+# ---- Cat 420F ---------------------------------------------------------------------------------------------------------
+# references/datasheets/Caterpillar_420F_AEHQ6846_00.pdf, read from the millimetre columns (the inch columns are rounded):
+#   pp. 13-14  Overall width                              2322 mm =  91.42 in (printed 7'7")
+#   pp. 13-14  Overall transport height, standard stick   3577 mm = 140.83 in (printed 11'9")
+#   pp. 13-14  Overall transport height, extendible stick 3631 mm = 142.95 in (printed 11'11")
+#   pp. 13-14  Height to top of cab/canopy                2819 mm = 110.98 in (printed 9'3")
+#   p. 14      Overall transport length, longest          7279 mm = 286.57 in
+#   p. 15      Overall bucket width, widest               2425 mm =  95.47 in (printed 95")
+# Which bucket and stick the family's machine has is not recorded: the widest bucket is used with both sticks.
+
+[[vehicles]]
+key = "cat_420f_std"
+name = "Cat 420F, standard stick, transport position"
+source = "Caterpillar_420F_AEHQ6846_00.pdf pp. 13-15"
+note = "Optional: outdoor route only. Bucket carry height and the width of the backhoe above the cab are ASSUMED."
+length_in = 286.57
+steps = [
+  { part = "loader bucket", z_in = [0.0, 48.0], full_width_in = 95.47 },            # 48 in ASSUMED: top of the bucket when carried
+  { part = "body, cab and folded backhoe", z_in = [48.0, 140.83], full_width_in = 91.42 },   # full width to the top ASSUMED (upper bound)
+]
+
+[[vehicles]]
+key = "cat_420f_ext"
+name = "Cat 420F, extendible stick, transport position"
+source = "Caterpillar_420F_AEHQ6846_00.pdf pp. 13-15"
+note = "Optional: outdoor route only. Bucket carry height and the width of the backhoe above the cab are ASSUMED."
+length_in = 286.57
+steps = [
+  { part = "loader bucket", z_in = [0.0, 48.0], full_width_in = 95.47 },            # 48 in ASSUMED
+  { part = "body, cab and folded backhoe", z_in = [48.0, 142.95], full_width_in = 91.42 },   # full width to the top ASSUMED (upper bound)
+]

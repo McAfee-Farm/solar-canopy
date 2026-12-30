@@ -93,6 +93,42 @@ emin = 440000
 cfu = 1.0
 timber = true
 
+[lumber."8x8 No.1"]      # study only (design/variants.toml): not in the design as filed. NDS Supplement Table 4D, 5x5 and larger
+grade = "SYP No.1 (5x5 and larger)"
+fb = 1350
+ft = 900
+fv = 165
+fc_perp = 375
+fc = 825
+e = 1500000
+emin = 550000
+cfu = 1.0
+timber = true
+
+[lumber."10x10"]         # study only (design/variants.toml): not in the design as filed
+grade = "SYP No.2 (5x5 and larger)"
+fb = 850
+ft = 550
+fv = 165
+fc_perp = 375
+fc = 525
+e = 1200000
+emin = 440000
+cfu = 1.0
+timber = true
+
+[lumber."steel pair of 2x1.5x3/16 tubes"]   # study only: two ASTM A500 grade B tubes side by side, entered so that the frame model can carry them.
+grade = "steel"                  # Seen as 4.75 in wide over both and 2 in deep. e gives that outline the tubes' axial stiffness (29e6 x 2.06 / 9.5)
+fb = 1
+ft = 1
+fv = 1
+fc_perp = 1
+fc = 1
+e = 6290000
+emin = 6290000
+cfu = 1.0
+timber = true
+
 [wet_service]
 # dimension lumber, NDS Supplement Table 4B adjustment factors
 fb = 0.85                # 1.0 where Fb <= 1150 psi

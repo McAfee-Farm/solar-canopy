@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-CF
+D0
   9
 $SURFTAB1
  70
@@ -3253,7 +3253,7 @@ ACAD
   0
 APPID
   5
-CC
+CD
 330
 3
 100
@@ -3267,7 +3267,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-CD
+CE
 330
 3
 100
@@ -6921,6 +6921,36 @@ C-1  Site layout (schematic, not to survey). North is up.
 100
 AcDbText
   0
+TEXT
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+0.0
+ 20
+-8.0
+ 30
+0.0
+ 40
+5.0
+  1
+CONSTRUCTION HOLD: not for construction or ordering. See docs/study/comparison.md
+ 11
+0.0
+ 21
+-8.0
+ 31
+0.0
+100
+AcDbText
+  0
 ENDSEC
   0
 SECTION
@@ -8011,7 +8041,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-CE
+CF
   0
 DICTIONARYVAR
   5
@@ -8727,7 +8757,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-CE
+CF
 330
 2D
 100

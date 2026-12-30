@@ -46,6 +46,7 @@ nav:
       - Structural: docs/calcs/structural.md
       - Solar production: docs/calcs/solar.md
       - Electrical: docs/calcs/electrical.md
+  - Comparison study: docs/study/comparison.md
   - Assumptions: docs/assumptions.md
   - Open questions: docs/open_questions.md
   - Review log: docs/review.md

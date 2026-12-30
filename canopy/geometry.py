@@ -13,9 +13,10 @@ from __future__ import annotations
 
 import itertools
 import math
+import tomllib
 from dataclasses import asdict, dataclass, field
 
-from .params import MM_PER_IN, P
+from .params import MM_PER_IN, ROOT, P, _wrap
 
 # actual (dressed) sizes, inches: (thickness, depth)
 SECTIONS = {
@@ -28,6 +29,9 @@ SECTIONS = {
     "2x12": (1.5, 11.25),
     "6x6": (5.5, 5.5),
     "8x8": (7.5, 7.5),
+    "8x8 No.1": (7.5, 7.5),  # study only: the better grade of the same post
+    "10x10": (9.5, 9.5),
+    "steel pair of 2x1.5x3/16 tubes": (4.75, 2.0),  # study only: outline of the two tubes and the slot between them
 }
 STOCK_LENGTHS_FT = (8, 10, 12, 14, 16, 20)
 
@@ -137,9 +141,9 @@ def build(p: P) -> P:
     nb = f.bays
     npost = nb + 1
     g.post_x = [(i - nb / 2) * f.bay_in for i in range(npost)]
-    g.y_post_s = g.y_beam_s + beam_w / 2 + pw / 2
-    g.y_post_n = g.y_beam_n - beam_w / 2 - pw / 2
-    g.beam_ecc = beam_w / 2 + pw / 2  # beam centreline to post centreline
+    g.beam_ecc = 0.0 if f.get("beam_on_post_line", False) else beam_w / 2 + pw / 2  # beam centreline to post centreline
+    g.y_post_s = g.y_beam_s + g.beam_ecc
+    g.y_post_n = g.y_beam_n - g.beam_ecc
     g.post_spacing_ns = g.y_post_n - g.y_post_s
     g.z_pier_top = f.pier_projection_in
     g.z_post_bot = g.z_pier_top + f.post_base_standoff_in
@@ -438,7 +442,84 @@ def build(p: P) -> P:
     g.site_length = n * g.array_w + (n - 1) * p.layout.module_gap_ft * 12
     g.pt = pt
     g.zc = zc
+    if f.get("beam_on_post_line", False):
+        _centred(p, g)
     return g
+
+
+def open_steel() -> P:
+    """Steel parts of the study's open frame (design/open_frame.toml)."""
+    with open(ROOT / "design" / "open_frame.toml", "rb") as fh:
+        doc = _wrap(tomllib.load(fh))
+    doc.part = [_wrap(q) for q in doc.part]
+    return doc
+
+
+def _ns_cut(p: P, g: P, ln: str, st: P) -> P:
+    """Where the timber of a north-south brace starts and stops, and where its bolts go (in, along the brace).
+
+    Foot distances run from the point where the brace's centreline meets the post's face, head distances from the point
+    where it meets the rafter's centreline. The timber is cut square. At the foot its nearest corner clears the bolt heads
+    on the bracket; at the head the bolts are far enough down the brace for their nuts to miss the rafter's lower edge."""
+    q, b = st.ns_brace, SECTIONS[p.frame.brace_ns][1]
+    d, bg = st.steel.bolt_dia_in, g.brace_ns[ln]
+    a, ar = math.radians(bg.angle_deg), math.radians(bg.angle_to_rafter)
+    end = 7 * d  # NDS 12.5.1: full value of softwood pulling along the grain
+    start = (q.back_plate_t_in + q.head_room_in + b / 2 * math.sin(a)) / math.cos(a)
+    foot = [start + end + k * q.brace_bolt_spacing_in for k in range(q.bolts_in_brace)]
+    first = (g.rafter_d / 2 + q.nut_room_in) / math.sin(ar)
+    head = [first + k * q.brace_bolt_spacing_in for k in range(q.bolts_in_brace)]
+    stop = first - end
+    face_to_rafter = bg.length - g.post_w / 2 / math.cos(a)
+    return P(start=start, foot_bolts=foot, stop=stop, head_bolts=head, end_dist=end, timber=face_to_rafter - start - stop, face_to_rafter=face_to_rafter,
+             between=face_to_rafter - foot[-1] - head[-1], corner_to_rafter_line=stop * math.sin(ar) - b / 2 * math.cos(ar))
+
+
+def _centred(p: P, g: P) -> None:
+    """Study only: beams, braces and posts in one plane per line, in place of the filed members beside the posts.
+
+    Beams hang between the faces of the posts, the bent rafters stand on both sides of the post head's sleeve (more plies if
+    asked for), one north-south brace as wide as the post runs between them in line with the post, and pairs of steel tubes rise from
+    the posts to the underside of the beams in the same plane, one at an end post and two at an interior one. The other steel
+    parts of design/open_frame.toml are not solids here. The filed bolts, blocks and straps go."""
+    f, st = p.frame, open_steel()
+    pw, rb, bd = g.post_w, SECTIONS[f.rafter][0], g.beam_d
+    assert SECTIONS[f.brace_ns][0] == pw, "the north-south brace has to be as wide as the post: the plates on it are flush with the sleeve"
+    keep = [q for q in g.members if q.role not in ("beam", "seat_block", "foot_block", "brace_ns", "brace_ew", "rafter_bent")]
+    out = []
+    slope_n = (0.0, -math.sin(g.theta), math.cos(g.theta))
+    plies = p.get("model", {}).get("bent_rafter_plies", 2)
+    assert plies % 2 == 0
+    g.rafter_standoff = st.head.plate_t_in  # the sleeve is between the post and the rafters
+    for i, x in enumerate(g.post_x):
+        for sx, side in ((-1, "W"), (1, "E")):
+            for k in range(plies // 2):
+                xr = x + sx * (pw / 2 + g.rafter_standoff + rb * (k + 0.5))
+                out.append(Member(f"RB{i + 1}{side}{k + 1}", "rafter_bent", f.rafter, g.pt(xr, 0), g.pt(xr, f.rafter_length_in), slope_n))
+    gap = st.hanger.beam_set_back_in  # room for the hanger's bolt heads between beam end and post
+    g.beam_breaks = list(g.post_x)
+    g.beam_end_ext = pw / 2
+    g.ns_cut = P()
+    for ln, yp, zt, sgn in (("S", g.y_post_s, g.z_beam_s_top, 1), ("N", g.y_post_n, g.z_beam_n_top, -1)):
+        zm = zt - bd / 2
+        for j, (xa, xb) in enumerate(itertools.pairwise(g.post_x)):
+            for ply in range(f.beam_plies):
+                y = yp - g.beam_w / 2 + SECTIONS[f.beam][0] * (ply + 0.5)
+                out.append(Member(f"B{ln}{j + 1}{'abc'[ply]}", "beam", f.beam, (xa + pw / 2 + gap, y, zm), (xb - pw / 2 - gap, y, zm), (0, 0, 1)))
+        kn, ke = g.brace_ns[ln], g.brace_ew[ln]
+        cut = g.ns_cut[ln] = _ns_cut(p, g, ln, st)
+        for i, x in enumerate(g.post_x):
+            (ya, za), (yb, zb) = kn.a, kn.b  # working points on the centrelines of post and rafter
+            uy, uz = (yb - ya) / kn.length, (zb - za) / kn.length
+            s0, s1 = kn.length - cut.face_to_rafter + cut.start, kn.length - cut.stop
+            out.append(Member(f"KN{ln}{i + 1}", "brace_ns", f.brace_ns, (x, ya + s0 * uy, za + s0 * uz), (x, ya + s1 * uy, za + s1 * uz), (0, -sgn * uz, abs(uy))))
+            for d in (-1, 1):
+                if 0 <= i + d < len(g.post_x):
+                    r2 = math.sqrt(0.5)
+                    out.append(Member(f"KE{ln}{i + 1}{'W' if d < 0 else 'E'}", "brace_ew", f.brace_ew, (x + d * pw / 2, yp, ke.z_post + pw / 2),
+                                      (x + d * (ke.drop - bd / 2), yp, ke.z_beam - bd / 2), (-d * r2, 0, r2)))
+    g.members = keep + out
+    g.bolts, g.screws, g.ply_screws, g.beam_splices = [], [], [], 0
 
 
 def summary(p: P, g: P) -> dict:

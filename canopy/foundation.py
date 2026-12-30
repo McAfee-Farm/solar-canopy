@@ -22,7 +22,12 @@ def embedment_required_ft(shear_lb: float, h_ft: float, dia_ft: float, lateral_p
     return d
 
 
-def pier(p: P, g: P) -> P:
+WATER_PCF = 62.4
+
+
+def pier(p: P, g: P, groundwater_at_grade: bool = False) -> P:
+    """Weights and soil resistances of one pier. groundwater_at_grade adds `buoyant_weight_lb`: the pier's weight with
+    the part below grade under water."""
     fd = p.foundation
     dia = fd.pier_dia_in / 12
     depth = fd.pier_depth_in / 12
@@ -34,8 +39,11 @@ def pier(p: P, g: P) -> P:
     eff = max(depth - no_grip / 12, 0)
     friction = fd.soil_cohesion_psf * math.pi * dia * eff
     net_weight = area * depth * (fd.concrete_pcf - fd.soil_pcf) + area * proj * fd.concrete_pcf
-    return P(dia_ft=dia, depth_ft=depth, area_ft2=area, weight_lb=weight, friction_lb=friction, net_weight_lb=net_weight,
-             bearing_lb=fd.soil_bearing_psf * area, volume_ft3=area * (depth + proj), no_grip_in=no_grip)
+    out = P(dia_ft=dia, depth_ft=depth, area_ft2=area, weight_lb=weight, friction_lb=friction, net_weight_lb=net_weight,
+            bearing_lb=fd.soil_bearing_psf * area, volume_ft3=area * (depth + proj), no_grip_in=no_grip)
+    if groundwater_at_grade:
+        out.buoyant_weight_lb = weight - area * depth * WATER_PCF
+    return out
 
 
 def cage(p: P, g: P) -> P:

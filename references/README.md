@@ -5,13 +5,17 @@ Manufacturer documents are revised from time to time; check for a newer edition 
 
 | File | What it is | Used for | Source |
 |---|---|---|---|
-| `datasheets/Aptos_DNA-120-BF10-460W_datasheet_Ref121924.pdf` | PV module datasheet | Electrical ratings, dimensions, weight, mechanical load, clamp zone | https://www.aptossolar.com/wp-content/uploads/2025/01/DNA-120-BF10-460W_Datasheet_Ref.121924.pdf |
+| `datasheets/New_Holland_T2410_dimensions_p1.png` | New Holland Boomer 4000 and T2400 specifications, p. 1 | R4 tire dimensions for access study, saved 2026-12-29 | https://www.manualsdir.com/screens/202901/1.png |
+| `datasheets/Caterpillar_420F_AEHQ6846_00.pdf` | Caterpillar 420F and 420F IT specifications | Transport dimensions and bucket options, pp. 13–15, saved 2026-12-29 | https://d3is8fue1tbsks.cloudfront.net/PDF/Caterpillar/420F.pdf |
+| `datasheets/Aptos_DNA-120-BF10-460W_datasheet_Ref121924.pdf` | PV module datasheet | Electrical ratings, dimensions, weight, mechanical load, mounting holes | https://www.aptossolar.com/wp-content/uploads/2025/01/DNA-120-BF10-460W_Datasheet_Ref.121924.pdf |
+| `datasheets/Aptos_M10_single_glass_installation_060925.pdf` | Aptos installation manual | Round 8, saved 2026-12-29. Clamping and overcurrent guidance, pp. 1–4, 9–10. Confirm applicability to delivered revision. | https://www.aptossolar.com/wp-content/uploads/2025/06/108120132144_Single-Glass_Installation-Manual_060925.pdf |
+| `datasheets/Aptos_DNA-120-BF10-460W_datasheet_Ref01052026.pdf` | Revised module datasheet | Round 8, saved 2026-12-29. Identification only pending nameplate check. | https://www.aptossolar.com/wp-content/uploads/2026/01/DNA-120-BF10-460W_Datasheet_WRef.01052026.pdf |
 | `datasheets/EG4_FlexBOSS18_spec_sheet_v1.0.9.pdf` | Inverter specification sheet | MPPT count, current and voltage limits | https://eg4electronics.com/wp-content/uploads/2024/12/EG4-FlexBOSS18-Hybrid-Inverter-Spec-Sheet.pdf |
 | `datasheets/EG4_FlexBOSS18_user_manual_v1.1.3.pdf` | Inverter manual | String rules, terminals, rapid-shutdown transmitter | https://eg4electronics.com/wp-content/uploads/2024/12/EG4-FlexBOSS18-Hybrid-Inverter-User-Manual.pdf |
 | `electrical/IMO_SI32_DC_isolator_manual.pdf` | DC isolator manual | Ratings by wiring configuration, terminals | https://signaturesolar.com/content/IMO/1576001-manual.pdf |
 | `electrical/Staubli_MC4_barrel_crimp_spec.pdf` | MC4 connector specification | Wire range, ratings | https://signaturesolar.com/content/documents/Staubli/SOL-Barrel-Crimp-11014098-en.pdf |
 | `code_reports/ICC-ES_ESR-3050_Simpson_post_bases_MPBZ_CBSQ.pdf` | Evaluation report, Simpson MPBZ moment post base | Allowable loads, stiffness, pedestal and reinforcement (Table 11, Fig. 11A) | https://icc-es.org/wp-content/uploads/report-directory/ESR-3050.pdf |
-| `code_reports/ICC-ES_ESR-4239_PermaColumn_SturdiWall_brackets.pdf` | Evaluation report, Perma-Column Sturdi-Wall and Sturdi-Wall Plus post brackets (issued April 2020; check for a current edition) | Alternative post base looked at after review round 4 and not adopted: shear and uplift values, Table 2; no moment value in the report | https://www.midwestpermacolumn.com/wp-content/uploads/2022/08/ESR-4239-Sturdi-Wall-Products.pdf |
+| `code_reports/ICC-ES_ESR-4239_PermaColumn_SturdiWall_brackets.pdf` | Evaluation report, Perma-Column Sturdi-Wall and Sturdi-Wall Plus post brackets (issued April 2020; **superseded** by the 2025 edition listed under "Post base alternatives") | Alternative post base looked at after review round 4 and not adopted: shear and uplift values, Table 2; no moment value in the report | https://www.midwestpermacolumn.com/wp-content/uploads/2022/08/ESR-4239-Sturdi-Wall-Products.pdf |
 | `datasheets/PermaColumn_SturdiWall_design_and_use_guide_2020.pdf` | Maker's design guide for the same brackets (17 MB) | SWP88: bending 49,430 lb-in about one axis only, dry service, stiffness 4,400 in-k/rad (Table 15.1 and its footnotes) | https://www.midwestpermacolumn.com/wp-content/uploads/2022/07/SW-Design-and-Use-Guide-2020-8.pdf |
 | `code_reports/ICC-ES_ESR-2613_Simpson_hurricane_ties_H10A.pdf` | Evaluation report, Simpson hurricane ties | H10A allowable loads | https://icc-es.org/wp-content/uploads/report-directory/ESR-2613.pdf |
 | `code_reports/ICC-ES_ESR-1622_Simpson_ABU_post_bases.pdf` | Evaluation report, Simpson ABU standoff bases | Why a standoff base was not used (uplift rating) | https://icc-es.org/wp-content/uploads/report-directory/ESR-1622.pdf |
@@ -33,6 +37,22 @@ Code, ACI 318-19. The calculation documents cite the sections used.
 
 Not found in a citable form: a datasheet for the 8 AWG PV wire (product page:
 https://signaturesolar.com/500-ft-8-awg-copper-pv-wire-black-and-red-30-amp/). Read the ratings off the wire jacket.
+
+## Post base alternatives (round 11)
+
+Saved on 29 December 2026 while looking for a base that could carry an open frame (comparison study, section 7).
+
+| File | What it is | Used for | Source |
+|---|---|---|---|
+| `code_reports/ICC-ES_ESR-4239_PermaColumn_SturdiWall_brackets_rev2026-02.pdf` | Evaluation report, Perma-Column Sturdi-Wall and Sturdi-Wall Plus (reissued April 2025, revised February 2026; supersedes the 2020 copy) | Post base alternatives, saved 2026-12-29: SWP88 moment 4,120 lb-ft about one axis and stiffness 6,500 lb-ft/deg, dry service (Table 2, p. 5); SW88 not designed for moment (section 4.1.1, Table 1) | https://icc-es.org/wp-content/uploads/report-directory/ESR-4239.pdf |
+| `code_reports/ICC-ES_ESR-4238_PermaColumn_precast_columns.pdf` | Evaluation report, Perma-Column precast concrete columns | Post base alternatives, saved 2026-12-29: note only, bracket values in Table 3, p. 7 | https://icc-es.org/wp-content/uploads/report-directory/ESR-4238.pdf |
+| `code_reports/ICC-ES_ESR-2787_MiTek_cast-in-place_column_bases.pdf` | Evaluation report, MiTek cast-in-place connectors and column bases | Post base alternatives, saved 2026-12-29: connection must be considered pinned (section 4.1.4, p. 5); sizes to 6x6 | https://icc-es.org/wp-content/uploads/report-directory/ESR-2787.pdf |
+| `code_reports/ICC-ES_ESR-3449_MiTek_caps_and_bases.pdf` | Evaluation report, MiTek caps and bases (Florida filing copy) | Post base alternatives, saved 2026-12-29: PAU88 has no moment or lateral capacity (Table 7, p. 13) | https://www.floridabuilding.org/upload/PR_Tech_Docs/FL17239_R11_AE_ESR-3449%20rev%20Aug%2026.pdf |
+| `code_reports/TER-1648_OZCO_8x8_post_base.pdf` | Technical evaluation report, OZCO 8x8 post base (2012 IBC) | Post base alternatives, saved 2026-12-29: uplift, lateral and download (Table 1, p. 2) | https://ozcobp.com/wp-content/uploads/2021/10/TER-1648_OZCObp-8X8-PB-LS.pdf |
+| `datasheets/Rothoblaas_X10_post_base_USA_NDS_2025-04.pdf` | Rothoblaas X10 post base, US design values | Post base alternatives, saved 2026-12-29: two-axis moment and tested stiffness (pp. 4-5) | https://www.rothoblaas.com/attachments/298710-product-321/04-x10-technical-data-sheet-us-usa-nds.pdf |
+| `datasheets/Rothoblaas_F70_post_base_USA_NDS_2025-11.pdf` | Rothoblaas F70 post base, US design values | Post base alternatives, saved 2026-12-29: one-axis moment and stiffness (p. 6) | https://www.rothoblaas.com/attachments/281903-product-793/11_F70_USA.pdf |
+| `datasheets/MiTek_USP_column_bases_catalog_2020_p88-91.pdf` | MiTek USP catalog pages, column bases (2020) | Post base alternatives, saved 2026-12-29: KCB88 and KCBQ88 uplift; not designed for moment (pp. 88-89) | https://www.mitek-us.com/wp-content/uploads/files/pdf/catalog/2020/04-Caps%20and%20Bases/Caps%20and%20Bases_Column%20Bases.pdf |
+| `datasheets/Simpson_CB_column_base_C-C-2019.pdf` | Simpson CB column base catalog pages (2019, distributor-hosted copy) | Post base alternatives, saved 2026-12-29: CB88 uplift (pp. 78-79) | https://supplyhog.nyc3.cdn.digitaloceanspaces.com/orgill/docs/Simpson_Strong_Tie_100318716_Specification_Sheet.pdf |
 
 ## Sourcing guide documents
 

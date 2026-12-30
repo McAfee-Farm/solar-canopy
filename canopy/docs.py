@@ -126,9 +126,9 @@ def proposal(c: P) -> str:
     else:
         taller_verdict = (f"still passes every check, with less in hand: the highest ratio that moves is {tl.worst.item} ({tl.worst.check}), "
                           f"from {tl.worst_before:.2f} to {tl.worst.ratio:.2f}")
-    taller_txt = (f"**You asked for about 8 ft.** The south beam is at {f.clear_height_in / 12:.1f} ft to keep reserve in the south posts; headroom is "
-                  f"{geo['clear_in_lane_at_south_posts_ft']:.1f} ft or more everywhere north of that beam. Raising the whole frame {tl.clear_in - f.clear_height_in:g} in, "
-                  f"for {tl.clear_in / 12:.1f} ft under the south beam, {taller_verdict}. Stock lengths do not change. It is one number in the parameter file: "
+    taller_txt = (f"**You asked for about 8 ft.** The south beam is at {f.clear_height_in / 12:.1f} ft to keep reserve in the south posts; under the rafters it is "
+                  f"{geo['clear_in_lane_at_south_posts_ft']:.1f} ft or more north of that beam, except where the knee braces and the north beam come lower. Raising the whole frame {tl.clear_in - f.clear_height_in:g} in, "
+                  f"for {tl.clear_in / 12:.1f} ft under the south beam, {taller_verdict} **on the loading as filed**; with wind on the framing neither height passes (construction hold). Stock lengths do not change. It is one number in the parameter file: "
                   "decide it with the engineer.")
     cost_rows = [[k, f"${v:,.0f}"] for k, v in b.cost_by_category.items() if v > 0] + [["**Total to buy**", f"**${b.cost_total:,.0f}**"]]
     opt_rows = [[o["option"], o["layout"], f"{o['length_ft']:.0f} ft", f"{o['depth_ft']:.0f} ft", f"{o['high_edge_ft']:.1f} ft", o["mutual_shading"], o["verdict"]]
@@ -179,9 +179,9 @@ The low (south) edge of the panels is {geo['low_edge_height_ft']:.1f} ft above g
 | Array | {n_mod * n_pan} x {p.panel.pmax_w} W = {kw:.1f} kW DC, 4 strings of {p.electrical.panels_per_string}, one string per MPPT input |
 | Expected production | **{s.base.annual_kwh:,.0f} kWh per year** ({s.base.specific_yield:,.0f} kWh per kW); December {s.base.monthly_kwh[11]:,.0f} kWh, June {s.base.monthly_kwh[5]:,.0f} kWh |
 | Structure, per canopy | 8 posts {f.post} on {f.post_base} moment bases and {fd.pier_dia_in} in x {fd.pier_depth_in // 12} ft concrete piers; {f.beam_plies}-ply {f.beam} beams; {geo['rafter_count']} rafters {f.rafter}; {f.brace_ns} knee braces both ways |
-| Storage | {geo['clear_under_south_beam_ft']:.1f} ft clear under the south beam, {geo['clear_under_north_beam_ft']:.1f} ft under the north beam; an east-west bay {geo['lane_clear_width_ft']:.1f} ft wide between the post lines with {geo['clear_in_lane_at_south_posts_ft']:.1f} ft headroom |
+| Storage | {geo['clear_under_south_beam_ft']:.1f} ft clear under the south beam, {geo['clear_under_north_beam_ft']:.1f} ft under the north beam. Between the two post lines: {geo['lane_clear_width_ft']:.1f} ft from timber to timber, but {(g.post_spacing_ns - fd.pier_dia_in) / 12:.1f} ft ({g.post_spacing_ns - fd.pier_dia_in:.1f} in) between the concrete pier tops, which stand {g.z_pier_top:g} in above grade; {geo['clear_in_lane_at_south_posts_ft']:.1f} ft under the rafters, less at the knee braces (section 2) |
 | Design loads | ASCE 7-16: 115 mph wind (Risk Category II, Exposure C), 20 psf ground snow, 32 in frost |
-| Structural result | {len(d.rows)} checks, all pass; highest stress or connection utilisation {float(worst_struct.ratio):.2f} (the post bases, **on the assumption that the knee-brace joints are tight**; estimates with the play in their bolt holes taken up first are {float(d.info.base_play.three_joints.ratio):.2f} to {float(d.info.base_play_worst):.2f}, above the rating: open, section 6). The first two frame designs each failed an independent review and were corrected (section 6 and [review.md](review.md)) |
+| Structural result | **On the loading as filed (north-south wind on the roof only):** {len(d.rows)} checks, all pass. **With wind on the posts, beams and braces as well: {sum(1 for r in c.adopted.rows if r.ratio > 1.0)} fail** (the hold at the top of this page). As filed: highest stress or connection utilisation {float(worst_struct.ratio):.2f} (the post bases, **on the assumption that the knee-brace joints are tight**; estimates with the play in their bolt holes taken up first are {float(d.info.base_play.three_joints.ratio):.2f} to {float(d.info.base_play_worst):.2f}, above the rating: open, section 6). The first two frame designs each failed an independent review and were corrected (section 6 and [review.md](review.md)) |
 | Electrical result | {len(e.rows)} checks, all pass; coldest-day string voltage {e.voc_cold:.0f} V against a {p.inverter.vdc_protect} V limit. Rapid shutdown at the building is an open decision (section 7) |
 | Materials and rental | about **${b.cost_total:,.0f}** (estimate, not a quote), including one more 500 ft + 500 ft set of 8 AWG PV wire, a rapid-shutdown allowance and equipment rental |
 
@@ -199,7 +199,7 @@ is quick: every number traces to [design/params.toml](../design/params.toml) and
 | Maximum production | Due south, no shading between canopies, {p.site.trees.setback_ft} ft minimum from the tree line, bifacial rear side left open. {lay.tilt_deg} degrees gives up {abs(t25['annual_vs_best_pct']):.1f} % of the best possible annual energy (section 4). |
 | Durable and robust | Designed for the wind and snow a house would be (Risk Category II), with timber and fastener strengths reduced for wood that gets wet in service. Posts stand on galvanized moment bases above the concrete, so no wood is in the ground, and the posts are not notched. Every joint that carries wind load is through-bolted with full-size bolts or made with rated structural screws, straps and ties, except the roof's push along the slope at the rafter seats, which goes through toe-nails checked to the timber code. None relies on friction. |
 | Simple to build | One repeated bent. Square cuts everywhere except the rafter birdsmouths, the sloped post tops and the lapped top of the north-south braces. One bolt diameter. No trusses, no welded steel, no notches in the posts. The heaviest piece (a 14 ft 8x8) is 250 to 330 lb fresh from treatment and needs a machine to stand it; beams go up one ply at a time. Build one canopy, then repeat. |
-| Storage underneath | Open on all four sides: three bays {ftin(f.bay_in - g.post_w)} wide between posts, {geo['clear_under_south_beam_ft']:.1f} ft high under the south beam and {geo['clear_under_north_beam_ft']:.1f} ft under the north beam. The knee braces take the top corners. Along the post lines, at 6 ft above grade an end bay is {ftin(open_end)} clear and the middle bay {ftin(open_mid)}; the blocks behind the east-west braces come down to {ftin(ew_low)} above grade on the south posts and {ftin(g.seat_block.N.blocks[-1][1])} on the north posts (head height: mark them). Between the post lines the floor is {geo['lane_clear_width_ft']:.1f} ft wide; at each of the four bents the north-south braces narrow that to {ns_clear(84) / 12:.1f} ft at 7 ft above grade and {ns_clear(96) / 12:.1f} ft at 8 ft, and the lowest corner of a brace is {ftin(ns_low)} above grade. {taller_txt} |
+| Storage underneath | Open on all four sides: three bays {ftin(f.bay_in - g.post_w)} wide between posts, {geo['clear_under_south_beam_ft']:.1f} ft high under the south beam and {geo['clear_under_north_beam_ft']:.1f} ft under the north beam. The knee braces take the top corners. Along the post lines, at 6 ft above grade an end bay is {ftin(open_end)} clear and the middle bay {ftin(open_mid)}; the blocks behind the east-west braces come down to {ftin(ew_low)} above grade on the south posts and {ftin(g.seat_block.N.blocks[-1][1])} on the north posts (head height: mark them). Between the post lines there are {geo['lane_clear_width_ft']:.1f} ft from timber to timber, but only {g.post_spacing_ns - fd.pier_dia_in:.1f} in between the concrete pier tops at each bent, which stand {g.z_pier_top:g} in above grade: that is what limits a vehicle's wheels (see [the access drawing](../cad/drawings/A1_access.png)); higher up, at each of the four bents, the north-south braces narrow the space between the timbers to {ns_clear(84) / 12:.1f} ft at 7 ft above grade and {ns_clear(96) / 12:.1f} ft at 8 ft, and the lowest corner of a brace is {ftin(ns_low)} above grade. {taller_txt} |
 
 ![One canopy seen from the north-east: the frame and the room underneath](guide/overview_under.png)
 
@@ -364,8 +364,8 @@ joint is the one most affected by play in the brace bolt holes ([assumptions.md]
   each panel working with the transmitter already inside the inverters (about ${sum(i['ext_cost_usd'] for i in b['items'] if i['category'].startswith('Rapid')):,.0f}, included below as an allowance); two cheaper
   routes depend on the inspector. See [calcs/electrical.md](calcs/electrical.md). Settle this before trenching.
 - **Grounding.** Rails bonded through the listed clamps and lugs, a ground wire in each conduit, ground rods at each canopy, surge protectors recommended at both ends.
-- **Utility.** Adding the array needs the serving utility's approval. Two {p.inverter.ac_max_w / 1000:.0f} kW inverters total {e.ac_nameplate_kw:.0f} kW, just over AES Ohio's 25 kW
-  simplified (Level 1) limit, so expect the Level 2 process if AES is your utility (check the bill).
+- **Utility.** Adding the array needs the serving utility's approval. Two {p.inverter.ac_max_w / 1000:.0f} kW inverters total {e.ac_nameplate_kw:.0f} kW of nameplate. The Ohio rule in force
+  since July 2026 sizes the simplified (Level 1) review by export capacity, up to 25 kW, so the nameplates alone do not settle the review track. Ask the utility (question A-4).
 
 ## 8. Expected production
 
@@ -540,7 +540,7 @@ Both clear flow and obstructed flow (equipment stored below) are designed for.
 
 Resultants on one canopy at allowable level (0.6 W), for scale:
 
-{table(["Pattern", "Vertical (lb, + up)", "Horizontal (lb, + south)"], res_rows)}
+{table(["Pattern", "Vertical (lb, + up)", "Horizontal (lb, + north)"], res_rows)}
 
 **Wind along the canopy (east-west).** Two effects act together.
 
@@ -933,8 +933,9 @@ The existing system is grid-tied through the GridBOSS. Adding PV changes what th
 before an existing installation is modified. Check the bill for the utility's name: parts of Greene County are served by a
 co-operative with its own process. If it is AES Ohio (documents in [references/permitting/](../../references/permitting/)):
 
-- Level 1 review covers nameplate ratings up to 25 kW. Two inverters at {inv.ac_max_w / 1000:.0f} kW are {e.ac_nameplate_kw:.0f} kW, so expect **Level 2**
-  unless AES accepts a limited export rating. Ask them.
+- The review track is open (question A-4). [Ohio rule 4901:1-22-06](https://codes.ohio.gov/ohio-administrative-code/rule-4901%3A1-22-06), in force since
+  July 20, 2026, applies the 25 kW Level 1 limit to export capacity. Two inverters at {inv.ac_max_w / 1000:.0f} kW are {e.ac_nameplate_kw:.0f} kW of nameplate: ask what export
+  capacity the utility accepts, storage included, and which review follows from it. AES documents saved here may predate the rule.
 - Required with the application: a one-line diagram and site plan showing a utility-accessible, visible-break, lockable AC
   disconnect; battery details; proof of electrical inspection and of insurance; written approval for operating islanded.
 
@@ -1580,22 +1581,46 @@ def open_notice(c: P) -> str:
         return ""
     bp_ = d.info.base_play
     row = max(float(r.ratio) for r in d.rows if "moment interaction, spring-base model" in r.check)
-    return (f"> **OPEN BEFORE BUILDING: the post bases.** Every check row passes, but the post-base row ({row:.2f}) assumes the knee-brace bolts have\n"
+    return (f"> **OPEN BEFORE BUILDING: the post bases.** Every check row passes on the loading as filed, but the post-base row ({row:.2f}) assumes the knee-brace bolts have\n"
             f"> no play in their holes. With the holes as specified ({frac(dc.bolt_slip_in)} in over the bolt), estimates of the same check are\n"
             f"> {float(bp_.three_joints.ratio):.2f} (play in the east-west braces), {float(bp_.ns.ratio):.2f} (north-south braces) and {float(bp_.both.ratio):.2f} (both); with 1/32 in holes, about {float(bp_.both_half_play.ratio):.2f}.\n"
             "> Neither the engineer nor the owner has ruled on this. Do not order the post bases or build until one has:\n"
             "> see [assumptions.md](assumptions.md), \"The post-base check assumes tight knee-brace joints\".\n\n")
 
 
+def hold_notice(c: P) -> str:
+    """The construction hold: the same frame checked with wind on its own framing (the `adopted_loads` of design/variants.toml).
+    `c.adopted` is that run. Empty when every row of it passes."""
+    bad = sorted((r for r in c.adopted.rows if r.ratio > 1.0), key=lambda r: -r.ratio)
+    if not bad:
+        return ""
+    lines = "\n".join(f"> - {r.item}: {r.check} = **{'far above 1.00' if math.isinf(r.ratio) else format(float(r.ratio), '.2f')}** ({r.combo})" for r in bad)
+    return ("> **CONSTRUCTION HOLD: do not order, dig or build from this package.** The check rows in these documents put north-south wind on the\n"
+            f"> roof only. With wind on the posts, beams and knee braces as well, {len(bad)} rows of this same design are above 1.00:\n>\n{lines}\n>\n"
+            "> No alternative is ready either: see the [comparison study](study/comparison.md) and [review.md](review.md), rounds 11 to 13.\n"
+            "> This package still describes the first design. It is kept as the baseline, not as something to build.\n\n")
+
+
+def hold_line(c: P) -> str:
+    """The construction hold in one line, for drawings, tables and data files. Empty when there is none."""
+    n = sum(1 for r in c.adopted.rows if r.ratio > 1.0)
+    return (f"CONSTRUCTION HOLD - NOT FOR CONSTRUCTION OR ORDERING: {n} check rows are above 1.00 with wind on the framing (docs/study/comparison.md)" if n else "")
+
+
+def notices(c: P) -> str:
+    """Everything that has to stand at the top of a document people might build or buy from."""
+    return hold_notice(c) + failing_banner(c) + open_notice(c)
+
+
 def build_all(c: P) -> dict[str, str]:
     _ = (geometry, loads)
-    banner = failing_banner(c) + open_notice(c)
+    banner = notices(c)
     out = _build_all(c)
     if banner:
-        for name in ("proposal.md", "calcs/structural.md", "assembly.md", "assumptions.md"):
+        for name in ("proposal.md", "calcs/structural.md", "calcs/electrical.md", "assembly.md", "assumptions.md"):
             head, sep, rest = out[name].partition("\n\n")  # the "Generated by" comment stays first
             title, sep2, body = rest.partition("\n\n")
-            out[name] = head + sep + title + sep2 + (banner.replace("](review.md)", "](../review.md)").replace("](assumptions.md)", "](../assumptions.md)") if name.startswith("calcs/") else banner) + body
+            out[name] = head + sep + title + sep2 + (banner.replace("](review.md)", "](../review.md)").replace("](study/", "](../study/").replace("](assumptions.md)", "](../assumptions.md)") if name.startswith("calcs/") else banner) + body
     return out
 
 

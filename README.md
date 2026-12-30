@@ -2,6 +2,9 @@
 
 Engineering proposal for two timber solar canopies (40 panels, 18.4 kW) at the farm.
 
+**Construction hold (2026-12-29).** The design as filed fails its own checks once wind on its framing is counted, and no tested
+alternative is ready. Nothing here is to be ordered, dug or built yet: see the [comparison study](docs/study/comparison.md).
+
 **Start here:** [docs/proposal.md](docs/proposal.md).
 
 **Web site:** <https://mcafee-farm.github.io/solar-canopy/> has the same documents with navigation and search.
@@ -15,6 +18,7 @@ Engineering proposal for two timber solar canopies (40 panels, 18.4 kW) at the f
 | | |
 |---|---|
 | [docs/proposal.md](docs/proposal.md) | The proposal: what to build, why, what it produces and costs, what to settle first |
+| [docs/study/comparison.md](docs/study/comparison.md) | Framing options compared on one loading: strength, tractor clearance, foundations, cost |
 | [docs/calcs/](docs/calcs/) | Structural, solar and electrical calculations, plus `checks.csv` and `results.json` for tools |
 | [docs/build_guide.md](docs/build_guide.md) | Illustrated build guide: one picture per step, with the parts and fasteners for that step (`docs/guide/steps.json` holds the same steps as data) |
 | [docs/assembly.md](docs/assembly.md) | Build sequence with set-out dimensions, cut list and hold points |
@@ -25,7 +29,7 @@ Engineering proposal for two timber solar canopies (40 panels, 18.4 kW) at the f
 | [bom/](bom/) | Bill of materials, cut list, hardware schedule (CSV) |
 | [cad/](cad/) | STEP model (millimetres), OpenSCAD source, drawings as DXF, SVG and PNG |
 | [references/](references/) | Data sheets, code reports and weather data |
-| [design/params.toml](design/params.toml) | Every design input |
+| [design/params.toml](design/params.toml) | Every design input ([design/variants.toml](design/variants.toml): the study's overrides) |
 | [AGENTS.md](AGENTS.md) | Rules and conventions for working in this repository |
 
 Not a stamped design: it needs review by an Ohio professional engineer before construction.
@@ -37,6 +41,7 @@ All inputs are in `design/params.toml` (lumber properties in `design/materials.t
     python -m canopy.report            # recalculates and rewrites docs/, bom/ and cad/
     python -m canopy.report --no-cad   # the same without the 3D model and renders
     python -m canopy.report --no-guide # the same without the build-guide pictures
+    python -m canopy.study             # rewrites docs/study/ (framing options; about six minutes)
     pytest                             # hand-calculation checks, and every design check below 1.0
 
 The command exits with an error and lists the failing checks if any utilisation exceeds 1.0.
@@ -57,6 +62,7 @@ The web site is built by GitHub Actions on every push to `main` (`.github/workfl
 | `canopy/design.py` | Runs every structural check |
 | `canopy/solar.py`, `canopy/electrical.py` | Production model (pvlib); string and conductor checks |
 | `canopy/bom.py`, `canopy/cad.py`, `canopy/drawings.py` | Bill of materials, STEP model, drawings |
+| `canopy/access.py`, `canopy/study.py`, `canopy/study_doc.py` | Vehicle clearances; comparison of framing options |
 | `canopy/report.py`, `canopy/docs.py` | Writes the documents and tables |
 | `canopy/guide.py`, `canopy/guide_model.py`, `canopy/render3d.py`, `canopy/guide_pic.py` | The illustrated build guide: steps and part codes, every part as a solid, the renderer, labels and dimensions |
 

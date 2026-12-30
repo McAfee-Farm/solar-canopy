@@ -109,10 +109,11 @@ def data_page(staged: dict[str, str]) -> str:
     def rows(prefix: str, suffixes: tuple[str, ...]) -> list[str]:
         return [f"- [{posixpath.basename(f)}]({f})" for f in sorted(staged) if f.startswith(prefix) and f.endswith(suffixes)]
 
-    parts = ["# Data and drawings\n", ("Every file here is generated from the same parameters as the documents. Tables are CSV, results JSON, inputs TOML, "
+    hold = ROOT / "bom" / "HOLD.txt"
+    parts = ["# Data and drawings\n", *([f"> **{hold.read_text().splitlines()[0]}**\n"] if hold.is_file() else []), ("Every file here is generated from the same parameters as the documents. Tables are CSV, results JSON, inputs TOML, "
               "the model STEP (millimetres) and the drawings DXF, SVG and PNG.\n")]
     for title, prefix, suffixes in (("Bill of materials", "bom/", (".csv",)), ("Calculation tables", "docs/calcs/", (".csv", ".json")),
-                                    ("Build guide as data", "docs/guide/", (".json",)), ("Design inputs", "design/", (".toml",)),
+                                    ("Build guide as data", "docs/guide/", (".json",)), ("Comparison study", "docs/study/", (".csv", ".json", ".dxf", ".svg", ".png")), ("Design inputs", "design/", (".toml",)),
                                     ("3D model", "cad/", (".step", ".scad", ".json")), ("Drawings", "cad/drawings/", (".png", ".svg", ".dxf"))):
         found = [r for r in rows(prefix, suffixes) if prefix != "cad/" or "/drawings/" not in r]
         if found:

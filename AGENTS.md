@@ -6,6 +6,7 @@ Rules and guidelines for anyone (person or agent) working in this repository. Ad
 
 An engineering proposal for two timber solar canopies at the family farm: 40 panels already bought, feeding the two inverters and
 batteries already installed in the main building. Start with [docs/proposal.md](docs/proposal.md); the README explains the layout.
+Resuming work in progress: read [RESUME.md](RESUME.md) for the state and the next step.
 
 ## Rules from the owner
 
@@ -37,6 +38,11 @@ batteries already installed in the main building. Start with [docs/proposal.md](
 7. **Persist rules here.** Standing rules and guidelines go in this file, not only in a chat or a private note.
 8. **Tooling.** If a task needs software the dev container lacks, say so; the owner will rebuild the container. Do not work around
    a missing tool with an unreviewed substitute.
+9. **Farm access and construction (2026-12-29).** Prefer three open bays and east-west passage under each canopy when
+   the added cost and effort are reasonable. Compare alternatives using actual wheel and overhead clearances. Develop the design
+   for review by the family's civil engineers before the family builds it with a backhoe and skid steer with a 36 in auger.
+   The New Holland tractor is the minimum for access. Housing the Cat 420F is optional (O-18). Confirm equipment reach
+   and any required approvals separately.
 
 ## Working conventions
 
@@ -66,6 +72,15 @@ These were adopted while building the proposal. They are how the repository stay
   under `docs/` (except the two hand-written files), `bom/` and `cad/` identical (check the checksums while those folders are untracked). The
   STEP files are rewritten only when the geometry fingerprint in `cad/model_manifest.json` changes.
 
+- **Framing options are compared by `python -m canopy.study`** (about six minutes; `canopy/study.py`, `canopy/study_doc.py`), which
+  writes `docs/study/`. The variants are overrides of `params.toml` kept in `design/variants.toml`: one entry each, failed ones included,
+  none of them an approved dimension. Run it again after any change to an input, the loads, the frame or the checks:
+  `tests/test_study.py` fails while the stored results do not match the inputs. `python -m canopy.report` does not write `docs/study/`.
+- `[model]` in `params.toml` holds the frame-model options. Its values are those of the design as filed and stay so until a new frame
+  is selected; a study changes them through its variants only.
+- Vehicle profiles and driving allowances live in `design/equipment.toml`. Clearances come from `canopy/access.py`, always with the
+  roll bar upright. A drawing or table says "passes" only when the driving allowances are left too.
+
 ### Engineering
 
 - Code basis: 2024 Ohio Building Code (IBC 2021), ASCE 7-16, NDS 2018 (allowable stress design), NEC 2023.
@@ -73,6 +88,26 @@ These were adopted while building the proposal. They are how the repository stay
 - Every check is a row with demand, capacity, ratio, governing load combination and a code reference (`docs/calcs/checks.csv`).
   A ratio above 1.00 is a failure: the report command exits with an error and `pytest` fails. Do not relax a limit to make a
   check pass without recording why in `docs/assumptions.md`.
+- **Wind on the framing counts (review round 11).** The loading adopted for design development is `[adopted_loads]` in
+  `design/variants.toml`: roof load at the rails, north-south wind on posts, both beam lines and knee braces (no shelter) as well as on the roof, the posts'
+  east-west share along the posts. A new frame is judged on it, not on the filed loading. The report runs the filed design on both, and
+  while a row is above 1.00 on the adopted loading the documents carry the construction hold (`docs.hold_notice`). The report writes everything, prints
+  the rows and exits with an error while the hold stands; drawings, `bom/HOLD.txt` and `docs/guide/steps.json` carry it too. The loading is the author's reading of ASCE 7-16 29.4 and is open for the engineer (E-18).
+- **Parts a variant leaves out are not in the model at all (review round 12).** Never stand in for an absent member with a small area: it still
+  resists twist. An installed brace that is idle until its play is taken up is another case, with its own option (`ew_braces=False`).
+- **A new frame has to stand with its bases as hinges, free to twist** (review rounds 12 and 13), or say plainly that it depends on an unpublished
+  property of the base. Report a mechanism as one, not as a large ratio. Wind on a member uses its length projected square to the wind, both ways, and a test balances all loads and reactions in force and moment.
+- **A bolt's rated value counts only if the parts touch and the distances are there (review round 13).** The first joints of option D were
+  calculated with plates tight on a brace they did not reach, and without end distances. `open_frame.placements` lists every gap, end,
+  edge and spacing distance of those joints; a test fails if one is short. Add to it with every new steel part, and look at the drawing.
+- Pier rows of the study use shear and moment that act together, with their signs; a diagonal's foot is modelled where it can really land.
+  The second-order share of sway (limit 0.10) is a row for every variant.
+- The open frame of the study (option D) is checked by `canopy/open_frame.py` with the steel parts in `design/open_frame.toml`: a concept, not approved for fabrication.
+- Where a load path is replaced, rows for parts that are no longer there are marked not applicable (`study.applies`), and the
+  checks the new parts still need are named beside the count of failing rows.
+- A diagonal anchored on a pier loads the pier, not the post base: base rows use `base_reactions`, pier rows `pier_reactions`.
+- A result that depends on an arbitrary stiffness (the 1 % sideways stiffness of the rafters, with the bases free to twist) is given
+  as a range, not as a figure.
 - Mark anything assumed rather than known with `ASSUMED` in `params.toml` and list it in `docs/assumptions.md` with the effect
   of being wrong. Soil properties, tree height, wire diameter, the east-west wind shelter factor, the sway limit with
   bolt-hole slip and the posts' torsional stiffness for sway are the current examples.

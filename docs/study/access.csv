@@ -1,0 +1,745 @@
+variant,blocked,centreline_from_in,centreline_to_in,drive_from_in,drive_to_in,fits,fits_with_allowances,governs_high_side,governs_low_side,governs_overhead,high_side,low_side,overhead_room_after_allowances_in,overhead_room_in,path,side_room_after_allowances_in,side_room_in,vehicle
+filed,False,69.18,67.0,,,False,False,pier PN1 at 6.0 in,north-south brace KNS1W at 91.4 in,too wide to stand here,north,south,,,east-west passage,-19.75,-2.18,t2410_rops_box
+filed,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 98.4 in",north,south,,7.01,east-west passage,-13.49,0.96,t2410_rops
+filed,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 93.0 in",north,south,,4.71,east-west passage,-13.57,0.96,t2410_cab
+filed,False,-138.04,-121.3,,,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,,-1.4,"south entry, west bay",-1.37,16.74,t2410_rops_box
+filed,False,-145.84,-121.3,-134.97,-128.53,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, west bay",6.44,24.54,t2410_rops
+filed,False,-144.99,-121.3,-134.18,-128.53,True,False,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 90.0 in",east,west,-0.25,1.75,"south entry, west bay",5.66,23.69,t2410_cab
+filed,False,2.96,-2.96,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,too wide to stand here,east,west,,,"south entry, middle bay",-27.66,-5.93,t2410_rops_box
+filed,False,-4.84,4.84,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 90.0 in",east,west,,-1.4,"south entry, middle bay",-12.06,9.67,t2410_rops
+filed,False,-3.99,3.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 90.0 in",east,west,,1.75,"south entry, middle bay",-13.64,7.97,t2410_cab
+filed,False,121.3,138.04,,,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,,-1.4,"south entry, east bay",-1.37,16.74,t2410_rops_box
+filed,False,121.3,145.84,128.53,134.97,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, east bay",6.44,24.54,t2410_rops
+filed,False,121.3,144.99,128.53,134.18,True,False,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-0.25,1.75,"south entry, east bay",5.66,23.69,t2410_cab
+filed,False,-160.49,-121.3,-149.62,-128.53,True,True,pier PS2 at 6.0 in,east-west brace KEN1 at 91.4 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",21.09,39.19,t2410_rops_box
+filed,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",24.95,39.4,t2410_rops
+filed,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,7.55,9.55,"north entry, west bay",24.95,39.4,t2410_cab
+filed,False,-19.49,19.49,-8.62,8.62,True,True,east-west brace KEN3 at 91.4 in,east-west brace KEN2 at 91.4 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",17.24,38.98,t2410_rops_box
+filed,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",24.95,39.4,t2410_rops
+filed,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,7.55,9.55,"north entry, middle bay",24.95,39.4,t2410_cab
+filed,False,121.3,160.49,128.53,149.62,True,True,east-west brace KEN4 at 91.4 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",21.09,39.19,t2410_rops_box
+filed,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",24.95,39.4,t2410_rops
+filed,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,7.55,9.55,"north entry, east bay",24.95,39.4,t2410_cab
+filed,False,272.8,346.16,280.85,338.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.26,73.36,t2410_rops_box
+filed,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_rops
+filed,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_cab
+r10_wide,False,69.18,86.17,,,True,False,pier PN1 at 6.0 in,north-south brace KNS1W at 91.4 in,"north-south brace KNS1W, underside 103.0 in",north,south,,11.59,east-west passage,-0.57,17.0,t2410_rops_box
+r10_wide,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 113.5 in",north,south,8.04,22.14,east-west passage,2.68,17.13,t2410_rops
+r10_wide,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 108.1 in",north,south,5.82,19.83,east-west passage,2.68,17.13,t2410_cab
+r10_wide,False,-138.04,-124.3,,,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,,-1.4,"south entry, west bay",-4.37,13.74,t2410_rops_box
+r10_wide,False,-145.84,-124.3,-134.97,-131.53,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, west bay",3.44,21.54,t2410_rops
+r10_wide,False,-144.99,-124.3,-134.18,-131.53,True,False,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 90.0 in",east,west,-0.25,1.75,"south entry, west bay",2.66,20.69,t2410_cab
+r10_wide,False,2.96,-2.96,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,too wide to stand here,east,west,,,"south entry, middle bay",-27.66,-5.93,t2410_rops_box
+r10_wide,False,-4.84,4.84,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 90.0 in",east,west,,-1.4,"south entry, middle bay",-12.06,9.67,t2410_rops
+r10_wide,False,-3.99,3.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 90.0 in",east,west,,1.75,"south entry, middle bay",-13.64,7.97,t2410_cab
+r10_wide,False,124.3,138.04,,,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,,-1.4,"south entry, east bay",-4.37,13.74,t2410_rops_box
+r10_wide,False,124.3,145.84,131.53,134.97,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, east bay",3.44,21.54,t2410_rops
+r10_wide,False,124.3,144.99,131.53,134.18,True,False,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-0.25,1.75,"south entry, east bay",2.66,20.69,t2410_cab
+r10_wide,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+r10_wide,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",18.95,33.4,t2410_rops
+r10_wide,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,7.55,9.55,"north entry, west bay",18.95,33.4,t2410_cab
+r10_wide,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+r10_wide,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",18.95,33.4,t2410_rops
+r10_wide,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,7.55,9.55,"north entry, middle bay",18.95,33.4,t2410_cab
+r10_wide,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+r10_wide,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",18.95,33.4,t2410_rops
+r10_wide,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,7.55,9.55,"north entry, east bay",18.95,33.4,t2410_cab
+r10_wide,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+r10_wide,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+r10_wide,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+filed_adopted,False,69.18,67.0,,,False,False,pier PN1 at 6.0 in,north-south brace KNS1W at 91.4 in,too wide to stand here,north,south,,,east-west passage,-19.75,-2.18,t2410_rops_box
+filed_adopted,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 98.4 in",north,south,,7.01,east-west passage,-13.49,0.96,t2410_rops
+filed_adopted,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 93.0 in",north,south,,4.71,east-west passage,-13.57,0.96,t2410_cab
+filed_adopted,False,-138.04,-121.3,,,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,,-1.4,"south entry, west bay",-1.37,16.74,t2410_rops_box
+filed_adopted,False,-145.84,-121.3,-134.97,-128.53,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, west bay",6.44,24.54,t2410_rops
+filed_adopted,False,-144.99,-121.3,-134.18,-128.53,True,False,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 90.0 in",east,west,-0.25,1.75,"south entry, west bay",5.66,23.69,t2410_cab
+filed_adopted,False,2.96,-2.96,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,too wide to stand here,east,west,,,"south entry, middle bay",-27.66,-5.93,t2410_rops_box
+filed_adopted,False,-4.84,4.84,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 90.0 in",east,west,,-1.4,"south entry, middle bay",-12.06,9.67,t2410_rops
+filed_adopted,False,-3.99,3.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 90.0 in",east,west,,1.75,"south entry, middle bay",-13.64,7.97,t2410_cab
+filed_adopted,False,121.3,138.04,,,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,,-1.4,"south entry, east bay",-1.37,16.74,t2410_rops_box
+filed_adopted,False,121.3,145.84,128.53,134.97,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, east bay",6.44,24.54,t2410_rops
+filed_adopted,False,121.3,144.99,128.53,134.18,True,False,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-0.25,1.75,"south entry, east bay",5.66,23.69,t2410_cab
+filed_adopted,False,-160.49,-121.3,-149.62,-128.53,True,True,pier PS2 at 6.0 in,east-west brace KEN1 at 91.4 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",21.09,39.19,t2410_rops_box
+filed_adopted,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",24.95,39.4,t2410_rops
+filed_adopted,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,7.55,9.55,"north entry, west bay",24.95,39.4,t2410_cab
+filed_adopted,False,-19.49,19.49,-8.62,8.62,True,True,east-west brace KEN3 at 91.4 in,east-west brace KEN2 at 91.4 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",17.24,38.98,t2410_rops_box
+filed_adopted,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",24.95,39.4,t2410_rops
+filed_adopted,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,7.55,9.55,"north entry, middle bay",24.95,39.4,t2410_cab
+filed_adopted,False,121.3,160.49,128.53,149.62,True,True,east-west brace KEN4 at 91.4 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",21.09,39.19,t2410_rops_box
+filed_adopted,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",24.95,39.4,t2410_rops
+filed_adopted,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,7.55,9.55,"north entry, east bay",24.95,39.4,t2410_cab
+filed_adopted,False,272.8,346.16,280.85,338.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.26,73.36,t2410_rops_box
+filed_adopted,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_rops
+filed_adopted,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_cab
+filed_all_drag,False,69.18,67.0,,,False,False,pier PN1 at 6.0 in,north-south brace KNS1W at 91.4 in,too wide to stand here,north,south,,,east-west passage,-19.75,-2.18,t2410_rops_box
+filed_all_drag,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 98.4 in",north,south,,7.01,east-west passage,-13.49,0.96,t2410_rops
+filed_all_drag,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 93.0 in",north,south,,4.71,east-west passage,-13.57,0.96,t2410_cab
+filed_all_drag,False,-138.04,-121.3,,,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,,-1.4,"south entry, west bay",-1.37,16.74,t2410_rops_box
+filed_all_drag,False,-145.84,-121.3,-134.97,-128.53,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, west bay",6.44,24.54,t2410_rops
+filed_all_drag,False,-144.99,-121.3,-134.18,-128.53,True,False,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 90.0 in",east,west,-0.25,1.75,"south entry, west bay",5.66,23.69,t2410_cab
+filed_all_drag,False,2.96,-2.96,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,too wide to stand here,east,west,,,"south entry, middle bay",-27.66,-5.93,t2410_rops_box
+filed_all_drag,False,-4.84,4.84,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 90.0 in",east,west,,-1.4,"south entry, middle bay",-12.06,9.67,t2410_rops
+filed_all_drag,False,-3.99,3.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 90.0 in",east,west,,1.75,"south entry, middle bay",-13.64,7.97,t2410_cab
+filed_all_drag,False,121.3,138.04,,,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,,-1.4,"south entry, east bay",-1.37,16.74,t2410_rops_box
+filed_all_drag,False,121.3,145.84,128.53,134.97,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, east bay",6.44,24.54,t2410_rops
+filed_all_drag,False,121.3,144.99,128.53,134.18,True,False,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-0.25,1.75,"south entry, east bay",5.66,23.69,t2410_cab
+filed_all_drag,False,-160.49,-121.3,-149.62,-128.53,True,True,pier PS2 at 6.0 in,east-west brace KEN1 at 91.4 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",21.09,39.19,t2410_rops_box
+filed_all_drag,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",24.95,39.4,t2410_rops
+filed_all_drag,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,7.55,9.55,"north entry, west bay",24.95,39.4,t2410_cab
+filed_all_drag,False,-19.49,19.49,-8.62,8.62,True,True,east-west brace KEN3 at 91.4 in,east-west brace KEN2 at 91.4 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",17.24,38.98,t2410_rops_box
+filed_all_drag,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",24.95,39.4,t2410_rops
+filed_all_drag,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,7.55,9.55,"north entry, middle bay",24.95,39.4,t2410_cab
+filed_all_drag,False,121.3,160.49,128.53,149.62,True,True,east-west brace KEN4 at 91.4 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",21.09,39.19,t2410_rops_box
+filed_all_drag,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",24.95,39.4,t2410_rops
+filed_all_drag,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,7.55,9.55,"north entry, east bay",24.95,39.4,t2410_cab
+filed_all_drag,False,272.8,346.16,280.85,338.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.26,73.36,t2410_rops_box
+filed_all_drag,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_rops
+filed_all_drag,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_cab
+c_wide96,False,69.04,86.17,76.27,78.94,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 108.9 in",north,south,3.4,17.5,east-west passage,2.67,17.13,t2410_rops_box
+c_wide96,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 119.5 in",north,south,14.04,28.14,east-west passage,2.68,17.13,t2410_rops
+c_wide96,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 114.1 in",north,south,11.82,25.83,east-west passage,2.68,17.13,t2410_cab
+c_wide96,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+c_wide96,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+c_wide96,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+c_wide96,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+c_wide96,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+c_wide96,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+c_wide96,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+c_wide96,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+c_wide96,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+c_wide96,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+c_wide96,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+c_wide96,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+c_wide96,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+c_wide96,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+c_wide96,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+c_wide96,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+c_wide96,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+c_wide96,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+c_wide96,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+c_wide96,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+c_wide96,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+c_wide96_twist_free,False,69.04,86.17,76.27,78.94,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 108.9 in",north,south,3.4,17.5,east-west passage,2.67,17.13,t2410_rops_box
+c_wide96_twist_free,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 119.5 in",north,south,14.04,28.14,east-west passage,2.68,17.13,t2410_rops
+c_wide96_twist_free,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 114.1 in",north,south,11.82,25.83,east-west passage,2.68,17.13,t2410_cab
+c_wide96_twist_free,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+c_wide96_twist_free,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+c_wide96_twist_free,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+c_wide96_twist_free,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+c_wide96_twist_free,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+c_wide96_twist_free,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+c_wide96_twist_free,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+c_wide96_twist_free,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+c_wide96_twist_free,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+c_wide96_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+c_wide96_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+c_wide96_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+c_wide96_twist_free,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+c_wide96_twist_free,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+c_wide96_twist_free,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+c_wide96_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+c_wide96_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+c_wide96_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+c_wide96_twist_free,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+c_wide96_twist_free,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+c_wide96_twist_free,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+c_wide96_paired,False,69.04,86.17,76.27,78.94,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 108.9 in",north,south,3.4,17.5,east-west passage,2.67,17.13,t2410_rops_box
+c_wide96_paired,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 119.5 in",north,south,14.04,28.14,east-west passage,2.68,17.13,t2410_rops
+c_wide96_paired,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 114.1 in",north,south,11.82,25.83,east-west passage,2.68,17.13,t2410_cab
+c_wide96_paired,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+c_wide96_paired,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+c_wide96_paired,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+c_wide96_paired,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+c_wide96_paired,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+c_wide96_paired,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+c_wide96_paired,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+c_wide96_paired,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+c_wide96_paired,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+c_wide96_paired,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+c_wide96_paired,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+c_wide96_paired,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+c_wide96_paired,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+c_wide96_paired,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+c_wide96_paired,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+c_wide96_paired,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+c_wide96_paired,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+c_wide96_paired,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+c_wide96_paired,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+c_wide96_paired,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+c_wide96_paired,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+c_wide96_soft_base,False,69.04,86.17,76.27,78.94,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 108.9 in",north,south,3.4,17.5,east-west passage,2.67,17.13,t2410_rops_box
+c_wide96_soft_base,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 119.5 in",north,south,14.04,28.14,east-west passage,2.68,17.13,t2410_rops
+c_wide96_soft_base,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 114.1 in",north,south,11.82,25.83,east-west passage,2.68,17.13,t2410_cab
+c_wide96_soft_base,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+c_wide96_soft_base,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+c_wide96_soft_base,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+c_wide96_soft_base,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+c_wide96_soft_base,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+c_wide96_soft_base,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+c_wide96_soft_base,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+c_wide96_soft_base,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+c_wide96_soft_base,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+c_wide96_soft_base,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+c_wide96_soft_base,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+c_wide96_soft_base,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+c_wide96_soft_base,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+c_wide96_soft_base,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+c_wide96_soft_base,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+c_wide96_soft_base,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+c_wide96_soft_base,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+c_wide96_soft_base,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+c_wide96_soft_base,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+c_wide96_soft_base,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+c_wide96_soft_base,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+b_bents_on_post,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+b_bents_on_post,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+b_bents_on_post,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+b_bents_on_post,False,-144.04,-121.3,-133.17,-128.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.32,4.6,"south entry, west bay",4.63,22.74,t2410_rops_box
+b_bents_on_post,False,-151.84,-121.3,-140.97,-128.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",12.44,30.54,t2410_rops
+b_bents_on_post,False,-150.99,-121.3,-140.18,-128.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,5.75,7.75,"south entry, west bay",11.66,29.69,t2410_cab
+b_bents_on_post,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+b_bents_on_post,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+b_bents_on_post,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+b_bents_on_post,False,121.3,144.04,128.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.32,4.6,"south entry, east bay",4.63,22.74,t2410_rops_box
+b_bents_on_post,False,121.3,151.84,128.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",12.44,30.54,t2410_rops
+b_bents_on_post,False,121.3,150.99,128.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.75,7.75,"south entry, east bay",11.66,29.69,t2410_cab
+b_bents_on_post,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",24.93,39.4,t2410_rops_box
+b_bents_on_post,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",24.95,39.4,t2410_rops
+b_bents_on_post,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",24.95,39.4,t2410_cab
+b_bents_on_post,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",24.93,39.4,t2410_rops_box
+b_bents_on_post,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",24.95,39.4,t2410_rops
+b_bents_on_post,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",24.95,39.4,t2410_cab
+b_bents_on_post,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",24.93,39.4,t2410_rops_box
+b_bents_on_post,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",24.95,39.4,t2410_rops
+b_bents_on_post,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",24.95,39.4,t2410_cab
+b_bents_on_post,False,272.8,346.16,280.85,338.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.26,73.36,t2410_rops_box
+b_bents_on_post,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_rops
+b_bents_on_post,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_cab
+b_bents_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+b_bents_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+b_bents_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+b_bents_pier_anchor,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+b_bents_pier_anchor,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+b_bents_pier_anchor,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+b_bents_pier_anchor,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+b_bents_pier_anchor,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+b_bents_pier_anchor,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+b_bents_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+b_bents_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+b_bents_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+b_bents_pier_anchor_twist_free,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_twist_free,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_twist_free,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_twist_free,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+b_bents_pier_anchor_twist_free,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+b_bents_pier_anchor_twist_free,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+b_bents_pier_anchor_twist_free,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_twist_free,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_twist_free,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_twist_free,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_twist_free,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_twist_free,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_twist_free,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+b_bents_pier_anchor_twist_free,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+b_bents_pier_anchor_twist_free,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+b_bents_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+b_bents_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+b_bents_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+b_bents_pier_anchor_050,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_050,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_050,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_050,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+b_bents_pier_anchor_050,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+b_bents_pier_anchor_050,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+b_bents_pier_anchor_050,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_050,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_050,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_050,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+b_bents_pier_anchor_050,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+b_bents_pier_anchor_050,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+b_bents_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+b_bents_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+b_bents_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+b_bents_pier_anchor_all_drag,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_all_drag,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_all_drag,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_all_drag,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+b_bents_pier_anchor_all_drag,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+b_bents_pier_anchor_all_drag,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+b_bents_pier_anchor_all_drag,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_all_drag,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_all_drag,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_all_drag,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+b_bents_pier_anchor_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+b_bents_pier_anchor_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+a_stalls_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.75,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.75,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+a_stalls_pier_anchor,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+a_stalls_pier_anchor,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+a_stalls_pier_anchor_knees,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+a_stalls_pier_anchor_knees,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+a_stalls_pier_anchor_knees,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_knees,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+a_stalls_pier_anchor_knees,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+a_stalls_pier_anchor_knees,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+a_stalls_pier_anchor_knees,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_knees,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_knees,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_knees,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_knees,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_knees,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_knees,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_knees,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+a_stalls_pier_anchor_knees,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+a_stalls_pier_anchor_knees,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+a_stalls_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.75,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.75,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_twist_free,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+a_stalls_pier_anchor_twist_free,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+a_stalls_pier_anchor_twist_free,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+filed_leeward_shelter_030,False,69.18,67.0,,,False,False,pier PN1 at 6.0 in,north-south brace KNS1W at 91.4 in,too wide to stand here,north,south,,,east-west passage,-19.75,-2.18,t2410_rops_box
+filed_leeward_shelter_030,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 98.4 in",north,south,,7.01,east-west passage,-13.49,0.96,t2410_rops
+filed_leeward_shelter_030,False,66.04,67.0,,,True,False,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 93.0 in",north,south,,4.71,east-west passage,-13.57,0.96,t2410_cab
+filed_leeward_shelter_030,False,-138.04,-121.3,,,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,,-1.4,"south entry, west bay",-1.37,16.74,t2410_rops_box
+filed_leeward_shelter_030,False,-145.84,-121.3,-134.97,-128.53,False,False,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, west bay",6.44,24.54,t2410_rops
+filed_leeward_shelter_030,False,-144.99,-121.3,-134.18,-128.53,True,False,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 90.0 in",east,west,-0.25,1.75,"south entry, west bay",5.66,23.69,t2410_cab
+filed_leeward_shelter_030,False,2.96,-2.96,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,too wide to stand here,east,west,,,"south entry, middle bay",-27.66,-5.93,t2410_rops_box
+filed_leeward_shelter_030,False,-4.84,4.84,,,False,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 90.0 in",east,west,,-1.4,"south entry, middle bay",-12.06,9.67,t2410_rops
+filed_leeward_shelter_030,False,-3.99,3.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 90.0 in",east,west,,1.75,"south entry, middle bay",-13.64,7.97,t2410_cab
+filed_leeward_shelter_030,False,121.3,138.04,,,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,,-1.4,"south entry, east bay",-1.37,16.74,t2410_rops_box
+filed_leeward_shelter_030,False,121.3,145.84,128.53,134.97,False,False,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-3.4,-1.4,"south entry, east bay",6.44,24.54,t2410_rops
+filed_leeward_shelter_030,False,121.3,144.99,128.53,134.18,True,False,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 90.0 in",east,west,-0.25,1.75,"south entry, east bay",5.66,23.69,t2410_cab
+filed_leeward_shelter_030,False,-160.49,-121.3,-149.62,-128.53,True,True,pier PS2 at 6.0 in,east-west brace KEN1 at 91.4 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",21.09,39.19,t2410_rops_box
+filed_leeward_shelter_030,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,4.4,6.4,"north entry, west bay",24.95,39.4,t2410_rops
+filed_leeward_shelter_030,False,-160.7,-121.3,-153.47,-128.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 97.8 in",east,west,7.55,9.55,"north entry, west bay",24.95,39.4,t2410_cab
+filed_leeward_shelter_030,False,-19.49,19.49,-8.62,8.62,True,True,east-west brace KEN3 at 91.4 in,east-west brace KEN2 at 91.4 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",17.24,38.98,t2410_rops_box
+filed_leeward_shelter_030,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,4.4,6.4,"north entry, middle bay",24.95,39.4,t2410_rops
+filed_leeward_shelter_030,False,-19.7,19.7,-12.47,12.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 97.8 in",east,west,7.55,9.55,"north entry, middle bay",24.95,39.4,t2410_cab
+filed_leeward_shelter_030,False,121.3,160.49,128.53,149.62,True,True,east-west brace KEN4 at 91.4 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",21.09,39.19,t2410_rops_box
+filed_leeward_shelter_030,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,4.4,6.4,"north entry, east bay",24.95,39.4,t2410_rops
+filed_leeward_shelter_030,False,121.3,160.7,128.53,153.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 97.8 in",east,west,7.55,9.55,"north entry, east bay",24.95,39.4,t2410_cab
+filed_leeward_shelter_030,False,272.8,346.16,280.85,338.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.26,73.36,t2410_rops_box
+filed_leeward_shelter_030,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_rops
+filed_leeward_shelter_030,False,272.8,346.16,280.81,338.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,57.33,73.36,t2410_cab
+c_wide96_leeward_shelter_030,False,69.04,86.17,76.27,78.94,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 108.9 in",north,south,3.4,17.5,east-west passage,2.67,17.13,t2410_rops_box
+c_wide96_leeward_shelter_030,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 119.5 in",north,south,14.04,28.14,east-west passage,2.68,17.13,t2410_rops
+c_wide96_leeward_shelter_030,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 114.1 in",north,south,11.82,25.83,east-west passage,2.68,17.13,t2410_cab
+c_wide96_leeward_shelter_030,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+c_wide96_leeward_shelter_030,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+c_wide96_leeward_shelter_030,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+c_wide96_leeward_shelter_030,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+c_wide96_leeward_shelter_030,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+c_wide96_leeward_shelter_030,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+c_wide96_leeward_shelter_030,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+c_wide96_leeward_shelter_030,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+c_wide96_leeward_shelter_030,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+c_wide96_leeward_shelter_030,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+c_wide96_leeward_shelter_030,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+c_wide96_leeward_shelter_030,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+c_wide96_leeward_shelter_030,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+c_wide96_leeward_shelter_030,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+c_wide96_leeward_shelter_030,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+c_wide96_leeward_shelter_030,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+c_wide96_leeward_shelter_030,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+c_wide96_leeward_shelter_030,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+c_wide96_leeward_shelter_030,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+c_wide96_leeward_shelter_030,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+c_wide96_leeward_shelter_030,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+c_wide96_twist_free_grip,False,69.04,86.17,76.27,78.94,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 108.9 in",north,south,3.4,17.5,east-west passage,2.67,17.13,t2410_rops_box
+c_wide96_twist_free_grip,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 119.5 in",north,south,14.04,28.14,east-west passage,2.68,17.13,t2410_rops
+c_wide96_twist_free_grip,False,69.04,86.17,76.26,78.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1W, underside 114.1 in",north,south,11.82,25.83,east-west passage,2.68,17.13,t2410_cab
+c_wide96_twist_free_grip,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+c_wide96_twist_free_grip,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+c_wide96_twist_free_grip,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+c_wide96_twist_free_grip,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+c_wide96_twist_free_grip,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+c_wide96_twist_free_grip,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+c_wide96_twist_free_grip,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+c_wide96_twist_free_grip,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+c_wide96_twist_free_grip,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+c_wide96_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+c_wide96_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+c_wide96_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+c_wide96_twist_free_grip,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+c_wide96_twist_free_grip,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+c_wide96_twist_free_grip,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+c_wide96_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+c_wide96_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+c_wide96_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+c_wide96_twist_free_grip,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+c_wide96_twist_free_grip,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+c_wide96_twist_free_grip,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+b_bents_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+b_bents_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+b_bents_pier_anchor_twist_free_grip,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_twist_free_grip,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_twist_free_grip,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+b_bents_pier_anchor_twist_free_grip,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+b_bents_pier_anchor_twist_free_grip,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_twist_free_grip,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_twist_free_grip,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_twist_free_grip,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_twist_free_grip,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+b_bents_pier_anchor_twist_free_grip,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+b_bents_pier_anchor_twist_free_grip,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.75,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.75,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_twist_free_grip,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+a_stalls_pier_anchor_twist_free_grip,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+a_stalls_pier_anchor_twist_free_grip,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+b_bents_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+b_bents_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+b_bents_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+b_bents_pier_anchor_lapped,False,-144.04,-124.3,-133.17,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,0.82,4.6,"south entry, west bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_lapped,False,-151.84,-124.3,-140.97,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_lapped,False,-150.99,-124.3,-140.18,-131.53,True,True,pier PS2 at 6.0 in,east-west brace KES1 at 88.2 in,"beam BS1a, underside 96.0 in",east,west,4.33,7.75,"south entry, west bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_lapped,False,-3.04,3.04,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"east-west brace KES2, underside 94.4 in",east,west,,3.04,"south entry, middle bay",-15.66,6.07,t2410_rops_box
+b_bents_pier_anchor_lapped,False,-10.84,10.84,,,True,False,east-west brace KES3 at 91.4 in,east-west brace KES2 at 91.4 in,"beam BS2a, underside 96.0 in",east,west,,4.6,"south entry, middle bay",-0.06,21.67,t2410_rops
+b_bents_pier_anchor_lapped,False,-9.99,9.99,,,True,False,east-west brace KES3 at 88.2 in,east-west brace KES2 at 88.2 in,"beam BS2a, underside 96.0 in",east,west,,7.75,"south entry, middle bay",-1.64,19.97,t2410_cab
+b_bents_pier_anchor_lapped,False,124.3,144.04,131.53,133.17,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,0.82,4.6,"south entry, east bay",1.63,19.74,t2410_rops_box
+b_bents_pier_anchor_lapped,False,124.3,151.84,131.53,140.97,True,True,east-west brace KES4 at 91.4 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",9.44,27.54,t2410_rops
+b_bents_pier_anchor_lapped,False,124.3,150.99,131.53,140.18,True,True,east-west brace KES4 at 88.2 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,4.33,7.75,"south entry, east bay",8.66,26.69,t2410_cab
+b_bents_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_lapped,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_lapped,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_lapped,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+b_bents_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+b_bents_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+b_bents_pier_anchor_lapped,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+b_bents_pier_anchor_lapped,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+b_bents_pier_anchor_lapped,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+a_stalls_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.75,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.75,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_lapped,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_lapped,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_lapped,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_lapped,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+a_stalls_pier_anchor_lapped,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+a_stalls_pier_anchor_lapped,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+a_stalls_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.75,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.75,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_050,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_050,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+a_stalls_pier_anchor_050,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+a_stalls_pier_anchor_050,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops_box
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_rops
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,north,south,,,east-west passage,,,t2410_cab
+a_stalls_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.75,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"south entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.75,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops_box
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_rops
+a_stalls_pier_anchor_all_drag,True,,,,,False,False,wall diagonal,wall diagonal,,east,west,,,"north entry, middle bay",,,t2410_cab
+a_stalls_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+a_stalls_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+a_stalls_pier_anchor_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+a_stalls_pier_anchor_all_drag,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+a_stalls_pier_anchor_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+a_stalls_pier_anchor_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+d_open_8x8,False,69.84,92.17,80.12,84.94,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 107.2 in",north,south,3.41,15.79,east-west passage,4.82,22.33,t2410_rops_box
+d_open_8x8,False,63.04,92.17,72.32,84.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1, underside 113.4 in",north,south,8.93,22.01,east-west passage,12.63,29.13,t2410_rops
+d_open_8x8,False,63.81,92.17,74.03,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 88.2 in,"north-south brace KNS1, underside 108.3 in",north,south,7.72,20.05,east-west passage,10.92,28.36,t2410_cab
+d_open_8x8,False,-157.01,-124.99,-146.14,-135.86,True,True,east-west brace KES2W at 91.4 in,east-west brace KES1E at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.22,4.6,"south entry, west bay",10.29,32.02,t2410_rops_box
+d_open_8x8,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.38,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8,False,-16.01,16.01,-5.14,5.14,True,True,east-west brace KES3W at 91.4 in,east-west brace KES2E at 91.4 in,"beam BS2a, underside 96.0 in",east,west,2.22,4.6,"south entry, middle bay",10.29,32.02,t2410_rops_box
+d_open_8x8,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,2.6,4.6,"south entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,5.38,7.75,"south entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8,False,124.99,157.01,135.86,146.14,True,True,east-west brace KES4W at 91.4 in,east-west brace KES3E at 91.4 in,"beam BS3a, underside 96.0 in",east,west,2.22,4.6,"south entry, east bay",10.29,32.02,t2410_rops_box
+d_open_8x8,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.38,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+d_open_8x8,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+d_open_8x8,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+d_open_8x8,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+d_open_8x8,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+d_open_8x8,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+d_open_10x10,False,71.06,92.17,81.35,84.94,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 106.3 in",north,south,2.54,14.93,east-west passage,3.59,21.11,t2410_rops_box
+d_open_10x10,False,63.26,92.17,73.55,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 111.8 in",north,south,8.06,20.44,east-west passage,11.4,28.91,t2410_rops
+d_open_10x10,False,65.04,92.17,75.26,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 88.2 in,"north-south brace KNS1, underside 107.4 in",north,south,6.85,19.19,east-west passage,9.69,27.14,t2410_cab
+d_open_10x10,False,-157.01,-124.99,-146.14,-135.86,True,True,east-west brace KES2W at 91.4 in,east-west brace KES1E at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.22,4.6,"south entry, west bay",10.29,32.02,t2410_rops_box
+d_open_10x10,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+d_open_10x10,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.38,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+d_open_10x10,False,-16.01,16.01,-5.14,5.14,True,True,east-west brace KES3W at 91.4 in,east-west brace KES2E at 91.4 in,"beam BS2a, underside 96.0 in",east,west,2.22,4.6,"south entry, middle bay",10.29,32.02,t2410_rops_box
+d_open_10x10,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,2.6,4.6,"south entry, middle bay",18.95,33.4,t2410_rops
+d_open_10x10,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,5.38,7.75,"south entry, middle bay",18.95,33.4,t2410_cab
+d_open_10x10,False,124.99,157.01,135.86,146.14,True,True,east-west brace KES4W at 91.4 in,east-west brace KES3E at 91.4 in,"beam BS3a, underside 96.0 in",east,west,2.22,4.6,"south entry, east bay",10.29,32.02,t2410_rops_box
+d_open_10x10,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+d_open_10x10,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.38,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+d_open_10x10,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+d_open_10x10,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+d_open_10x10,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+d_open_10x10,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+d_open_10x10,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+d_open_10x10,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+d_open_10x10,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+d_open_10x10,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+d_open_10x10,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+d_open_10x10,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+d_open_10x10,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+d_open_10x10,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+d_open_8x8_all_drag,False,69.84,92.17,80.12,84.94,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 107.2 in",north,south,3.41,15.79,east-west passage,4.82,22.33,t2410_rops_box
+d_open_8x8_all_drag,False,63.04,92.17,72.32,84.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1, underside 113.4 in",north,south,8.93,22.01,east-west passage,12.63,29.13,t2410_rops
+d_open_8x8_all_drag,False,63.81,92.17,74.03,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 88.2 in,"north-south brace KNS1, underside 108.3 in",north,south,7.72,20.05,east-west passage,10.92,28.36,t2410_cab
+d_open_8x8_all_drag,False,-157.01,-124.99,-146.14,-135.86,True,True,east-west brace KES2W at 91.4 in,east-west brace KES1E at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.22,4.6,"south entry, west bay",10.29,32.02,t2410_rops_box
+d_open_8x8_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.38,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8_all_drag,False,-16.01,16.01,-5.14,5.14,True,True,east-west brace KES3W at 91.4 in,east-west brace KES2E at 91.4 in,"beam BS2a, underside 96.0 in",east,west,2.22,4.6,"south entry, middle bay",10.29,32.02,t2410_rops_box
+d_open_8x8_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,2.6,4.6,"south entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,5.38,7.75,"south entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8_all_drag,False,124.99,157.01,135.86,146.14,True,True,east-west brace KES4W at 91.4 in,east-west brace KES3E at 91.4 in,"beam BS3a, underside 96.0 in",east,west,2.22,4.6,"south entry, east bay",10.29,32.02,t2410_rops_box
+d_open_8x8_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.38,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+d_open_8x8_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+d_open_8x8_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+d_open_8x8_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8_all_drag,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+d_open_8x8_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+d_open_8x8_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+d_open_10x10_all_drag,False,71.06,92.17,81.35,84.94,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 106.3 in",north,south,2.54,14.93,east-west passage,3.59,21.11,t2410_rops_box
+d_open_10x10_all_drag,False,63.26,92.17,73.55,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 111.8 in",north,south,8.06,20.44,east-west passage,11.4,28.91,t2410_rops
+d_open_10x10_all_drag,False,65.04,92.17,75.26,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 88.2 in,"north-south brace KNS1, underside 107.4 in",north,south,6.85,19.19,east-west passage,9.69,27.14,t2410_cab
+d_open_10x10_all_drag,False,-157.01,-124.99,-146.14,-135.86,True,True,east-west brace KES2W at 91.4 in,east-west brace KES1E at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.22,4.6,"south entry, west bay",10.29,32.02,t2410_rops_box
+d_open_10x10_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+d_open_10x10_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.38,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+d_open_10x10_all_drag,False,-16.01,16.01,-5.14,5.14,True,True,east-west brace KES3W at 91.4 in,east-west brace KES2E at 91.4 in,"beam BS2a, underside 96.0 in",east,west,2.22,4.6,"south entry, middle bay",10.29,32.02,t2410_rops_box
+d_open_10x10_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,2.6,4.6,"south entry, middle bay",18.95,33.4,t2410_rops
+d_open_10x10_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,5.38,7.75,"south entry, middle bay",18.95,33.4,t2410_cab
+d_open_10x10_all_drag,False,124.99,157.01,135.86,146.14,True,True,east-west brace KES4W at 91.4 in,east-west brace KES3E at 91.4 in,"beam BS3a, underside 96.0 in",east,west,2.22,4.6,"south entry, east bay",10.29,32.02,t2410_rops_box
+d_open_10x10_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+d_open_10x10_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.38,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+d_open_10x10_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+d_open_10x10_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+d_open_10x10_all_drag,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+d_open_10x10_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+d_open_10x10_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+d_open_10x10_all_drag,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+d_open_10x10_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+d_open_10x10_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+d_open_10x10_all_drag,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+d_open_10x10_all_drag,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+d_open_10x10_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+d_open_10x10_all_drag,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+d_open_8x8_050,False,69.84,92.17,80.12,84.94,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 107.2 in",north,south,3.41,15.79,east-west passage,4.82,22.33,t2410_rops_box
+d_open_8x8_050,False,63.04,92.17,72.32,84.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1, underside 113.4 in",north,south,8.93,22.01,east-west passage,12.63,29.13,t2410_rops
+d_open_8x8_050,False,63.81,92.17,74.03,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 88.2 in,"north-south brace KNS1, underside 108.3 in",north,south,7.72,20.05,east-west passage,10.92,28.36,t2410_cab
+d_open_8x8_050,False,-157.01,-124.99,-146.14,-135.86,True,True,east-west brace KES2W at 91.4 in,east-west brace KES1E at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.22,4.6,"south entry, west bay",10.29,32.02,t2410_rops_box
+d_open_8x8_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.38,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8_050,False,-16.01,16.01,-5.14,5.14,True,True,east-west brace KES3W at 91.4 in,east-west brace KES2E at 91.4 in,"beam BS2a, underside 96.0 in",east,west,2.22,4.6,"south entry, middle bay",10.29,32.02,t2410_rops_box
+d_open_8x8_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,2.6,4.6,"south entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,5.38,7.75,"south entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8_050,False,124.99,157.01,135.86,146.14,True,True,east-west brace KES4W at 91.4 in,east-west brace KES3E at 91.4 in,"beam BS3a, underside 96.0 in",east,west,2.22,4.6,"south entry, east bay",10.29,32.02,t2410_rops_box
+d_open_8x8_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.38,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+d_open_8x8_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8_050,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+d_open_8x8_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8_050,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+d_open_8x8_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8_050,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8_050,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+d_open_8x8_050,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+d_open_8x8_050,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab
+d_open_8x8_no2,False,69.84,92.17,80.12,84.94,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 91.4 in,"north-south brace KNS1, underside 107.2 in",north,south,3.41,15.79,east-west passage,4.82,22.33,t2410_rops_box
+d_open_8x8_no2,False,63.04,92.17,72.32,84.95,True,True,pier PN1 at 6.0 in,pier PS1 at 6.0 in,"north-south brace KNS1, underside 113.4 in",north,south,8.93,22.01,east-west passage,12.63,29.13,t2410_rops
+d_open_8x8_no2,False,63.81,92.17,74.03,84.95,True,True,pier PN1 at 6.0 in,north-south brace KNS1 at 88.2 in,"north-south brace KNS1, underside 108.3 in",north,south,7.72,20.05,east-west passage,10.92,28.36,t2410_cab
+d_open_8x8_no2,False,-157.01,-124.99,-146.14,-135.86,True,True,east-west brace KES2W at 91.4 in,east-west brace KES1E at 91.4 in,"beam BS1a, underside 96.0 in",east,west,2.22,4.6,"south entry, west bay",10.29,32.02,t2410_rops_box
+d_open_8x8_no2,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,2.6,4.6,"south entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8_no2,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"beam BS1a, underside 96.0 in",east,west,5.38,7.75,"south entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8_no2,False,-16.01,16.01,-5.14,5.14,True,True,east-west brace KES3W at 91.4 in,east-west brace KES2E at 91.4 in,"beam BS2a, underside 96.0 in",east,west,2.22,4.6,"south entry, middle bay",10.29,32.02,t2410_rops_box
+d_open_8x8_no2,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,2.6,4.6,"south entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8_no2,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"beam BS2a, underside 96.0 in",east,west,5.38,7.75,"south entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8_no2,False,124.99,157.01,135.86,146.14,True,True,east-west brace KES4W at 91.4 in,east-west brace KES3E at 91.4 in,"beam BS3a, underside 96.0 in",east,west,2.22,4.6,"south entry, east bay",10.29,32.02,t2410_rops_box
+d_open_8x8_no2,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,2.6,4.6,"south entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8_no2,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"beam BS3a, underside 96.0 in",east,west,5.38,7.75,"south entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8_no2,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.93,33.4,t2410_rops_box
+d_open_8x8_no2,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,10.4,12.4,"north entry, west bay",18.95,33.4,t2410_rops
+d_open_8x8_no2,False,-157.7,-124.3,-150.47,-131.53,True,True,pier PS2 at 6.0 in,pier PS1 at 6.0 in,"rafter R03, underside 103.8 in",east,west,13.55,15.55,"north entry, west bay",18.95,33.4,t2410_cab
+d_open_8x8_no2,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.93,33.4,t2410_rops_box
+d_open_8x8_no2,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,10.4,12.4,"north entry, middle bay",18.95,33.4,t2410_rops
+d_open_8x8_no2,False,-16.7,16.7,-9.47,9.47,True,True,pier PS3 at 6.0 in,pier PS2 at 6.0 in,"rafter R07, underside 103.8 in",east,west,13.55,15.55,"north entry, middle bay",18.95,33.4,t2410_cab
+d_open_8x8_no2,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.93,33.4,t2410_rops_box
+d_open_8x8_no2,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,10.4,12.4,"north entry, east bay",18.95,33.4,t2410_rops
+d_open_8x8_no2,False,124.3,157.7,131.53,150.47,True,True,pier PS4 at 6.0 in,pier PS3 at 6.0 in,"rafter R11, underside 103.8 in",east,west,13.55,15.55,"north entry, east bay",18.95,33.4,t2410_cab
+d_open_8x8_no2,False,275.8,343.16,283.85,335.11,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.26,67.36,t2410_rops_box
+d_open_8x8_no2,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_rops
+d_open_8x8_no2,False,275.8,343.16,283.81,335.14,True,True,bollard SW (east canopy) at 48.0 in,bollard SE (west canopy) at 48.0 in,open sky,east,west,,,lane between the canopies,51.33,67.36,t2410_cab

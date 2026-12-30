@@ -147,8 +147,12 @@ def bolt_z(d: float, lm: float, ls: float, angle_m: float, angle_s: float, doubl
     """
     fyb = materials().general.bolt_fyb if fyb is None else fyb
     fem, fes = dowel_bearing(d, angle_m), dowel_bearing(d, angle_s)
+    return _yield_modes(d, lm, ls, fem, fes, 1 + 0.25 * max(angle_m, angle_s) / 90, fyb, double_shear)
+
+
+def _yield_modes(d, lm, ls, fem, fes, kth, fyb, double_shear) -> P:
+    """The yield limit equations of NDS Table 12.3.1A for given bearing strengths of the main and side members."""
     re, rt = fem / fes, lm / ls
-    kth = 1 + 0.25 * max(angle_m, angle_s) / 90
     k1 = (math.sqrt(re + 2 * re**2 * (1 + rt + rt**2) + rt**2 * re**3) - re * (1 + rt)) / (1 + re)
     k2 = -1 + math.sqrt(2 * (1 + re) + 2 * fyb * (1 + 2 * re) * d**2 / (3 * fem * lm**2))
     k3 = -1 + math.sqrt(2 * (1 + re) / re + 2 * fyb * (2 + re) * d**2 / (3 * fem * ls**2))
@@ -162,6 +166,20 @@ def bolt_z(d: float, lm: float, ls: float, angle_m: float, angle_s: float, doubl
                  "IV": d**2 / (3.2 * kth) * root}
     mode = min(modes, key=modes.get)
     return P(z=modes[mode], mode=mode, modes=modes)
+
+
+FE_STEEL = 1.5 * 58000  # dowel bearing strength of ASTM A36 plate, psi (1.5 Fu; the 87,000 psi of NDS Tables 12B and 12G)
+
+
+def bolt_z_steel(d: float, wood_t: float, steel_t: float, angle: float, plates: str) -> P:
+    """Reference Z (lb) of one bolt joining wood to A36 plate, angle: load to grain in the wood.
+    plates: "one side" (single shear, wood main member), "both sides" (double shear, wood main member) or "middle"
+    (double shear, one plate between two pieces of wood_t each)."""
+    fyb, few, kth = materials().general.bolt_fyb, dowel_bearing(d, angle), 1 + 0.25 * angle / 90
+    if plates == "middle":
+        return _yield_modes(d, steel_t, wood_t, FE_STEEL, few, kth, fyb, True)
+    assert plates in ("one side", "both sides"), plates
+    return _yield_modes(d, wood_t, steel_t, few, FE_STEEL, kth, fyb, plates == "both sides")
 
 
 def bolt_allow(d, lm, ls, angle_m, angle_s, double_shear, cd=1.6, n=1, cm=None) -> float:

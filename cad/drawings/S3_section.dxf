@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-FC
+FD
   9
 $SURFTAB1
  70
@@ -3373,7 +3373,7 @@ ACAD
   0
 APPID
   5
-F9
+FA
 330
 3
 100
@@ -3387,7 +3387,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-FA
+FB
 330
 3
 100
@@ -8509,6 +8509,36 @@ S-3  Section through a bent (looking west; north is to the right)
 100
 AcDbText
   0
+TEXT
+  5
+F9
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+0.0
+ 20
+-8.0
+ 30
+0.0
+ 40
+5.0
+  1
+CONSTRUCTION HOLD: not for construction or ordering. See docs/study/comparison.md
+ 11
+0.0
+ 21
+-8.0
+ 31
+0.0
+100
+AcDbText
+  0
 ENDSEC
   0
 SECTION
@@ -9599,7 +9629,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-FB
+FC
   0
 DICTIONARYVAR
   5
@@ -10315,7 +10345,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-FB
+FC
 330
 2D
 100

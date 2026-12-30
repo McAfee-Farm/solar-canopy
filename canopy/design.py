@@ -75,13 +75,14 @@ def _base_inter_each_way(cn: P, rx, ry, rz, mx, mz) -> float:
     return axial + (abs(rx) + abs(rz)) / cn.mpb_lateral_lb + (abs(mx) + abs(mz)) / 12 / cn.mpb_moment_lbft
 
 
-def _base_env(cn: P, r: P) -> P:
-    """Largest uplift, download, shear, moment and interaction at any post base over the frame combinations."""
+def _base_env(cn: P, r: P, which: str = "base_reactions") -> P:
+    """Largest uplift, download, shear, moment and interaction at any post base over the frame combinations.
+    which="pier_reactions": the same for the piers, which also carry any wall diagonal anchored to them."""
     out = P(uplift=(0, ""), down=(0, ""), shear=(0, ""), moment=(0, ""), inter=(0, ""))
     for cb in r.combos:
         if cb.kind != "frame":
             continue
-        for rx, ry, rz, mx, mz in r.reactions[cb.name].values():
+        for rx, ry, rz, mx, mz in r[which][cb.name].values():
             vals = (("uplift", max(-ry, 0)), ("down", max(ry, 0)), ("shear", math.hypot(rx, rz)), ("moment", math.hypot(mx, mz) / 12),
                     ("inter", _base_inter(cn, rx, ry, rz, mx, mz)))
             for key, val in vals:
@@ -137,16 +138,33 @@ def _base_with_play(p: P, g: P, tight: P, idle_ew: P | None, idle_ns: P | None, 
             if idle_ns is not None:
                 sway = idle_ns.top_dz[cb.name][ln]
                 s_ns[ln] = min(1.0, _ns_play_rotation(p, g, ln, play) * h_ln / sway) if sway > 1e-9 else 0.0
-        for b_, rt in tight.reactions[cb.name].items():
+        for b_, rt in tight.base_reactions[cb.name].items():
             ln = line_of[b_]
             mix = list(rt)
             for share, idle in ((s_ew[ln], idle_ew), (s_ns[ln], idle_ns)):
                 if idle is not None:
-                    mix = [m_ + share * (a - t_) for m_, a, t_ in zip(mix, idle.reactions[cb.name][b_], rt)]
+                    mix = [m_ + share * (a - t_) for m_, a, t_ in zip(mix, idle.base_reactions[cb.name][b_], rt)]
             ratio = _base_inter(cn, *mix)
             if ratio > worst.ratio:
                 worst = P(ratio=ratio, combo=cb.name, moment=math.hypot(mix[3], mix[4]) / 12, share_ew=s_ew[ln], share_ns=s_ns[ln])
     return worst
+
+
+def post_effective_lengths(p: P, g: P, ln: str) -> tuple[float, float]:
+    """Buckling lengths of a post on this line (in): for bending east-west (Mz in the model) and north-south (My).
+
+    In a direction whose knee braces are there the post is pinned at its foot and the frame may sway: 2.1 times the
+    height to the brace. In a direction held by diagonals instead the post top cannot move: the whole height. With both
+    sets of knee braces the longer of the two is used both ways, as filed (on the safe side)."""
+    mo = frame.model_options(p)
+    full = g.zc(g.y_post_s if ln == "S" else g.y_post_n) - g.z_pier_top
+    ew, ns = (2.1 * (g[k][ln].z_post - g.z_pier_top) for k in ("brace_ew", "brace_ns"))
+    if not mo.knee_ew_idle and not mo.knee_ns_idle:
+        return max(ew, ns), max(ew, ns)
+    held_ew = mo.wall_brace == "stalls"
+    assert held_ew or not mo.knee_ew_idle, "nothing holds the posts east-west"
+    assert mo.wall_brace != "none" or mo.wall_x != "none" or not mo.knee_ns_idle, "nothing holds the posts north-south"
+    return (full if mo.knee_ew_idle else ew), (full if mo.knee_ns_idle else ns)
 
 
 def run(p: P, with_spring_model: bool = True) -> P:
@@ -178,6 +196,7 @@ def run(p: P, with_spring_model: bool = True) -> P:
     out.info.base_twist_lbft = max(out.info.base_twist_lbft, alt.info.base_twist_lbft)
     out.info.embed_req_single_ft = max(out.info.embed_req_single_ft, alt.info.embed_req_single_ft)
     out.info.reactions_soft = alt.info.reactions
+    out.runs = P(pinned_solid=res, pinned_soft=soft, **({"spring_solid": out.spring, "spring_soft": alt.spring} if with_spring_model else {}))
     out.info.beam_alt = _tree_max(out.info.beam_alt, alt.info.beam_alt)
     out.info.brace = _tree_max(out.info.brace, alt.info.brace)
     if with_spring_model:
@@ -355,16 +374,15 @@ def _checks(p: P, g: P, res: P, softer: P | None, drift_spring: float | None, wi
     hole = bolt_d + HOLE
     for ln, label in (("S", "South post"), ("N", "North post")):
         names = [q.name for q in res.meta.posts if q.line == ln]
-        hb = max(g.brace_ns[ln].z_post, g.brace_ew[ln].z_post) - g.z_pier_top
-        le = 2.1 * hb  # pinned base, sway permitted above the brace
+        le_ew, le_ns = post_effective_lengths(p, g, ln)
         # Bolt holes run east-west or north-south on the post centreline, never both at one level: a hole lies on
         # the neutral axis for bending in its own plane and narrows the section for bending across it.
         nf = (pw - hole) / pw
-        e = _member_env(res, names, fr_k, 1, {"le_x": le, "le_y": le, "net_factor": nf}, f.post, 1,
+        e = _member_env(res, names, fr_k, 1, {"le_x": le_ew, "le_y": le_ns, "net_factor": nf}, f.post, 1,
                         variants=({"net_sx": nf, "net_sy": 1.0}, {"net_sx": 1.0, "net_sy": nf}))
         for kind in e:
             _row(rows, "Posts", f"{label} {f.post}", kind, e[kind].ratio, 1.0, "ratio", e[kind].combo, "NDS 3.9 / 3.4",
-                 f"member {e[kind].member}, le = {le:.0f} in; concurrent forces at each joint level; full section less one bolt hole (no notch)")
+                 f"member {e[kind].member}, le = {f'{le_ew:.0f} in' if le_ew == le_ns else f'{le_ew:.0f} in east-west, {le_ns:.0f} in north-south'}; concurrent forces at each joint level; full section less one bolt hole (no notch)")
         # torsion from the beam and brace sitting off the post centreline, added to the flexural shear
         best = (0.0, "", "")
         for n in names:
@@ -726,6 +744,7 @@ def _checks(p: P, g: P, res: P, softer: P | None, drift_spring: float | None, wi
 
     # ---------------------------------------------------------------- post bases and piers
     be = _base_env(cn, res)
+    pe = _base_env(cn, res, "pier_reactions")
     _row(rows, "Post bases and piers", f.post_base, "uplift + lateral interaction, pinned-base model", be.inter[0], 1.0, "ratio", be.inter[1],
          "ICC-ES ESR-3050, wet service", "straight-line sum of the axial share (uplift or download, whichever is larger) and resultant shear")
     _row(rows, "Post bases and piers", f.post_base, "download", be.down[0], cn.mpb_download_lb, "lb", be.down[1], "ICC-ES ESR-3050, wet service")
@@ -735,7 +754,7 @@ def _checks(p: P, g: P, res: P, softer: P | None, drift_spring: float | None, wi
     info.base_twist_lbft = max(v for cb in frame_combos for v in res.base_twist[cb.name].values()) / 12
     tw = (0.0, 0.0, "", 0.0)
     for cb in frame_combos:
-        for b_, (rx, ry, rz, _mx, _mz) in res.reactions[cb.name].items():
+        for b_, (rx, ry, rz, _mx, _mz) in res.base_reactions[cb.name].items():
             t_ = res.base_twist[cb.name][b_]
             per = math.hypot(t_ / (cn.mpb_screws * pw / 2) + math.hypot(rx, rz) / cn.mpb_screws, max(-ry, 0) / cn.mpb_screws)
             cap_s = cn.sds_lateral_lb * cb.cd * wet.screw
@@ -753,37 +772,38 @@ def _checks(p: P, g: P, res: P, softer: P | None, drift_spring: float | None, wi
              "straight-line sum of the axial share (uplift or download, whichever is larger), resultant shear and resultant moment: this design's reading, "
              "ESR-3050 gives no rule. Assumes every knee-brace joint is tight and rigid; the estimates with play in the brace bolt holes (above 1.00) and the stricter readings are in assumptions.md")
         info.base_spring = be2
+        pe2 = _base_env(cn, res2, "pier_reactions")
         info.drift_spring = drift_spring
         spring = res2
         # stricter readings, reported for the engineer and not used as limits: each direction as its own term, and the
         # twist share of the base's screws added on top (no published rule covers either)
         each, with_tw = 0.0, 0.0
         for cb in frame_combos:
-            for b_, react in res2.reactions[cb.name].items():
+            for b_, react in res2.base_reactions[cb.name].items():
                 e_ = _base_inter_each_way(cn, *react)
                 t_u = max(res.base_twist[cb.name][b_], res2.base_twist[cb.name][b_]) / (cn.mpb_screws * pw / 2) / (cn.sds_lateral_lb * cb.cd * wet.screw)
                 each, with_tw = max(each, e_), max(with_tw, e_ + t_u)
         info.base_strict = P(each_way=each, with_twist=with_tw)
     pr = foundation.pier(p, g)
     fd = p.foundation
-    _row(rows, "Post bases and piers", "Concrete pier", "uplift vs 0.6 x pier weight + skin friction", be.uplift[0], 0.6 * pr.weight_lb + pr.friction_lb,
-         "lb", be.uplift[1], "IBC Table 1806.2 cohesion (below the 1/6-of-bearing limit of IBC 1810.3.3.1.4)", f"0.6D on the post is already in the combination; pier {pr.weight_lb:.0f} lb; ground water at grade would make this about 0.84")
-    _row(rows, "Post bases and piers", "Concrete pier", "bearing + skin friction, wind combination", be.down[0] + pr.net_weight_lb, pr.bearing_lb + pr.friction_lb,
-         "lb", be.down[1], "IBC Table 1806.2")
-    ds_max = max(max(v[1] for v in res.reactions[n].values()) for n in ("D+S", "D+Lr"))
+    _row(rows, "Post bases and piers", "Concrete pier", "uplift vs 0.6 x pier weight + skin friction", pe.uplift[0], 0.6 * pr.weight_lb + pr.friction_lb,
+         "lb", pe.uplift[1], "IBC Table 1806.2 cohesion (below the 1/6-of-bearing limit of IBC 1810.3.3.1.4)", f"0.6D on the post is already in the combination; pier {pr.weight_lb:.0f} lb; ground water at grade would make this about 0.84")
+    _row(rows, "Post bases and piers", "Concrete pier", "bearing + skin friction, wind combination", pe.down[0] + pr.net_weight_lb, pr.bearing_lb + pr.friction_lb,
+         "lb", pe.down[1], "IBC Table 1806.2")
+    ds_max = max(max(v[1] for v in res.pier_reactions[n].values()) for n in ("D+S", "D+Lr"))
     _row(rows, "Post bases and piers", "Concrete pier", "end bearing only, D+S", (ds_max + pr.net_weight_lb) / pr.area_ft2, fd.soil_bearing_psf, "psf",
          "D+S", "IBC Table 1806.2")
-    d_req = foundation.embedment_required_ft(be.shear[0], g.z_pier_top / 12, pr.dia_ft, fd.soil_lateral_psf_per_ft)
-    _row(rows, "Post bases and piers", "Concrete pier", "embedment for base shear (pinned-base model)", d_req, pr.depth_ft, "ft", be.shear[1],
+    d_req = foundation.embedment_required_ft(pe.shear[0], g.z_pier_top / 12, pr.dia_ft, fd.soil_lateral_psf_per_ft)
+    _row(rows, "Post bases and piers", "Concrete pier", "embedment for base shear (pinned-base model)", d_req, pr.depth_ft, "ft", pe.shear[1],
          "IBC 1807.3.2.1, 1806.3.4")
     info.pier = pr
     info.embed_req_ft = d_req
-    info.embed_req_single_ft = foundation.embedment_required_ft(be.shear[0], g.z_pier_top / 12, pr.dia_ft, fd.soil_lateral_psf_per_ft, doubled=False)
+    info.embed_req_single_ft = foundation.embedment_required_ft(pe.shear[0], g.z_pier_top / 12, pr.dia_ft, fd.soil_lateral_psf_per_ft, doubled=False)
     if with_spring_model:
-        sh2, mo2 = info.base_spring.shear[0], info.base_spring.moment[0]
+        sh2, mo2 = pe2.shear[0], pe2.moment[0]
         d2 = foundation.embedment_required_ft(sh2, g.z_pier_top / 12 + mo2 / max(sh2, 1), pr.dia_ft, fd.soil_lateral_psf_per_ft)
         _row(rows, "Post bases and piers", "Concrete pier", "embedment for base shear + moment (spring-base model)", d2, pr.depth_ft, "ft",
-             info.base_spring.shear[1], "IBC 1807.3.2.1, 1806.3.4", "maximum shear and maximum moment taken together")
+             pe2.shear[1], "IBC 1807.3.2.1, 1806.3.4", "maximum shear and maximum moment taken together")
         info.embed_req_spring_ft = d2
         info.embed_req_spring_single_ft = foundation.embedment_required_ft(sh2, g.z_pier_top / 12 + mo2 / max(sh2, 1), pr.dia_ft, fd.soil_lateral_psf_per_ft, doubled=False)
     _row(rows, "Post bases and piers", "Concrete pier", "depth below frost line", p.design_criteria.frost_depth_in, fd.pier_depth_in, "in", "",
@@ -796,11 +816,11 @@ def _checks(p: P, g: P, res: P, softer: P | None, drift_spring: float | None, wi
          "in", "", "ACI 318 20.5.1.3 (cast against earth)")
 
     # ---------------------------------------------------------------- totals
-    wt = sum(v[1] for v in res.reactions["D"].values())
+    wt = sum(v[1] for v in res.pier_reactions["D"].values())
     seis = loads.seismic(p, wt)
     info.weight_lb = wt
     info.seismic = seis
     info.wind_base_shear_asd = max(abs(r.horizontal_lb) for r in loads.summary(p, g).resultants)
-    info.reactions = res.reactions
+    info.reactions = res.pier_reactions
     return P(p=p, g=g, wind=w, snow=sn, dead=dl, rows=rows, info=info, defl=res.defl, max_ratio=max(r.ratio for r in rows), fe=res,
              spring=spring if with_spring_model else None)

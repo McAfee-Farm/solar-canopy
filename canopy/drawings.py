@@ -24,7 +24,7 @@ from . import cad, foundation
 from .params import P
 
 FILL = {"post": "#c9a877", "beam": "#d9bc8c", "rafter": "#e8d2a8", "brace": "#b08a55", "blocking": "#e8d2a8", "block": "#b89a66", "pier": "#cfcfcf",
-        "panel": "#27365e", "rail": "#b8bcc4"}
+        "panel": "#27365e", "rail": "#b8bcc4", "steel": "#8fa3b8"}
 
 
 def inch(v: float) -> str:
@@ -90,7 +90,21 @@ def _corners(b):
     return out
 
 
+def _finish(fig, out_dir: Path, sheet) -> None:
+    """Lay out, stamp and write one sheet as PNG and SVG."""
+    fig.tight_layout(rect=(0, 0, 1, 0.96) if sheet.stamp else None)
+    if sheet.stamp:  # in its own strip above the title, so that it covers nothing
+        fig.text(0.01, 0.99, sheet.stamp, fontsize=11, fontweight="bold", color="#b3261e", ha="left", va="top")
+    fig.savefig(out_dir / f"{sheet.name}.png", dpi=130)
+    svg = out_dir / f"{sheet.name}.svg"
+    fig.savefig(svg, metadata={"Date": None})
+    svg.write_text("\n".join(line.rstrip() for line in svg.read_text().split("\n")))  # matplotlib leaves spaces at line ends
+    plt.close(fig)
+
+
 class Sheet:
+    stamp = ""  # printed at the foot of every sheet; the report sets it while the construction hold stands
+
     def __init__(self, title: str, name: str):
         self.title, self.name = title, name
         self.polys, self.lines, self.circles, self.texts, self.dims = [], [], [], [], []
@@ -168,10 +182,7 @@ class Sheet:
         ax.margins(0.04)
         ax.axis("off")
         ax.set_title(self.title, fontsize=12, loc="left")
-        fig.tight_layout()
-        fig.savefig(out_dir / f"{self.name}.png", dpi=130)
-        fig.savefig(out_dir / f"{self.name}.svg", metadata={"Date": None})
-        plt.close(fig)
+        _finish(fig, out_dir, self)
 
         doc = ezdxf.new("R2010", setup=True)
         doc.units = ezdxf.units.IN
@@ -201,6 +212,8 @@ class Sheet:
                 msp.add_text(part, height=sz * 0.4, dxfattribs={"layer": lay(layer), "rotation": rot}).set_placement(
                     (pos[0], pos[1] - k * sz * 0.6), align=ezdxf.enums.TextEntityAlignment.MIDDLE_CENTER)
         msp.add_text(self.title, height=5.0, dxfattribs={"layer": lay("TEXT")})
+        if self.stamp:
+            msp.add_text(self.stamp, height=5.0, dxfattribs={"layer": lay("TEXT")}).set_placement((0, -8))
         # ezdxf registers the DXF classes of the entity types in use from a set, whose order changes from run to run.
         # Registering them here in sorted order keeps the file identical between runs.
         for dxftype in sorted(doc.entitydb.dxf_types_in_use()):
@@ -569,7 +582,4 @@ def _crop(out_dir: Path, s: Sheet, lim, size=(11, 9)) -> None:
     ax.set_aspect("equal")
     ax.axis("off")
     ax.set_title(s.title, fontsize=12, loc="left")
-    fig.tight_layout()
-    fig.savefig(out_dir / f"{s.name}.png", dpi=130)
-    fig.savefig(out_dir / f"{s.name}.svg", metadata={"Date": None})
-    plt.close(fig)
+    _finish(fig, out_dir, s)

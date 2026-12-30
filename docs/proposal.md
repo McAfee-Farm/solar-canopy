@@ -2,7 +2,24 @@
 
 # Solar canopy for the farm: engineering proposal
 
-> **OPEN BEFORE BUILDING: the post bases.** Every check row passes, but the post-base row (0.89) assumes the knee-brace bolts have
+> **CONSTRUCTION HOLD: do not order, dig or build from this package.** The check rows in these documents put north-south wind on the
+> roof only. With wind on the posts, beams and knee braces as well, 10 rows of this same design are above 1.00:
+>
+> - Bent rafter (each of pair) 2x12: combined bending and axial = **far above 1.00** (D+0.6W180CA)
+> - Simpson MPB88Z: uplift + lateral + moment interaction, spring-base model = **1.42** (D+0.6W180CA)
+> - Bent rafter to post: worst screw: direct force + moment the tight screw group attracts (elastic estimate) = **1.26** (0.6D+0.6W180CA)
+> - South post 8x8: combined bending and axial = **1.26** (0.6D+0.6W180CA)
+> - North post 8x8: combined bending and axial = **1.24** (D+0.6W180CA)
+> - N-S brace to rafter, south: 3 x 0.75 in bolts, single shear (tension) = **1.19** (0.6D+0.6W180CA)
+> - N-S brace to rafter, south: 3 x 0.75 in bolts, single shear (compression) = **1.19** (D+0.6W0OB)
+> - South post at the rafter screws: north-south shear in the post = **1.12** (D+0.6W0OB)
+> - Concrete pier: embedment for base shear + moment (spring-base model) = **1.11** (0.6D+0.6W180CA)
+> - N-S brace to rafter, north: 2 x 0.75 in bolts, single shear (compression) = **1.03** (D+0.6W180CA)
+>
+> No alternative is ready either: see the [comparison study](study/comparison.md) and [review.md](review.md), rounds 11 to 13.
+> This package still describes the first design. It is kept as the baseline, not as something to build.
+
+> **OPEN BEFORE BUILDING: the post bases.** Every check row passes on the loading as filed, but the post-base row (0.89) assumes the knee-brace bolts have
 > no play in their holes. With the holes as specified (1/16 in over the bolt), estimates of the same check are
 > 1.12 (play in the east-west braces), 1.27 (north-south braces) and 1.30 (both); with 1/32 in holes, about 1.03.
 > Neither the engineer nor the owner has ruled on this. Do not order the post bases or build until one has:
@@ -25,9 +42,9 @@ The low (south) edge of the panels is 9.1 ft above grade and the high edge 14.1 
 | Array | 40 x 460 W = 18.4 kW DC, 4 strings of 10, one string per MPPT input |
 | Expected production | **27,205 kWh per year** (1,479 kWh per kW); December 1,294 kWh, June 3,019 kWh |
 | Structure, per canopy | 8 posts 8x8 on Simpson MPB88Z moment bases and 30 in x 5 ft concrete piers; 3-ply 2x12 beams; 14 rafters 2x12; 4x6 knee braces both ways |
-| Storage | 7.5 ft clear under the south beam, 11.4 ft under the north beam; an east-west bay 7.9 ft wide between the post lines with 8.6 ft headroom |
+| Storage | 7.5 ft clear under the south beam, 11.4 ft under the north beam. Between the two post lines: 7.9 ft from timber to timber, but 6.0 ft (72.6 in) between the concrete pier tops, which stand 6 in above grade; 8.6 ft under the rafters, less at the knee braces (section 2) |
 | Design loads | ASCE 7-16: 115 mph wind (Risk Category II, Exposure C), 20 psf ground snow, 32 in frost |
-| Structural result | 107 checks, all pass; highest stress or connection utilisation 0.89 (the post bases, **on the assumption that the knee-brace joints are tight**; estimates with the play in their bolt holes taken up first are 1.12 to 1.30, above the rating: open, section 6). The first two frame designs each failed an independent review and were corrected (section 6 and [review.md](review.md)) |
+| Structural result | **On the loading as filed (north-south wind on the roof only):** 107 checks, all pass. **With wind on the posts, beams and braces as well: 10 fail** (the hold at the top of this page). As filed: highest stress or connection utilisation 0.89 (the post bases, **on the assumption that the knee-brace joints are tight**; estimates with the play in their bolt holes taken up first are 1.12 to 1.30, above the rating: open, section 6). The first two frame designs each failed an independent review and were corrected (section 6 and [review.md](review.md)) |
 | Electrical result | 13 checks, all pass; coldest-day string voltage 464 V against a 550 V limit. Rapid shutdown at the building is an open decision (section 7) |
 | Materials and rental | about **$43,045** (estimate, not a quote), including one more 500 ft + 500 ft set of 8 AWG PV wire, a rapid-shutdown allowance and equipment rental |
 
@@ -45,7 +62,7 @@ is quick: every number traces to [design/params.toml](../design/params.toml) and
 | Maximum production | Due south, no shading between canopies, 60 ft minimum from the tree line, bifacial rear side left open. 22.5 degrees gives up 1.7 % of the best possible annual energy (section 4). |
 | Durable and robust | Designed for the wind and snow a house would be (Risk Category II), with timber and fastener strengths reduced for wood that gets wet in service. Posts stand on galvanized moment bases above the concrete, so no wood is in the ground, and the posts are not notched. Every joint that carries wind load is through-bolted with full-size bolts or made with rated structural screws, straps and ties, except the roof's push along the slope at the rafter seats, which goes through toe-nails checked to the timber code. None relies on friction. |
 | Simple to build | One repeated bent. Square cuts everywhere except the rafter birdsmouths, the sloped post tops and the lapped top of the north-south braces. One bolt diameter. No trusses, no welded steel, no notches in the posts. The heaviest piece (a 14 ft 8x8) is 250 to 330 lb fresh from treatment and needs a machine to stand it; beams go up one ply at a time. Build one canopy, then repeat. |
-| Storage underneath | Open on all four sides: three bays 11'-1 1/2" wide between posts, 7.5 ft high under the south beam and 11.4 ft under the north beam. The knee braces take the top corners. Along the post lines, at 6 ft above grade an end bay is 9'-11" clear and the middle bay 8'-8 1/2"; the blocks behind the east-west braces come down to 3'-9 5/8" above grade on the south posts and 5'-8 1/8" on the north posts (head height: mark them). Between the post lines the floor is 7.9 ft wide; at each of the four bents the north-south braces narrow that to 7.2 ft at 7 ft above grade and 6.4 ft at 8 ft, and the lowest corner of a brace is 5'-4" above grade. **You asked for about 8 ft.** The south beam is at 7.5 ft to keep reserve in the south posts; headroom is 8.6 ft or more everywhere north of that beam. Raising the whole frame 6 in, for 8.0 ft under the south beam, still passes every check, with less in hand: the highest ratio that moves is Simpson MPB88Z (uplift + lateral + moment interaction, spring-base model), from 0.89 to 0.95. Stock lengths do not change. It is one number in the parameter file: decide it with the engineer. |
+| Storage underneath | Open on all four sides: three bays 11'-1 1/2" wide between posts, 7.5 ft high under the south beam and 11.4 ft under the north beam. The knee braces take the top corners. Along the post lines, at 6 ft above grade an end bay is 9'-11" clear and the middle bay 8'-8 1/2"; the blocks behind the east-west braces come down to 3'-9 5/8" above grade on the south posts and 5'-8 1/8" on the north posts (head height: mark them). Between the post lines there are 7.9 ft from timber to timber, but only 72.6 in between the concrete pier tops at each bent, which stand 6 in above grade: that is what limits a vehicle's wheels (see [the access drawing](../cad/drawings/A1_access.png)); higher up, at each of the four bents, the north-south braces narrow the space between the timbers to 7.2 ft at 7 ft above grade and 6.4 ft at 8 ft, and the lowest corner of a brace is 5'-4" above grade. **You asked for about 8 ft.** The south beam is at 7.5 ft to keep reserve in the south posts; under the rafters it is 8.6 ft or more north of that beam, except where the knee braces and the north beam come lower. Raising the whole frame 6 in, for 8.0 ft under the south beam, still passes every check, with less in hand: the highest ratio that moves is Simpson MPB88Z (uplift + lateral + moment interaction, spring-base model), from 0.89 to 0.95 **on the loading as filed**; with wind on the framing neither height passes (construction hold). Stock lengths do not change. It is one number in the parameter file: decide it with the engineer. |
 
 ![One canopy seen from the north-east: the frame and the room underneath](guide/overview_under.png)
 
@@ -238,8 +255,8 @@ joint is the one most affected by play in the brace bolt holes ([assumptions.md]
   each panel working with the transmitter already inside the inverters (about $1,740, included below as an allowance); two cheaper
   routes depend on the inspector. See [calcs/electrical.md](calcs/electrical.md). Settle this before trenching.
 - **Grounding.** Rails bonded through the listed clamps and lugs, a ground wire in each conduit, ground rods at each canopy, surge protectors recommended at both ends.
-- **Utility.** Adding the array needs the serving utility's approval. Two 13 kW inverters total 26 kW, just over AES Ohio's 25 kW
-  simplified (Level 1) limit, so expect the Level 2 process if AES is your utility (check the bill).
+- **Utility.** Adding the array needs the serving utility's approval. Two 13 kW inverters total 26 kW of nameplate. The Ohio rule in force
+  since July 2026 sizes the simplified (Level 1) review by export capacity, up to 25 kW, so the nameplates alone do not settle the review track. Ask the utility (question A-4).
 
 ## 8. Expected production
 

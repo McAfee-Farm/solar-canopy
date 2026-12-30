@@ -52,6 +52,42 @@ ew_shielding_factor = 0.3     # ASSUMED share of the full force on each rafter s
 ew_roof_cn_neg = [-1.2, -0.9, -0.6]   # Fig. 27.3-7, wind along the canopy, load case A: within h of the windward edge, h to 2h, beyond 2h
 ew_roof_cn_pos = [0.8, 0.5, 0.3]      # load case B. Each value is the worse of clear and obstructed flow
 
+[model]                       # How the frame model is loaded, supported and braced. THESE DEFAULTS ARE THE DESIGN AS FILED (reviews 1 to 7).
+                              # The comparison study (design/variants.toml, python -m canopy.study) changes them; see docs/study/comparison.md.
+roof_load_path = "full_rafter"    # "full_rafter": roof loads spread along the whole rafter; "panel_field": only under the panels;
+                                  # "rails": point loads where the four rails sit, shared between rafters as a continuous rail shares them
+ns_member_drag = "none"           # direct wind on the framing, wind north-south (review S8-1): "none" (as filed), "posts", "framing" (posts,
+                                  # beams and knee braces: the members that stand below the roof), "all" (also the ribs inside the roof's
+                                  # depth: seat blocking, mid-span blocking, rails and the panel edge)
+ns_shielding_factor = 0.3         # ASSUMED share of the full force on ribs inside the roof's depth behind the windward one ("all" only), wind north-south
+ns_framing_shelter = 1.0          # the same for the beam line and knee braces on the far post line. 1.0: no shelter. The two beams stand
+                                  # about 10 ft apart and 4 ft apart in height, so one does not stand in front of the other (review round 11, F11-6)
+rafter_weak_axis_factor = 0.01    # share of the bent rafters' sideways bending stiffness that resists the posts twisting. 0.01: the rafter seats
+                                  # give (as filed; harmless while the bases hold the twist). 1.0: the bent rafters grip the posts rigidly
+ew_drag_at = "beam_nodes"         # where the east-west force enters: "beam_nodes" (all of it at the beam lines) or "members" (the posts' share along the posts)
+base_ew_spring_lbin_per_rad = 0   # a base that is a hinge in the north-south frame and holds the posts this much in the east-west one (study only)
+base_twist_free = false           # true: the post bases do not hold the posts against twisting about their own axis
+knee_ew_idle = false              # true: the east-west knee braces carry nothing (a millionth of their area)
+knee_ns_idle = false              # the same for the north-south braces
+ew_system = "single"              # "single": one beam line and one brace on the outer post face; "paired": the same again on the inner face;
+                                  # "centred": beams, braces and posts in one plane (study only, with beam_on_post_line below)
+bent_rafter_plies = 2             # plies of the bent rafters at one post, both faces together
+beam_end_bolts_in = 0.0           # "centred" only: post face to the centre of the bolts that hold a beam end in its steel hanger
+roof_cross_area_factor = 0.0      # above 0: ideal crossing diagonals between the post tops of each roof bay, this share of a 4x6's area
+wall_x = "none"                   # "stalls": ideal crossing diagonals in the plane of every bent and on both long sides of the middle bay;
+                                  # "ends": in the two end bents only
+wall_x_area_factor = 1.0
+wall_brace = "none"               # real timber diagonals. "bents": one in the plane of every bent (foot on the south post, rising north);
+                                  # "stalls": those and one on each long side of the middle bay
+wall_brace_section = "6x6"
+wall_brace_foot_in = 18.0         # its bolt group on the post, above the top of the pier
+wall_brace_foot_clear_in = 0.0    # foot on the pier: post centreline to the near edge of the timber (0 = on the pier centre)
+wall_brace_top_in = 12.0          # and below the rafter centreline at the other post
+wall_brace_offset_in = 0.0        # 0: the diagonal works on the posts' centreline (in line with them, or a balanced pair on both faces).
+                                  # 6.5: one 6x6 lapped on one face of an 8x8
+diag_tension_only = false         # true: the study diagonals carry tension only (rods, straps); each combination is then solved by iteration
+diag_release_rx = false           # true: knee braces free to spin about their own axis at one end (no torsion carried through a pin)
+
 [panel]                       # references/datasheets/Aptos_DNA-120-BF10-460W_datasheet_Ref121924.pdf
 model = "Aptos DNA-120-BF10-460W"
 count_owned = 40
@@ -108,6 +144,7 @@ pier_projection_in = 6        # top of concrete above grade
 bay_in = 141                  # post spacing east-west (11 ft 9 in), 3 bays
 bays = 3
 beam_from_rafter_end_in = 10  # beam centreline to rafter end, along the slope
+beam_on_post_line = false     # true: beams framed between the posts instead of bolted to their outer faces (study only)
 rafter_length_in = 144        # 12 ft stock, trimmed to exactly this length
 rafter_seat_in = 3.5          # level seat cut of the birdsmouth, on the outer part of the beam top
 post = "8x8"

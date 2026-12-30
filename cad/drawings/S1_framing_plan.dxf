@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-18E
+18F
   9
 $SURFTAB1
  70
@@ -3349,7 +3349,7 @@ ACAD
   0
 APPID
   5
-18B
+18C
 330
 3
 100
@@ -3363,7 +3363,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-18C
+18D
 330
 3
 100
@@ -12799,6 +12799,36 @@ S-1  Framing plan, one canopy (20 panels). North is up.
 100
 AcDbText
   0
+TEXT
+  5
+18B
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+0.0
+ 20
+-8.0
+ 30
+0.0
+ 40
+5.0
+  1
+CONSTRUCTION HOLD: not for construction or ordering. See docs/study/comparison.md
+ 11
+0.0
+ 21
+-8.0
+ 31
+0.0
+100
+AcDbText
+  0
 ENDSEC
   0
 SECTION
@@ -13889,7 +13919,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-18D
+18E
   0
 DICTIONARYVAR
   5
@@ -14605,7 +14635,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-18D
+18E
 330
 2D
 100

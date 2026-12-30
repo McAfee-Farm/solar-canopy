@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-101
+102
   9
 $SURFTAB1
  70
@@ -3325,7 +3325,7 @@ ACAD
   0
 APPID
   5
-FE
+FF
 330
 3
 100
@@ -3339,7 +3339,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-FF
+100
 330
 3
 100
@@ -8539,6 +8539,36 @@ S-5  Connections at a south post, seen from the east (north is to the right)
 100
 AcDbText
   0
+TEXT
+  5
+FE
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+0.0
+ 20
+-8.0
+ 30
+0.0
+ 40
+5.0
+  1
+CONSTRUCTION HOLD: not for construction or ordering. See docs/study/comparison.md
+ 11
+0.0
+ 21
+-8.0
+ 31
+0.0
+100
+AcDbText
+  0
 ENDSEC
   0
 SECTION
@@ -9629,7 +9659,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-100
+101
   0
 DICTIONARYVAR
   5
@@ -10345,7 +10375,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-100
+101
 330
 2D
 100

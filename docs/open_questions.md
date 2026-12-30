@@ -10,8 +10,44 @@ the line. If the answer changes the design, change [design/params.toml](../desig
 and have the change reviewed ([AGENTS.md](../AGENTS.md)). Figures quoted here are those of the first draft, 2026-12-28; the
 current ones are always in [calcs/checks.csv](calcs/checks.csv) and [assumptions.md](assumptions.md).
 
+**Construction hold (round 11, 2026-12-29).** With wind on its own framing the filed design does not pass; no alternative is ready.
+See the [comparison study](study/comparison.md). The state below is on the loading as filed.
+
 **State of the first draft (2026-12-28).** Every check row passes (107 structural, 13 electrical). The documents carry an
 "open before building" notice because of question O-1. This is not a stamped design.
+
+## Recommended order of decisions (round 8, 2026-12-29)
+
+**Keep the two identical frames and the present tilt as the starting point. Hold orders and site work.**
+The following choices are recommendations for discussion. Every decision below remains with the person named.
+See [round 8](review.md) for the calculations.
+
+1. **Confirm the use and site first (O-3, O-6, O-11, O-12, A-1, A-2).** Mark pier circles, brace corners and bollards
+   above ground and measure the largest machine with attachments, mirrors and rollover protection in working position.
+   Check the turning path as well as the parked position. Between rows there is only 72½ in at tire level at each bent.
+   Prefer the lower frame if it fits. If only headroom fails, price access from the high side against raising the frame
+   and repeating the wind checks. If the tires conflict, change the route or have the layout redesigned.
+   Ask zoning about an agricultural-use certificate under [ORC 3781.061](https://codes.ohio.gov/ohio-revised-code/section-3781.061)
+   describing both storage and grid-tied generation. Obtain written building and electrical determinations.
+   Complete locates including private services before even a test hole.
+2. **Develop a self-build option first (O-1, O-2, O-17, E-1 to E-18).** Compare the open layout with the braced stalls in [rounds 9 and 10](review.md). Establish
+   the wind envelope, then check joint play, twist, screw loads and pier reactions together. Request a written basis
+   for each assumed resistance. If the present connections work only with tight tolerances, compare a controlled drilling
+   and inspection plan with a bracing detail that reduces dependence on base twist. If the assumed soil resistance
+   cannot be justified, compare site testing with redesigned piers that take less or no credit for it.
+   Neither a smaller drill bit nor an owner decision supplies missing capacity.
+3. **Get product answers alongside quotes (O-4, O-5, O-13, M-1 to M-4, M-6, M-8, M-10).** Send the exact
+   treatment, moisture, hardware, cage and connection drawings. Seek a compatible assembly in writing. If the
+   specified dry stock or coatings cannot be supplied, price a reviewed change before accepting substitutions.
+4. **Settle shutdown and routing together (O-7 to O-10, O-14 to O-16, M-5, M-7, M-9, A-3, A-4).** First seek
+   confirmation of a listed module-level system for both inverters, including cold starts, signal reach, stop
+   contacts and testing. If separate transmitter groups require Tigo's 8 in separation, allow a wider excavation
+   or separate routes. Alternatively have the electrician present a listed string-level design to the inspector.
+   Resolve the electrodes before concrete and obtain utility approval before modifying the installation.
+5. **Buy to a cut list (O-7, W-4).** At the assumed route, use the two owned reels per colour for the two long runs.
+   Compare two new measured cuts per colour for the two shorter runs with two more full reel sets. Allow pull tails,
+   waste and terminations on each run. Check returns and leads against the remnants. Avoid adding buried joints to
+   save a reel. Update the quote after measuring both routes.
 
 ## 1. Decision waiting for the owner
 
@@ -29,14 +65,13 @@ alone. Estimates of the standard three-term sum with that play:
 | North-south braces | 1.27 | 1.04 | 1.15 |
 | Both | 1.30 | 1.03 | 1.19 |
 
-Every other row passes with the bases taken as pins, so the frame does not need the bases' bending strength to stand.
-The risk is a post base bent past its rating in a design wind, not collapse. Detail: [assumptions.md](assumptions.md)
+The pinned model releases bending but still restrains twist. It does not establish how the frame behaves after base damage. Detail: [assumptions.md](assumptions.md)
 ("The post-base check assumes tight knee-brace joints") and [review.md](review.md), S5-1, S6-1, S6-2.
 
 Options:
 
 1. **Leave it to the engineer** as the first question (E-1), with the notice on the documents until they rule.
-2. **Specify 1/32 in oversize holes for every knee-brace bolt now.** Estimates fall to about 1.0. A 25/32 in ship auger
+2. **Ask the PE to evaluate 1/32 in oversize holes for every knee-brace bolt.** Estimates fall to about 1.0. A 25/32 in ship auger
    bit is not a common size, and the bolts are harder to drive.
 3. **Have the base detail redesigned.** Most work; reopens rows that pass.
 
@@ -47,7 +82,7 @@ ruling. The author does not set it.
 
 | ID | Item | Needed before | Status |
 |---|---|---|---|
-| O-2 | Find an Ohio professional engineer to review and stamp; give them this repository. | Ordering lumber | Open |
+| O-2 | Confirm the review and seal requirements with the authorities. | Ordering lumber | Owner, 2026-12-29, plans a family build with farm equipment and review by civil engineer relatives after design development. Prefers to avoid commissioning an engineer. Required approvals and reviewer scope remain open. |
 | O-3 | Dig a test hole at the site: soil type, groundwater, fill or organics. Every foundation number assumes ordinary clay (IBC presumptive class 5). | Engineer's review | Open |
 | O-4 | Get a written quote and lead time for kiln-dried-after-treatment (KDAT) 2x12, 4x6, 2x10 and 2x8. The bolt capacities depend on it; if it cannot be had, the bolted joints must be re-checked with the lower factor. | Ordering anything | Open |
 | O-5 | Measure a hurricane tie (H10A) before cutting the south east-west braces. Its flange is assumed 1-3/4 in wide; stop if it reaches more than 2 in (S5-7). | Build step 9 | Open |
@@ -61,6 +96,9 @@ ruling. The author does not set it.
 | O-13 | Get written quotes for the three special orders found while sourcing (2026-12-29): the 8x8 posts surfaced four sides to 7-1/2 in and treated UC4B (a rough-sawn 8x8 does not enter the post base); the kiln-dried 4x6 (no dealer lists it as stock) and 2x12 in 14 ft (one dealer lists only 10, 12 and 16 ft: buy 16 ft if so); and the 10 to 18 in bolts made with a 2 in thread. See [sourcing.md](sourcing.md). | Ordering anything | Open |
 | O-14 | On the two isolators already owned: count the M25 push-outs top and bottom (the gland layout under each isolator assumes four two-wire entries), and check the terminal marking for 8 AWG stranded wire (M-7). | Ordering glands and pull boxes | Open |
 | O-15 | Check the owned MC4 tool kit for Staubli's crimping pliers with the 8 AWG insert (PV-CZM-22100); the bill of materials carries an allowance in case it is not there. Replaces part of O-9. | Wiring | Open |
+| O-16 | Photograph labels for each delivered module revision, including connectors and ratings. Match to the correct sheet and manual before checking the layout and strings again (M-10). | Ordering racking or electrical parts | Open |
+| O-17 | Can each canopy have two north-south equipment stalls with the middle bay braced and no east-west passage under the roof? If yes, develop S9-1. If no, compare the paired beam and brace option S9-3. | Choosing a structural layout | Owner, 2026-12-29, prefers C, all three bays open with east-west passage if the cost and effort are reasonable. Keep the braced alternatives for comparison. **Round 11 (author's finding, not an owner decision):** C has no load path that passes with parts found so far. New question to the owner: which of the two that can be developed, A (two stalls a canopy, middle bay closed to machines, the most reserve) or B (three stalls, needs a better east-west system)? Neither has an east-west passage under the roof. **Round 12 reviewer recommendation** (2026-12-30) is to defer that choice until W-10 and W-11 are rerun. Owner preference unchanged. **Round 13** (2026-12-30): rerun; the ranking of A over B is withdrawn (A is a mechanism unless the bases resist twist). An open frame that keeps the owner's preference, D, is possible on paper ([study](study/comparison.md) section 9). No choice is asked of the owner until the reviewer has checked it. |
+| O-18 | Record the widest and tallest equipment profiles, turning paths and desired working room, plus auger reach and extension. | Selecting spacing and foundation options | Owner, 2026-12-29, identified New Holland “2410T” as the minimum and Cat 420F as optional, with backhoe and skid steer with 36 in auger on hand. Confirm T2410 designation, actual attachments, dimensions and auger reach (S10-1). **Round 11:** clearances are worked for the bare tractor at its minimum width of 71.6 in. At 96 in clear with 14 ft rafters the driving allowance is used up at 73.2 in (south stalls) and 74.3 in (passage). Measure the actual width over the tires and at the roll bar, and the fall of the ground along the canopy. |
 
 ## 3. For the engineer of record
 
@@ -74,7 +112,7 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | E-4 | Is the standard three-term sum (axial + shear + moment) the right check for the post base, or one of the stricter readings? | 1.13 (each direction its own term), 1.21 (twist share added) | Open; owner decided 2026-12-27 to design to the standard sum and report the others |
 | E-5 | The torsional stiffness assumed for the posts (0.35 of the full value) and torsion in the posts generally (the NDS gives no design value). | Post-base row 0.96 at half the assumed stiffness; east-west sway depends on it | Open |
 | E-6 | Do the screwed beam plies act as one piece for lateral stability, and does the repetitive-member factor apply? | 0.80 as designed; 0.93, 0.92 or 1.04 without one, the other or both (S5-5) | Open |
-| E-7 | Soil values, the 2x embedment increase for isolated posts, and pier uplift, which needs skin friction. | Embedment 5.75 ft instead of 4.99 ft without the increase | Open; needs O-3 |
+| E-7 | Soil values, the 2x embedment increase for isolated posts, and pier uplift, which needs skin friction. | Embedment Spring model requires 4.30 ft with doubling or 5.75 ft without it. Pinned model needs 4.99 ft without doubling | Open; needs O-3. **Round 13:** options A and B need the skin friction: their pier uplift is 1.05 and 1.03 of the pier's own weight (36 in x 6 ft). D is at 0.86 on weight alone, with embedment 0.74 doubled and 1.03 not doubled |
 | E-8 | Pier concrete design, including the maker's reinforced pedestal in a round pier (M-1). | Pier size and cage | Open |
 | E-9 | The 0.3 shelter factor for east-west wind on the rafters behind the edge (ASCE 7 gives no value). | East-west brace, base and sway rows rise | Open |
 | E-10 | The height/60 sway limit with bolt-hole slip (no code limit for an open shelter). | East-west sway row is at 0.85 | Open |
@@ -85,6 +123,10 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | E-15 | Concrete durability: the piers are designed for 3,000 psi; is that enough for the freeze-thaw exposure class of pier tops outdoors (ACI 318 Table 19.3.2.1), or should a stronger exterior mix be specified? The sourcing guide tells the buyer to accept the plant's 4,000 to 4,500 psi exterior mix. | Mix specification; no check gets worse | Open (found while sourcing, 2026-12-29) |
 | E-16 | The beam splice strap (MSTA36Z) on pressure-treated beams: the sourcing researcher reports that ESR-2105 puts use with preservative-treated lumber outside its scope (section 5.5) and limits moisture to 19 % (section 3.5.2). Is the ZMAX strap with hot-dip galvanized nails acceptable on Simpson's own recommendation? | Strap or another splice detail | Open (2026-12-29) |
 | E-17 | The L-foot rating comes from IronRidge's letter for an L-foot on a flashing over roof decking. Here it sits on a rubber pad on the top edge of a treated rafter. Is the rating usable, and does IronRidge agree (M-6)? | L-foot row is at 0.85 | Open (2026-12-29) |
+| E-18 | Establish direct wind on exposed posts, beams and braces in both axes. Combine with roof cases, shelter, gap and torsion effects and check matching pier reactions (S8-1). | Two separate sensitivities put the tight base over 1.00. More east-west drag also affects the beam joint. **Round 11:** with north-south wind on posts, both beam lines and knee braces the filed design has 10 rows above 1.00, the post base at 1.42 (1.27 if the far beam line is sheltered to 0.30). Is that loading right, what of the ribs inside the roof depth (base 1.93 if all are counted), and may Fig. 27.3-4 be used above a height-to-depth ratio of 1.0 (1.04 to 1.07 with 96 in clear)? | Open; construction hold until settled |
+| E-19 | What stiffness should a post base be given that is sold as a pin, and how is the moment it still attracts checked? No base found carries the open frame's moment about both axes in wet service ([study](study/comparison.md) section 7). | Whether option C can exist in timber on surface bases at all | Open (round 11, 2026-12-29). **Round 13:** option D needs no moment from a base; its rows were run with hinged bases and with the posts held in the east-west plane. The question remains for any bought base used in its place |
+| E-21 | Option D only: design and seal the steel parts (rocking post base, post-head sleeve, brace brackets and plates, beam hangers) and their anchors, or say what to use instead. Is a hinge that rocks on a 3 in bar acceptable, and may the timber frame be taken as braced by knee braces alone in both directions ([study](study/comparison.md) section 9)? | Whether D can be developed. The author has first calculations only | Open (round 13, 2026-12-30). Round 14 reproduced the revised plate arithmetic. Joint behavior and fabrication remain open (W-13) |
+| E-20 | The two rafters of a bent pair are checked as sharing the load equally. The continuous rails hand the inner rafter of the end pairs up to 1.8 times an equal share of the roof load. What sharing is to be assumed (F11-12)? | Bent rafter, brace-to-rafter and post-top rows; not evaluated. Applies to the filed design too | Open (round 11, 2026-12-29) |
 
 ## 4. For manufacturers
 
@@ -99,6 +141,8 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | M-7 | IMO | SI32 isolator: the number of M25 entries on the 4-pole enclosure, and whether its terminals accept 8 AWG 19-strand PV wire directly or need ferrules (their table lists 12 to 6 AWG for flexible conductors only). | Ordering glands | Open (2026-12-29) |
 | M-8 | Simpson Strong-Tie | Their general guidance recommends stainless steel for connectors and fasteners against UC4B-treated wood, the MPB88Z is not made in stainless, and neither is the 4-1/2 in SDS screw at the post tops (the base's own 3 in screw is: SDS25300SS, ESR-2236 Table 1). The SDS coating is recognized only up to ACQ at 0.40 pcf (ESR-2236 section 4.2). May the stainless 3 in screw be used in the base, and what do they recommend for a ZMAX MPB88Z on a UC4B 8x8 post outdoors (adds to M-4)? | Ordering bases | Open (2026-12-29) |
 | M-9 | EG4 | Does the FlexBOSS18 have surge protection on its PV inputs, and of what rating (the manual lists "surge protection" without one)? Is a second stop contact needed for two inverters, or is the stop button wired to the master only as their rapid-shutdown wiring guide shows (adds to M-5)? | Ordering surge protectors and shutdown parts | Open (2026-12-29) |
+| M-10 | Aptos | Confirm the actual revision, permissible clamp positions, hardware, torque and pressures both ways on XR100 with the specified clamps. Reconcile manual protection guidance with one unfused string per tracker. If the layout changes, repeat all fit and load checks (M-6, E-17). | Ordering racking or electrical parts | Open |
+| M-11 | Simpson Strong-Tie, Perma-Column | Is there a base for an 8x8 surfaced to 7-1/2 in with published moment about both axes, wet service and stiffness? For the one-axis bases (PFMB, SWP88): the rating about the other axis, the wet-service factor, and whether the 7-1/2 in post fits the pocket. | Only if an open frame is pursued | Open (round 11, 2026-12-29) |
 
 ## 5. For authorities and the utility
 
@@ -107,7 +151,7 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | A-1 | County building department | Does the agricultural exemption (ORC 3781.06) cover a canopy built to carry a grid-tied array? Ask in writing. | Any site work | Open |
 | A-2 | Township zoning inspector | Setbacks and any township rules on solar. | Any site work | Open |
 | A-3 | Electrical inspector | Rapid-shutdown method, in writing; whether the pier cages must be used as grounding electrodes; whether a DC disconnect is wanted at the building. | Trenching | Open |
-| A-4 | Utility | Level 1 or Level 2 application for 26 kW of inverters; AC disconnect; approval to modify the existing installation. | Energising | Open |
+| A-4 | Utility | Confirm the existing agreement and accepted export capacity including storage. If [Ohio rule 4901:1-22-06](https://codes.ohio.gov/ohio-administrative-code/rule-4901%3A1-22-06) applies, ask about Level 1 at or below 25 kW export subject to other screens, otherwise request the applicable review. Confirm disconnect and amendment requirements. | Modifying the installation | Open |
 
 ## 6. Open work on the package itself
 
@@ -118,3 +162,11 @@ In the order the author would ask them. "Unfavourable figure" is the ratio if th
 | W-3 | No Simpson document for the three-term post-base sum is in `references/`; the documents call it this design's reading until M-3 is answered. | Open |
 | W-4 | Prices are estimates, not quotes. Several were corrected on 2026-12-29 from sellers' pages (the estimate rose from about $37,800 to about $43,000); kiln-dried lumber, surfaced posts and made-to-order bolts still need quotes (O-13). | Open |
 | W-5 | Sourcing guide: products whose page could not be read (most big-box sites refuse automated reading) are marked "not verified" in [sourcing.md](sourcing.md). Confirm each with the seller when ordering. | Open |
+| W-6 | ~~Correct the horizontal sign heading and utility review language in generated documents~~ (done 2026-12-29, round 11). Reconcile the wire take-off with continuous cuts, stock pricing, rebar and bollard concrete (B8-2). | Open |
+| W-7 | Model actual L-foot lag offsets against bolts and screws. Check the post-top template at minimum spacing. Match trench width and depth to separation, pipe diameter, bedding and cover. Replace the single expected voltage range with an electrician-approved procedure for the chosen shutdown equipment and verify both inverters. | Open |
+| W-8 | Before family review, develop the selected framing concept through actual connections, joint slip, brace stability, roof load transfer, pier and anchor design, equipment clearance, and temporary bracing for the available machines. Recheck all load cases, fit, procurement and erection sequence independently. | Open. Round 11 compared the options on one loading ([study](study/comparison.md)): none is ready, so no option was detailed. Best tested directions: A and B, a diagonal in every bent, on the posts' centreline and anchored to the pier. Still to design: that anchor and the diagonals' end joints, the post-top joint, the piers for the higher shear; for B also a better east-west system |
+| W-9 | In the 96 in clearance trial the middle bay fails the south driving allowance for the box profile. The two south east-west braces leave 77.7 in at roll-bar height for a 71.6 in tractor. Change the south east-west bracing together with W-8. | Open for B and C. **Round 13:** option D has short braces in the posts' plane and every south entry passes with the allowances |
+| W-10 | Re-run the frame comparison after removing absent knee braces and their restraint and drag. Correct diagonal loads, member checks, effective lengths, moment extrema, pier torque and stock take-off. Test both post stiffnesses, base twist and top grip assumptions against independent reactions. | Rerun, round 13 (2026-12-30): F12-1 to F12-4 corrected, F12-5 partly (the hardware where two diagonals share a post is not designed). Two reviewers checked the rerun; their findings are in [round 13](review.md). On hinged bases free to twist A is a mechanism; B is at 1.54 when only the twist is free. Round 14 confirmed negligible lateral stiffness for A with hinged bases free to twist. Shared joint and remaining checks still open. |
+| W-11 | Generate green vehicle positions and plan envelopes from the allowed centreline intervals. Export both intervals and correct proposal and study descriptions of floor space, headroom, beam height, erection stability and load basis. | Done, round 13 (2026-12-30). **Waiting for the reviewer.** |
+| W-12 | Option D only: get quotes for the fabricated steel and ask a yard for treated No.1 8x8 surfaced to 7-1/2 in and treated 10x10. The study's prices for these are guesses: about $73,500 for both canopies with 8x8 posts, $30,000 more than the filed design. Work out the erection stages, temporary braces and when they come off. | Open (round 13, 2026-12-30). Not before the reviewer has checked D |
+| W-13 | If D continues, reconcile actual steel weights and locations in both dead-load cases, beam and brace offsets in the buckling and 3D models, tube lengths, saddle restraint, socket clearance and shared bolt counts. Repeat strength, stability, reaction and sensitivity checks before relying on the results. | Open (round 14, 2026-12-30). See F14-2 through F14-4 and E-21. |

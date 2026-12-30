@@ -1,0 +1,137 @@
+# Steel connection assemblies for the open timber frame of the comparison study (canopy/open_frame.py, variants "d_...").
+# A CONCEPT WITH FIRST CALCULATIONS. No fabricator or engineer has looked at it, and nothing here is an approved
+# construction dimension. Every size is the author's proposal (ASSUMED until an engineer designs the part). Inches.
+# Third issue, review round 13: in the first the plates did not touch the braces they were calculated to grip; in the second a tube blocked a bolt.
+
+[steel]
+fy_psi = 36000                  # ASTM A36 plate
+fu_psi = 58000
+e_psi = 29.0e6
+bolt_dia_in = 0.75              # ASTM A307 hot-dip galvanized, holes 1/16 over, except where a part says otherwise
+bolt_head_across_corners_in = 1.30
+socket_in = 1.6                 # outside of a wrench socket for the 3/4 in bolt
+anchor_dia_in = 0.75            # ASTM F1554 grade 36 rods cast in the pier
+anchor_fu_psi = 58000
+
+[base]                          # a shoe that lets the post rock north-south: a bar under the post, one bolt, two shear lips
+side_plate_t_in = 0.375         # on the east and west faces of the post, welded to the base plate
+side_plate_w_in = 7.0
+bolt_dia_in = 1.0               # through side plates and post, in holes slotted north-south: it works in uplift only
+bolt_above_post_end_in = 7.0    # 7 diameters: the full value for a bolt pulling along the grain
+bar_w_in = 3.0                  # width of the bar under the post, measured north-south: the download can wander half of this
+bar_h_in = 1.0
+lip_t_in = 0.5                  # stops on the north and south faces: they take the shear, with 1/8 in clear so the post can rock
+lip_h_in = 3.0                  # overlap of a stop and the post; the stop itself is taller by the bar
+lip_clear_in = 0.125
+lip_bearing_h_in = 2.0          # height over which a stop is counted as bearing on the post (its top part)
+base_plate_t_in = 0.5
+base_plate_ns_in = 13.0
+anchor_beyond_side_plate_in = 1.75   # side plate to the anchor line, measured east-west
+anchor_edge_in = 1.5            # anchor to the edge of the base plate
+anchor_spacing_ns_in = 9.0
+
+[head]                          # a sleeve round the top of the post with the bent rafters bolted to its sides
+plate_t_in = 0.375              # also the gap between post and rafters
+height_in = 9.0
+bolt_dia_in = 0.875             # two bolts through rafters, sleeve and post, one above the other. 1 in would need 4 in to the rafter's edges; there is 3.7
+bolts_below_top_in = [4.0, 8.0] # plumb below the rafter's top edge. The hole in the POST is 1/4 in over, so the sleeve pushes on the post's face
+bearing_h_in = 6.0              # height over which the sleeve is counted as bearing on the post
+
+[ns_brace]                      # north-south brace: one timber as wide as the post, so flat plates lie on it, on the sleeve's line and on the rafters
+bolts_in_brace = 2              # each end, double shear
+brace_bolt_spacing_in = 3.0
+plate_t_in = 0.375              # the same as the sleeve
+plate_w_in = 6.0
+rafter_bolts_each_side = 3      # through the two plies on that side, in a row along the rafter, heads between the plates: fitted on the ground
+rafter_bolt_dia_in = 0.75
+rafter_bolt_spacing_in = 3.0
+nut_room_in = 2.0               # rafter's lower edge to the first bolt in the brace, square to the rafter
+post_bolts = 4                  # through the post, one vertical row of 3/4 in bolts
+post_bolt_spacing_in = 3.0
+head_room_in = 0.75             # end of the timber to the bracket's plate: the bolt heads are in it
+back_plate_in = [8.25, 13.0]
+back_plate_t_in = 0.5
+far_plate_in = [6.0, 13.0]      # on the opposite face of the post
+far_plate_t_in = 0.375
+
+[ew_brace]                      # east-west brace: a welded piece, two slim tubes side by side with a plate on the post and a saddle under the beam.
+fy_psi = 46000                  # ASTM A500 grade B. The slot between the tubes is for the bolts of the post plate: a single tube blocks the upper one
+tube_wide_in = 1.5              # each tube 2 x 1-1/2 x 3/16, the 2 in upright
+tube_deep_in = 2.0
+slot_in = 1.75                  # between the tubes
+area_in2 = 2.06                 # both tubes, from the outline and a 0.174 in wall, less 6 % for the corners
+radius_in = 0.56                # one tube about its weak axis
+modulus_in3 = 0.83              # both tubes about their weak axes, the smaller way
+inertia_in4 = 1.13              # both tubes, in the plane of the brace
+lb_per_ft = 7.0
+beam_bolts = 2                  # through the three beam plies, a saddle plate on each face
+beam_bolts_above_bottom_in = [4.1, 7.1]   # on the brace's line, centred on the beam: the same depth is left to resist splitting for a push and a pull
+saddle_t_in = 0.25
+saddle_bottom_t_in = 0.375
+saddle_len_in = 11.0
+saddle_centre_in = 2.6          # middle of the saddle, from the point where the brace's line meets the beam's, back towards the post
+post_bolts_from_centre_in = [-3.25, 3.25] # in the slot, on the post's centreline
+back_plate_in = [6.0, 12.0]     # washers: the narrow pattern, 1.5 in, goes through the slot
+back_plate_t_in = 0.5
+
+[hanger]                        # beam end: a bucket on the post's face
+beam_set_back_in = 1.5          # post face to beam end: room for the heads or nuts of the bolts through the post
+bolts_in_beam = 2
+bolt_from_beam_end_in = 4.0
+bolt_heights_in = [3.0, 7.5]    # above the beam's bottom edge
+seat_in = 3.5                   # bearing length under the beam
+plate_t_in = 0.25
+height_in = 9.5                 # from the underside of the seat: its top stays clear of the bent rafters
+seat_t_in = 0.375
+back_plate_t_in = 0.375
+post_bolt_heights_in = [2.0, 8.0]   # above the beam's bottom edge, on the post's centreline; shared by the two hangers of an interior post
+washer_in = 3.0                 # square plate washer on the outer face of an end post
+beam_top_cut_in = [2.5, 1.75]   # length and depth cut off the beam's top corner, so that the bent rafters pass clear of it
+
+[cost]                          # ASSUMED: not quotes. Order of size from published price guides, 2026-12-30 (docs/study/comparison.md section 8)
+usd_per_lb = 7.0                # cut, drilled, welded and hot-dip galvanized, small lot
+usd_min_each = 60.0             # least price of a welded part
+bolts_usd_each = 9.0            # the bill's price for a middling 3/4 in bolt with nut and washers
+
+# One row per part; its plates follow from the sizes above (open_frame.plates). per: "post", "end_post", "beam_end", "ew_brace"
+[[part]]
+key = "base"
+name = "Rocking post base"
+per = "post"
+bolts = 1
+
+[[part]]
+key = "head"
+name = "Post-head sleeve"
+per = "post"
+bolts = 2
+
+[[part]]
+key = "ns_foot"
+name = "North-south brace, foot bracket and the plate on the far face"
+per = "post"
+bolts = 6
+
+[[part]]
+key = "ns_head"
+name = "North-south brace, pair of plates to the rafters"
+per = "post"
+bolts = 8
+
+[[part]]
+key = "ew_south"
+name = "East-west brace, south line: two tubes with post plate and beam saddle"
+per = "ew_brace_line"
+bolts = 3
+
+[[part]]
+key = "ew_north"
+name = "East-west brace, north line: two tubes with post plate and beam saddle"
+per = "ew_brace_line"
+bolts = 3
+
+[[part]]
+key = "hanger"
+name = "Beam hanger"
+per = "beam_end"
+bolts = 3

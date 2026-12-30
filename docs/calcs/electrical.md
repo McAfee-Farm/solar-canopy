@@ -2,6 +2,29 @@
 
 # Electrical calculations (DC side)
 
+> **CONSTRUCTION HOLD: do not order, dig or build from this package.** The check rows in these documents put north-south wind on the
+> roof only. With wind on the posts, beams and knee braces as well, 10 rows of this same design are above 1.00:
+>
+> - Bent rafter (each of pair) 2x12: combined bending and axial = **far above 1.00** (D+0.6W180CA)
+> - Simpson MPB88Z: uplift + lateral + moment interaction, spring-base model = **1.42** (D+0.6W180CA)
+> - Bent rafter to post: worst screw: direct force + moment the tight screw group attracts (elastic estimate) = **1.26** (0.6D+0.6W180CA)
+> - South post 8x8: combined bending and axial = **1.26** (0.6D+0.6W180CA)
+> - North post 8x8: combined bending and axial = **1.24** (D+0.6W180CA)
+> - N-S brace to rafter, south: 3 x 0.75 in bolts, single shear (tension) = **1.19** (0.6D+0.6W180CA)
+> - N-S brace to rafter, south: 3 x 0.75 in bolts, single shear (compression) = **1.19** (D+0.6W0OB)
+> - South post at the rafter screws: north-south shear in the post = **1.12** (D+0.6W0OB)
+> - Concrete pier: embedment for base shear + moment (spring-base model) = **1.11** (0.6D+0.6W180CA)
+> - N-S brace to rafter, north: 2 x 0.75 in bolts, single shear (compression) = **1.03** (D+0.6W180CA)
+>
+> No alternative is ready either: see the [comparison study](../study/comparison.md) and [review.md](../review.md), rounds 11 to 13.
+> This package still describes the first design. It is kept as the baseline, not as something to build.
+
+> **OPEN BEFORE BUILDING: the post bases.** Every check row passes on the loading as filed, but the post-base row (0.89) assumes the knee-brace bolts have
+> no play in their holes. With the holes as specified (1/16 in over the bolt), estimates of the same check are
+> 1.12 (play in the east-west braces), 1.27 (north-south braces) and 1.30 (both); with 1/32 in holes, about 1.03.
+> Neither the engineer nor the owner has ruled on this. Do not order the post bases or build until one has:
+> see [assumptions.md](../assumptions.md), "The post-base check assumes tight knee-brace joints".
+
 Scope: strings, DC conductors, conduit, disconnects and grounding from the panels to the PV inputs of the two existing
 EG4 FlexBOSS18 inverters. The AC side, batteries and GridBOSS are existing and unchanged. Code basis: NEC 2023 (in force in Ohio).
 Source: [canopy/electrical.py](../../canopy/electrical.py). Data sheets: [references/datasheets/](../../references/datasheets/).
@@ -161,8 +184,9 @@ The existing system is grid-tied through the GridBOSS. Adding PV changes what th
 before an existing installation is modified. Check the bill for the utility's name: parts of Greene County are served by a
 co-operative with its own process. If it is AES Ohio (documents in [references/permitting/](../../references/permitting/)):
 
-- Level 1 review covers nameplate ratings up to 25 kW. Two inverters at 13 kW are 26 kW, so expect **Level 2**
-  unless AES accepts a limited export rating. Ask them.
+- The review track is open (question A-4). [Ohio rule 4901:1-22-06](https://codes.ohio.gov/ohio-administrative-code/rule-4901%3A1-22-06), in force since
+  July 20, 2026, applies the 25 kW Level 1 limit to export capacity. Two inverters at 13 kW are 26 kW of nameplate: ask what export
+  capacity the utility accepts, storage included, and which review follows from it. AES documents saved here may predate the rule.
 - Required with the application: a one-line diagram and site plan showing a utility-accessible, visible-break, lockable AC
   disconnect; battery details; proof of electrical inspection and of insurance; written approval for operating islanded.
 

@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-D6
+D7
   9
 $SURFTAB1
  70
@@ -3205,7 +3205,7 @@ ACAD
   0
 APPID
   5
-D3
+D4
 330
 3
 100
@@ -3219,7 +3219,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-D4
+D5
 330
 3
 100
@@ -7499,6 +7499,36 @@ E-1  DC one-line diagram
 100
 AcDbText
   0
+TEXT
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+0.0
+ 20
+-8.0
+ 30
+0.0
+ 40
+5.0
+  1
+CONSTRUCTION HOLD: not for construction or ordering. See docs/study/comparison.md
+ 11
+0.0
+ 21
+-8.0
+ 31
+0.0
+100
+AcDbText
+  0
 ENDSEC
   0
 SECTION
@@ -8589,7 +8619,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-D5
+D6
   0
 DICTIONARYVAR
   5
@@ -9305,7 +9335,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-D5
+D6
 330
 2D
 100

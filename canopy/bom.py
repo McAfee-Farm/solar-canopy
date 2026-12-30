@@ -12,9 +12,11 @@ from . import foundation
 from .params import P
 
 KERF = 0.25
-STOCK_FT = {"2x12": (8, 10, 12, 14, 16), "4x4": (8, 10, 12), "4x6": (8, 10, 12), "8x8": (8, 10, 12, 14, 16), "2x10": (8, 10, 12, 14, 16),
+STOCK_FT = {"2x12": (8, 10, 12, 14, 16), "4x4": (8, 10, 12), "4x6": (8, 10, 12), "8x8": (8, 10, 12, 14, 16), "8x8 No.1": (8, 10, 12, 14, 16), "10x10": (8, 10, 12, 14, 16), "2x10": (8, 10, 12, 14, 16),
             "2x8": (8, 10, 12), "2x6": (8, 10, 12), "6x6": (8, 10, 12, 14, 16)}
-PRICE_PER_FT = {"2x12": 3.60, "2x10": 2.85, "2x8": 2.10, "4x4": 1.60, "4x6": 3.30, "8x8": 9.00, "2x6": 1.10, "6x6": 4.50}  # KDAT for 2x and 4x
+PRICE_PER_FT = {"2x12": 3.60, "2x10": 2.85, "2x8": 2.10, "4x4": 1.60, "4x6": 3.30, "8x8": 9.00, "2x6": 1.10, "6x6": 5.20,
+                "8x8 No.1": 13.00, "10x10": 35.00}  # the last two: study only, see docs/study/comparison.md section 8. KDAT for 2x and 4x
+STUDY_ONLY = ("6x6", "8x8 No.1", "10x10")  # timbers only the comparison study uses: no entry in design/sourcing.toml
 BOLT_STOCK_IN = (4, 4.5, 5, 5.5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 18, 20)
 ROLE_NAMES = {
     "post_south": "South post", "post_north": "North post", "beam": "Beam ply", "seat_block": "Seat block ply (under the beam)",
@@ -91,7 +93,8 @@ def cut_list(g: P) -> list[dict]:
     """One row per group of identical pieces in one module."""
     groups = defaultdict(list)
     for m in g.members:
-        groups[(m.role, m.section, round(m.length_in, 2))].append(m.id)
+        if not m.section.startswith("steel"):  # the study's steel braces are counted with its steel parts
+            groups[(m.role, m.section, round(m.length_in, 2))].append(m.id)
     rows = []
     for (role, sec, ln), ids in sorted(groups.items(), key=lambda kv: (list(ROLE_NAMES).index(kv[0][0]), -kv[0][2])):
         best = None
@@ -224,9 +227,9 @@ def build(p: P, g: P, elec: P) -> P:
     grade = {"8x8": "No.2 SYP timber, surfaced four sides to 7-1/2 x 7-1/2 in (rough-sawn posts do not enter the post base), pressure treated UC4B (ground contact, heavy duty); straight, measured at the yard"}
     for (sec, st), n in sorted(stock.items()):
         uses = ", ".join(sorted({c["name"].lower() for c in cuts if c["section"] == sec and c["stock_ft"] == st}))
-        spare = 1 if (n >= 6 or sec == "4x6") and sec != "8x8" else 0  # the braces have long angled cuts: one spare of each length
+        spare = 1 if (n >= 6 or sec == "4x6") and sec != f.post else 0  # the braces have long angled cuts: one spare of each length
         add("Lumber", f"{sec} x {st} ft", grade.get(sec, kdat), n + spare, "ea", round(PRICE_PER_FT[sec] * st, 2),
-            note=uses + ("; includes one spare" if spare else ""))
+            note=uses + ("; includes one spare" if spare else ""), key="study" if sec in STUDY_ONLY else None)
 
     # ---- structural hardware
     npost = qn.posts

@@ -34,6 +34,8 @@ state. Keep it current: when a finding is resolved, or a new review is run, chan
   the illustrated build guide, looking at every picture: the numbers were right, but one blocker and nine major points in the
   pictures and instructions (figures cut off at the picture edge, a wrong instruction for the north foot block, measurements
   missing from the brace steps). See [Round 6](#round-6-narrow-structural-check-and-first-review-of-the-build-guide).
+- Rounds 8 to 10 and 12 are the independent reviewer's own reviews of the design and of the study. Rounds 11 and 13 (2026-12-29 and 30) are the author's answers, each
+  with two reviewers for the changed work. **Round 13 withdraws round 11's preference for option A.** See [Round 13](#round-13-2026-12-30-corrections-after-round-12-and-an-open-frame-on-hinged-bases).
 - Where a later round replaced an earlier fix, the earlier row says so and points to the later one.
 
 Status words used below:
@@ -60,6 +62,9 @@ Status words used below:
 | Round 5, structural check of the 22.5 degree design | 1 major, 13 minor, 5 notes | Wind, snow, geometry, the worse-of-two envelope and fourteen rows reproduced. **The post-base row (0.89) holds only with tight brace joints: about 1.12 with 1/16 in play, 1.00 with 1/32 in (estimates). Open: engineer.** Other findings corrected or listed. See [Round 5](#round-5-check-of-the-225-degree-design) |
 | Round 6, narrow structural check of the round-5 changes | 1 major, 6 minor, 5 notes | The changes are coded as described and the 38 in brace fits. **The play estimate must include the north-south braces: 1.27, and 1.30 for both directions, with holes as specified (the reviewer's closer solution: 1.15 and 1.19). Open: engineer and owner; the documents carry a notice.** |
 | Round 6, build guide | 1 blocker, 9 major, 17 minor, 3 notes | Every count and dimension agreed with the reference documents. Cut-off labels, a wrong instruction and missing measurements corrected; a layout check now fails the build if lettering runs off a picture. Four picture improvements left open |
+| Round 8 to 10, decision review and framing trials | see the rounds | Hold on construction; trials now stored as code |
+| Round 11, frame, loads and study | 6 major, 6 minor, wording | **The filed design fails with wind on its framing; no alternative is ready.** The study's first conclusions were wrong in three places and were corrected: option A has the most reserve, one-sided diagonals do not work, and the reliance on base twist is a range. See round 11 below and the [study](study/comparison.md) |
+| Round 11, access study | 2 major, 3 moderate, 2 minor | Every opening reproduced. The drawing no longer calls a bay passable without driving room |
 
 What the first round changed, in one list: the posts are no longer notched (the beam sits on a bolted seat block on the outer
 post face); threaded rod became full-shank bolts; the bent rafters got a third bolt and a joint check for the real force; the
@@ -498,6 +503,534 @@ The corrections above were made after the review and checked by the author (rege
   from about $37,800 to about $43,000.
 - **L-foot lag thread: relaxed, then withdrawn.** While writing the guide the author accepted a lag with 2-1/2 in of
   thread, on a withdrawal figure of the author's own. The maker's rating is for 3 in (R7-1). Reversed.
+
+## Round 8 (2026-12-29) — decision review
+
+**Keep the two-canopy concept for design development. Hold structural orders, excavation and construction.**
+Three independent AI reviews covered the frame, electrical and production calculations, and selected build details.
+The lead repeated the wind and energy sensitivities below. This was a desk review, without a site visit, professional
+approval or a complete second pass through the guide pictures. The [decision register](open_questions.md) gives the
+options. No input, rating or owner decision changed.
+
+### Wind and foundations
+
+**S8-1 — wind on exposed framing (open, E-9, E-14, E-18).** In [frame.py](../canopy/frame.py), north-south
+wind loads the sloping roof. Only east-west wind includes separate drag on exposed members. The following are
+independent stress tests of the present model, each starting from the design as filed, with tight joints and the
+worse of both post stiffnesses. They illustrate sensitivity. The PE must set the actual load cases.
+
+| Change tested | Highest MPB88Z three-term sum | Other result |
+|---|---|---|
+| None | 0.894 | Play in both directions gives an estimated 1.30 separately |
+| Raise the fraction of full drag on sheltered rafters from 0.30 to 0.50 | 1.032 | Interior beam bolts 1.049, splice strap 1.010, screws between plies 1.018 |
+| Add direct north-south drag on all posts only, using the east-west member coefficient | 1.028 | D+0.6W180CA governs at both stiffnesses |
+
+To repeat the first change, run `design.run` with only `design_criteria.ew_shielding_factor` changed to 0.50.
+For the second, before solving each spring model, apply uniform global FZ to every post in every north-south
+wind case. In lb/in use `qh_psf * G * ew_cf_member * post_w / 144`, positive for 0 degrees and negative for
+180 degrees. This assumes fully exposed posts and adds no beam or brace drag. Envelope the reactions with
+`design._base_env`. Do not add these ratios to the play estimate. A combined analysis needs compatible reactions
+at each post, including the load passed to the pier. Separately, the horizontal resultant table in
+[structural calculations](calcs/structural.md) says positive south where [loads.py](../canopy/loads.py)
+reports positive north. The frame uses positive Z south (W-6).
+
+**S8-2 — the pinned model has limits (open, E-1 to E-5, E-7, E-13).** The base still restrains rotation about
+the post axis (`RY`). The pinned run does not demonstrate the consequences of losing that restraint. The play
+estimate in [assumptions](assumptions.md) also puts 555 lb on a post-top screw against 392 lb allowable
+(1.42 in that linear estimate). Review the base and screw group together. At the strapped joint, if the PE requires
+0.4 in place of 0.7 across the green post, simple capacity scaling puts the interior beam bolt row at
+0.8655 × 0.7 / 0.4 = 1.51. This is a sensitivity pending the joint classification.
+The dry pier uplift ratio without friction is 2,698 / (0.6 × 3,915) = 1.15. The 4.99 ft depth in the old E-7
+comparison was for pinned bases. The current spring comparison is 4.30 versus 5.75 ft.
+
+### Panels and energy
+
+**P8-1 — mounting evidence (open, M-6, M-10, W-7).** [Parameter validation](../canopy/params.py) treats two
+mounting-hole spacings as bounds of a continuous clamp zone. The [Aptos manual](../references/datasheets/Aptos_M10_single_glass_installation_060925.pdf)
+pp. 3–4 recommends quarter points or system approval, prints an impossible interval with identical endpoints
+and identifies other test hardware. The design uses 381 mm from the end versus a nominal 477 mm quarter point.
+Neither location is established here for this assembly. Verify design loads in both directions (43.83 psf down,
+40.39 psf up), torque, bonding and the L-foot on timber. Step 25 offsets the lag from the rail centre, but
+[the fit test](../tests/test_fit.py) checks the centre. Moving rails without checking the lag paths could create a clash.
+
+**P8-2 — revision and energy (open identification, O-16).** The [later sheet](../references/datasheets/Aptos_DNA-120-BF10-460W_datasheet_Ref01052026.pdf)
+p. 2 gives 41.60 V open circuit versus 41.18 V in the design for the same model designation. Keep the purchased
+modules and identify their revision before relying on either sheet. With the filed inputs, `solar.simulate` reproduces
+27,205 kWh/year. Changing only `bifacial=False` gives 25,421 kWh/year. The 1,784 kWh difference shows what
+storage shading could put at stake. Neither case predicts metered savings or accounts for curtailment.
+The 27,260 kWh tilt-table figure excludes tree shade by design.
+
+### Buying and building
+
+**B8-1 — wheel paths (open, O-6).** From the [set-out](assembly.md), at the projecting pier tops the opening
+between post lines at a bent is 102½ − 30 = 72½ in. Along a post line it is 141 − 30 = 111 in.
+Across the lane it is about 196 − 30 = 166 in before bollards. Post clearances alone overstate usable space.
+Changing only `frame.clear_height_in` from 90 to 96 in in `design.run` raises the tight base ratio from 0.894
+to 0.952 and the worst play estimate from 1.30 to 1.33. It leaves the wheel openings unchanged.
+
+**B8-2 — quantities (open, O-7, W-4).** Per colour, two home runs are 302 ft and two are 327 ft.
+Even the shortest pair exceeds a 500 ft reel. [The take-off](../canopy/electrical.py) divides total footage by
+reel length, and the BOM prices only the shortage. The stated trench limits are aggregate estimates.
+For the vertical bars, 128 × 61½ in gives 656 ft installed. The BOM prices 672 ft, while 43 whole 20 ft bars
+require buying 860 ft (another $178.60 at the estimate rate). The cage-pad concrete excludes bollard mix.
+
+**B8-3 — field checks (open, W-1, W-7).** A 24 in cut cannot leave 24 in above the conduit.
+Step 18 already requires minimum screw spacing. Two marks each within ⅛ in can still be ¼ in too close.
+Use the actual minimum as the acceptance check.
+
+**D8-1 — electrical decisions (open, M-5, M-10, A-3, W-7).** The [inverter manual](../references/datasheets/EG4_FlexBOSS18_user_manual_v1.1.3.pdf)
+start-up procedure calls for 120–440 V. Establish how that applies before tracking on a cold morning.
+Four nine-panel strings would leave four modules unused. The Aptos manual pp. 1–2 and model table need
+reconciliation with the unfused design. The assembly voltage expectation also depends on receiver state.
+See [Tigo voltage testing](https://support.tigoenergy.com/hc/en-us/articles/12367980351379-TS4-F-TS4-2F-String-Voltage-Testing-and-Troubleshooting)
+and [transmitter group separation](https://support.tigoenergy.com/hc/en-us/articles/360034793973-Design-Essentials-for-Rapid-Shutdown-using-TS4-F-MLPE).
+
+**D8-2 — interconnection (open, A-4, W-6).** Effective July 20, 2026, [Ohio rule 4901:1-22-06](https://codes.ohio.gov/ohio-administrative-code/rule-4901%3A1-22-06)
+uses export capacity for the Level 1 size test. The two inverter nameplates alone do not settle the review track.
+
+## Round 9 (2026-12-29) — self-build framing options
+
+**Concept study only. No change to the drawings, instructions, load ratings or construction hold.**
+The aim is a repeatable frame the family can erect with farm equipment and have checked by relatives with
+civil engineering experience. Keep both canopies, the roof geometry, the eight above-ground posts per canopy
+and the outdoor lane. The important trade is access under each roof.
+
+### S9-1. Separate equipment stalls (preferred for further analysis if the access works)
+
+Plan view of **one** canopy. An X on an edge represents a vertical braced plane. The roof also has independent
+diagonal bracing over each bay. The panels and rails carry no assumed diaphragm shear.
+
+```text
+                         NORTH
+             open         X          open
+          +----------+----------+----------+
+          X          X          X          X
+          X  stall   X  braced  X  stall   X
+          X          X   bay    X          X
+          +----------+----------+----------+
+             open         X          open
+                         SOUTH
+```
+
+Equipment enters from the high or low side in either outer bay. There is no through route east-west under
+the roof. Treat the middle bay as lost for equipment and check maintenance access. The open lane between
+the canopies remains. This option trades the existing short knee braces for a much larger number of long
+diagonals and demanding end connections. Long diagonals also shade the backs of the modules. The benefit
+is a direct path from the roof to the footings in both directions even if the bases provide no twist restraint.
+
+**Calculation experiment.** Start with [frame.build](../canopy/frame.py) using spring bases, both post stiffnesses
+and both knee-brace sets idle. Release base RY. Apply round 8 post drag and give sheltered rafters full drag.
+Add two crossing pin-ended axial members between opposite corners of each marked plane and each roof bay,
+using the model post base and top nodes. Leave crossings unconnected. Release local Rx at one end of every
+diagonal including idle braces, as recommended in independent review, to avoid artificial torsion.
+Use the existing east-west brace section as a stiffness reference only. Vary its axial area while keeping the
+modulus fixed. Envelope all frame combinations. The figures use the project's three-term interaction reading.
+
+| Effective axial stiffness per diagonal vs reference | All reaction through post base | Separate brace anchorage, post base only | Peak net uplift at one pier | Peak horizontal movement at a post top |
+|---|---:|---:|---:|---:|
+| 100% | 0.736 | 0.302 | 3,703 lb | 0.037 in |
+| 25% | 0.742 | 0.326 | 3,649 lb | 0.128 in |
+| 10% | 0.800 | 0.384 | 3,539 lb | 0.291 in |
+| 5% | 0.928 | 0.577 | 3,377 lb | 0.519 in |
+
+The first ratio assigns all support forces to the base at an ideal common point. The second assumes brace
+anchors deliver force directly to the same concrete at that point. Subtracting the brace end forces reproduced
+the first post segment's end forces independently. **Both cases put the entire reaction into the foundation.**
+Neither gives a connector detail. Real offsets, anchor spacing, concrete breakout and local post forces matter.
+
+**S9-2. The present footings cannot be carried over on these figures.** Peak uplift uses 84% of the
+4,391 lb assumed resistance, including soil friction. It exceeds the 2,349 lb allowed from dry concrete weight
+alone by 58%. Peak resultant shear is about 1,753 lb. Even ignoring base moment,
+[the project's embedment calculation](../canopy/foundation.py) with that shear at the existing pier top and
+without doubled lateral resistance gives about 7.3 ft versus the present 5 ft. This is a warning, not a depth
+specification. Compare enlarged isolated foundations with a reinforced concrete tie between loaded footings.
+Check buoyancy, actual soil, frost, simultaneous overturning and uplift, reinforcement and the wheel paths.
+
+**Limits.** The new diagonals have ideal joints, carry both tension and compression, and have no added wind
+or self-weight. The old knee-brace wind allowance remains. Reducing stiffness does not simulate slack or buckling.
+A rod or cable X needs a separate tension-only analysis in both wind directions. No actual diagonal stock,
+anchor, crossing, collector, post-top connection, erection stage or fit has been verified. Retaining active
+knee braces changes the force distribution. Do not retrofit the sketch over the current frame or remove
+braces from it. See O-17 and W-8 in [open questions](open_questions.md).
+
+### S9-3. Preserve access across all bays (alternative for development)
+
+Use paired load paths on both faces of the posts to reduce the eccentricity of the long-side braces.
+Compare a repeatable bearing or rated steel connection at the brace ends with the current bolts. Model
+each face separately, including uneven engagement, wet timber shrinkage and the actual clearance. This needs
+new beam seats, fastener layouts and checks at the rafter seats. It preserves more access but has no verified
+capacity yet. The closer holes alone still leave estimates above 1.00.
+
+An extra bent is a poor first choice. The trial fitting four equal bays into nearly the same length needed
+shorter north east-west braces and a changed north-south connection. It cut between-pier wheel clearance
+along the row to 75 in. The reduced-torsion trial alone exceeded 1.00 with play even at half clearance.
+Adding piers or deepening them alone does not resolve the steel base interaction.
+
+## Round 10 (2026-12-29) — open access and the farm auger
+
+**Develop C first if the equipment fits. Keep A as the comparison.** The owner prefers travel in both directions
+if the work and cost are reasonable. The farm has a backhoe and skid steer with a 36 in auger. The auger size
+does not determine the foundation design. These trials leave the adopted design and construction hold unchanged.
+
+### S10-1. What can pass under the roof?
+
+All widths below are inches. Wheel clearance is between the exposed concrete faces across one bent.
+The other columns are the maximum width of a rectangular load on a single straight east-west path.
+They include the knee braces. They allow **no** room for steering, uneven grade, hardware or construction
+tolerance. A vehicle with a narrower cab needs a separate profile check on a common centreline.
+
+| Rafter stock | Exposed concrete width | Wheel opening | 7 ft tall | 7½ ft tall | 8 ft tall |
+|---|---:|---:|---:|---:|---:|
+| 12 ft, current | 30 | 72.6 | 72.6 | 70.5 | 66.1 |
+| 12 ft | 36 | 66.6 | 66.6 | 66.6 | 63.1 |
+| 12 ft | 22 square | 80.6 | 78.8 | 74.4 | 70.1 |
+| 14 ft | 36 | 88.7 | 88.7 | 88.7 | 85.2 |
+| 14 ft | 30 | 94.7 | 94.7 | 92.6 | 88.2 |
+| 14 ft | 22 square | 102.7 | 101.0 | 96.6 | 92.2 |
+
+For each side take the larger of half the concrete width and the brace reach at the top of the load
+(the [proposal calculation](../canopy/docs.py), function `ns_reach`). Subtract both from the post spacing.
+The post lines move from 102.56 to 124.73 in apart with the longer rafters. At 8 ft the south brace projects
+21.51 in and the north post face 3.75 in. The original **south entry is still only 7½ ft high**.
+A wider aisle does not raise it. The outside lane and north entry are separate paths.
+
+The smaller tops on a 36 in shaft are clearance studies only. The transition, frost and water exposure, cage,
+base edge distances, placement tolerances and concrete strength all need verification. A nominal 36 in bore
+also leaves no allowance for the outside of a 36 in form. Verify actual bore and depth with the equipment
+available. The original 60 in embedment plus 6 in gravel requires 66 in of excavation before any redesign.
+
+**Equipment check (O-18).** Interpreting the owner's “2410T” as the [New Holland T2410](../references/datasheets/New_Holland_T2410_dimensions_p1.png),
+the maker gives 71.6 in minimum width on R4 tires, 91.4 in to the rollover bar and 88.25 in to the cab.
+Use the upright rollover protection. At 91.4 in the current layout admits a 69.4 in wide rectangle. The
+narrower upper structure of a real tractor may help, but only 0.96 in total would remain between the piers
+at the stated minimum width if the tires use that width. The south beam is 1.4 in too low for the bar.
+With 14 ft rafters and 36 in exposed rounds, 88.6 in is available at that height, leaving 17.0 in total
+at minimum width. An 8 ft high by 85.2 in wide rectangle leaves 13.6 in total width and 4.6 in overhead
+relative to the tractor dimensions. These are geometric differences, not operating allowances. Check the
+actual loader, implements, tires, rollover protection, grade, approach and steering before relying on them.
+
+The [Cat 420F](../references/datasheets/Caterpillar_420F_AEHQ6846_00.pdf) is about 91.4 in wide in the
+reference configuration, with buckets up to 95 in in the table. Transport height is 11 ft 9 in with standard
+stick or 11 ft 11 in with extendible stick. Keep the outdoor lane clear for it. Housing it would require
+a different building envelope and wind review. The owner identified it as optional.
+
+### S10-2. The cost of space, across both canopies
+
+Running [the BOM](../canopy/bom.py) in memory with the wider trial below gives the following changes against
+the committed estimate. Both retain the same unverified unit prices and the original depth.
+
+| Item | Change |
+|---|---:|
+| Rafter stock and one extra line of blocking | +$489.60 |
+| Blocking screws | +$78.00 |
+| Foundations, including 25.8 instead of 18.0 yd³ of ready-mix | +$1,481.40 |
+| Subtotal | +$2,049.00 |
+| If the entire auger rental allowance can be removed | +$799.00 net |
+
+This is the cost of widening the current layout with full round piers. It is **not** the premium over A.
+The model still prices form tubes at the old rate. It omits fuel, wear, extension needs, changed cages,
+any added depth and the lateral redesign. Using the same shafts for two alternatives cancels that rental
+saving in their comparison. Backhoe availability helps with access and excavation but does not establish
+lifting capacity or a safe erection method.
+
+For scale, A in round 9 replaces the knees with 36 long diagonals across both roofs and walls. C with a
+second matching beam and brace line would add 36 beam plies and 16 more short braces to the original frame,
+plus 12 roof diagonals if each roof bay has an X. Duplicating just the beam and east-west brace stock from
+the current cut list costs about $2,150 before spares, blocks, hardware or roof bracing. A requires its own
+anchor and foundation estimate. B uses the transverse frames for bracing and loses east-west passage.
+It must still resist long-side wind without blocking entrances. None has a complete comparable price.
+
+### S10-3. Wind still governs
+
+The 14 ft trial kept 22.5 degrees, the panel field, beam setback and 90 in south clearance. The exposed
+rafter ends project about 8.4 in along the slope beyond the modules at either end. Check weathering and drag.
+The following are screening results using both torsion runs.
+
+- With 168 in rafters and 36 in piers alone, field and bent rafter interaction rose to 1.269 and 1.081.
+  Trial blocking at 43, 78 and 121 in along the rafters and nominal quarter-point rail positions (477 mm)
+  brought these to 0.832 and 0.794. The 14 existing fit tests passed for the revised geometry. The rail
+  position still needs M-10 and actual lag offsets. The tight spring base was 0.986 and the play estimate
+  reached 1.352. **This layout is not a solution on its own.**
+- The normal frame code spreads the panel load over the full rafter. For the longer rafters, restrict each
+  distributed roof load to the panel field, preserving its resultant and windward/leeward split. Leave timber
+  self-weight alone. With the round 8 post drag and a 0.50 shelter factor the field and bent rafter ratios
+  were 0.937 and 0.949. The tight spring base reached 1.164. The north post, drift and beam connections
+  also exceeded 1.00. The revised footprint is still an approximation of transfer through the rails.
+- Adding only ideal crossed diagonals between the post tops in each roof bay reduced that base figure to
+  1.087 but raised the beam splice transfer screws to 1.611. The roof now sends force into joints intended
+  for a different distribution. This rules out a simple roof brace retrofit. No load was assigned to the
+  panels as structural bracing. These ideal diagonals intersect the rafters, blocking and each other.
+  They require a separate mounting plane and checks for the resulting offsets.
+- A separate exploratory model mirrored the long beams and braces inside the post lines, freed base twist
+  and took no shelter credit. Even with ideal roof crosses and tight joints the spring base reached 1.29.
+  The model used ideal links, the original distributed pressure convention and omitted new member weight and
+  drag. East-west wind still entered at the outer beams. This is a different loading scenario from the two
+  above. A direct copy of the bolt pattern clashes. The two beam centrelines are 12 in apart across the
+  slope, shifting bolt elevations by 4.97 in. With 4.75 in between bolts the nearest axes are only 0.22 in
+  apart for 0.75 in bolts. Both beam seats and fastener patterns need redesign.
+  A numerical release of bending in that model is
+  not evidence that an installed base can be treated as a pin. A centred single-line trial produced a singular
+  model and supplied no usable result.
+
+**Decision.** The space is attainable geometrically. Simply buying more of the present hardware has no
+demonstrated benefit sufficient to justify the labour. For C, compare a purpose-designed braced timber frame
+with documented base rotation behaviour and connections carrying roof forces directly to each braced frame,
+against the long diagonals and concentrated foundation forces of A. Include gaps, torsion, both wind directions,
+real connection offsets, the effect of the equipment on wind flow and rear-side light, and temporary stability.
+See O-17, O-18 and W-8 in [open questions](open_questions.md).
+
+## Round 11 (2026-12-29) — design development after the hand-over
+
+The hand-over asked for the trials of rounds 8 to 10 as repeatable code, one defensible wind loading, and a comparison of the open
+frame (C) with braced stalls (B, A). The result is [study/comparison.md](study/comparison.md), regenerated by `python -m canopy.study`.
+**No option passes with adequate reserve. The construction hold stays, and no option was detailed:** the bill of materials, cut lists,
+drawings, STEP model and build guide still describe the design as filed and now carry the hold.
+
+### What was done
+
+- The trials are stored variants ([design/variants.toml](../design/variants.toml)). All the reported figures come back (post base within 0.001), except the
+  mirrored-beam trial of S10-3: 1.32 here against "about 1.29", because its description leaves the model open.
+- Wind on the framing (S8-1) is a model option and part of the loading adopted for development. On it the filed design has 10 rows
+  above 1.00 and the post base at 1.42. The filed figures on the filed loading are unchanged (0.894; play 1.30).
+- [canopy/access.py](../canopy/access.py) works out vehicle clearances and draws them ([A1_access](../cad/drawings/A1_access.png),
+  [wide trial](study/A1_access_c_wide96.png)).
+- The sign heading and the interconnection text of W-6 are corrected (S8-1, D8-2).
+
+### Where the author departs from rounds 8 to 10
+
+| Point | Earlier rounds | Round 11 |
+|---|---|---|
+| North-south wind | Posts only (S8-1) | Posts, both beam lines and knee braces. Posts alone are less than half of it |
+| Height-to-depth ratio | Filed frame just above 1.0 (E-14) | 96 in clear takes it to 1.04 to 1.07, further outside Fig. 27.3-4. Raising the frame is not free (E-18) |
+| East-west drag at the beam lines | All of it | The posts' share acts along the posts |
+| Round 9 stalls | Ideal X in every bent from the post bases to the post tops | One real 6x6 per plane. It works only on the posts' centreline and anchored to the pier; the round 9 figures assumed both without saying so |
+| Middle bay | Counted as an open stall | Not enterable from the south with a T2410 while the east-west knee braces stay (W-9) |
+| Mirrored beams and braces (S9-3, S10-3) | A route for C | Does not help C on this loading: north-south wind governs (post base 1.78) |
+| Cost of C | $1,115 over the filed design | The same arithmetic, but not the price of a working C, which was not found |
+| Cat 420F bucket | 95 in | 95.47 in by the sheet's millimetre column (2425 mm) |
+
+### Independent review of the frame, loads and study (F11)
+
+One reviewer (separate AI agent, given the code and outputs) rebuilt the load totals and equilibrium by hand and ran the frame model
+separately. Load placement, signs, equilibrium, rail reactions and the pier arithmetic were confirmed. The review changed the study's conclusions.
+
+| ID | Severity | Finding | Status |
+|---|---|---|---|
+| F11-1 | Major | The post-base rows of the pier-anchored variants included the diagonal's own foot force: A was reported at 1.06 | Closed. Base rows use the base's own reaction, pier rows everything. A is now 0.63 |
+| F11-2 | Major | Sway with the bases free to twist came from an arbitrary 1 % sideways stiffness of the rafters | Closed as a range (`..._twist_free` and `..._twist_free_grip`); the truth is open (E-3) |
+| F11-3 | Major | Diagonals were modelled on the posts' centreline while the text described a lapped joint | Closed. Lapped variants added: post base 1.26 (B) and 1.33 (A). A one-sided diagonal does not work |
+| F11-4 | Major | "Play" figures of the braced variants were not play estimates | Closed. Shown as "not evaluated" or "east-west only". The play of the diagonals' own bolts is not estimated |
+| F11-5 | Major | Rows about knee braces that a variant leaves out counted as passes; joints of the diagonals have no rows | Closed for the count (`applies`); the missing checks are named beside the table and stay open (W-8) |
+| F11-6 | Major | The 0.3 shelter on the far beam line is not defensible: the beams are 10 ft apart and at different heights | Closed. No shelter adopted; 0.30 kept as a sensitivity (E-18) |
+| F11-7 | Minor | Edge wind on the diagonals left out; missing knee braces still charged | Closed. East-west wind still counts the missing knee braces (safe side, stated) |
+| F11-8 | Minor | Uplift table used only the spring-base model | Closed. Worse of both base models |
+| F11-9 | Minor | The paired variant was priced as if nothing was added | Closed. Not priced |
+| F11-10 | Minor | "No base on the market carries the moment" overstated | Closed. Reworded: no base found carries the moment with the axial load and shear |
+| F11-11 | Major | The hold was missing from drawings, tables, guide data and the electrical document, and the report ended without an error | Closed. All carry it; the report writes its files and then exits with an error while the hold stands |
+| F11-12 | Minor | The two rafters of a bent pair are assumed to share equally; the rails load the inner one of an end pair more | Open: engineer (E-20). Applies to the filed design too |
+| F11-13 | Wording | Nine statements (unlike wind figures compared, unbraced post lengths, pier area, diagonal weight and others) | Closed |
+
+### Independent review of the access study (A11)
+
+A second reviewer recomputed every opening with separate code from the member coordinates: all agreed.
+
+| ID | Severity | Finding | Status |
+|---|---|---|---|
+| A11-1 | Major | The drawing called the middle bay "fits" though no driving room is left | Closed. Three states: passes with driving room, too tight to drive, does not fit. A test holds it |
+| A11-2 | Major | "Works" rested on the tractor's minimum width without saying so | Closed in the text and on the drawing; measuring the tractor is O-18 |
+| A11-3 | Moderate | The 2 % slope is not taken off the headroom | Closed by statement: clear height is to be held above the highest ground on the path. The fall of the site is not known (O-18) |
+| A11-4 | Moderate | Headroom was printed where the vehicle is too wide to stand | Closed. Left empty |
+| A11-5 | Moderate | A's end stalls were shown with knee braces it does not have | Closed. They have 18.9 in of side room left, not 1.6 |
+| A11-6 | Minor | Closed paths still carried numbers | Closed |
+| A11-7 | Minor | Labels, stall depth, stepped against box figures, the paired variant's geometry | Closed |
+
+### Verification (2026-12-29, before commit)
+
+| Command | Result |
+|---|---|
+| `python -m canopy.study` | 37 variants stored; 35 in one run, the last two (option A's sensitivities) added after it |
+| `python -m canopy.report` | Exits with an error by design: 107 structural and 13 electrical rows pass on the filed loading, 10 rows are above 1.00 on the adopted one |
+| The report again, other hash seed, separate folder | `docs/`, `bom/` and `cad/` identical, except the STEP files, whose internal numbering differs in a fresh write. The repository's STEP files are unchanged |
+| `ruff check canopy tests` | Clean |
+| `python -m pytest -q` | 119 passed (run in five parallel groups) |
+| `python -m canopy.site`, `mkdocs build --strict` | Built, no broken link |
+| `git diff --check` | Clean |
+
+### What is not reviewed
+
+The corrections above were checked by the author, by the tests and against the reviewer's own figures for the same cases. The reviewers did not look at them
+again. The post-base ratings in section 7 of the study were read by a research agent; the author could not open the PDFs to check them, because the dev container has no PDF renderer (`poppler-utils`: please add it, AGENTS.md rule 8).
+
+## Round 12 (2026-12-30) — independent check of the round 11 corrections
+
+**Keep the construction hold. Defer the A/B decision.** The filed frame and wide C fail under the study's
+adopted wind assumptions. The evidence for recommending A depends on how the frame resists twist.
+The comparison needs a correction before the family gives up the middle bay or the east-west passage.
+
+Three independent reviewers examined the frame, comparison and access. The lead repeated selected solves
+in memory and checked the access intervals against the code. This review changes no design input, ruling,
+model, generated file or manufacturer rating. It is a desk review. The alternative base PDFs in study section 7
+remain unverified by the lead. See [open questions](open_questions.md) for ownership and status.
+
+### What reproduced
+
+With the [stored variants](../design/variants.toml), both post stiffnesses and the spring bases, taking the
+three-term interaction directly from the foot of each post reproduced 1.422 for the filed design with adopted
+loads and 1.574 for wide C. Both govern at D+0.6W180CA. The results for B and A with restrained twist
+reproduced at 0.982 and 0.631. For the centreline anchor cases the sum of the post and diagonal end reactions
+matched the total support reaction to numerical precision. This supports F11-1. The anchor itself has no design.
+
+### F12-1. Omitted braces still resist twist (major, W-10)
+
+[frame.build](../canopy/frame.py) represents a missing knee brace with one millionth of its area but its
+full torsion constant. The member still connects rotations at both ends unless local Rx is released.
+Physically absent members must contribute no stiffness. Keep the analysis of an installed brace with
+clearance separate. These are post-base ratios with the study's wind loads held fixed to isolate the change.
+
+| Study case | Round 11 | Remove the omitted knee members | Governing combination after removal |
+|---|---:|---:|---|
+| A, base twist restrained | 0.631 | 0.631 | D+0.6W180CA |
+| A, free twist | 1.282 | 2.205 | 0.6D+0.6WW− |
+| A, free twist with rigid grip at the top | 0.6305 | 2.376 | D+0.6WE+ |
+| B, base twist restrained | 0.982 | 0.979 | D+0.6WW+ |
+
+The 2.376 case governs at PS1_0 with full post stiffness, the 2.205 case at PN2_0 with reduced stiffness.
+These are different restraint assumptions from the 0.631 case. The results do not establish the actual
+stiffness of the base. Even the favourable cases retain the reported post-top screw problems and omitted
+connection checks. The two free-twist runs do not support treating grip at the top as the cure.
+
+**Reproduction.** For each variant use `study.variant_params`, `geometry.build` and
+`frame.build(p, g, base_spring=True, post_j_factor=j)` for both j values. Before `analyze_linear`, delete
+each member named in `meta.braces_ns` if `knee_ns_idle` and each in `meta.braces_ew` if `knee_ew_idle`.
+For each removed KE member also remove its outboard foot node and stub. Leave beam-node wind unchanged
+in this diagnostic. For every frame combination and each post take entries 0, 1, 2, 3, 5 of the first post
+segment's global i-end force vector at the base and apply `design._base_inter`. Compare against a second
+implementation releasing local Rx at one end of **only** the omitted braces. That gives 2.205 and 2.375
+for A's free-twist cases, and changes B's free-twist result from 1.415 to 1.596. Changing the global flag
+for B also changes the surviving braces. Adding the ideal roof crosses at full reference area to the deletion
+trial still gave 1.860 for twist-free A and 1.581 for twist-free B without rigid top grip.
+
+### Other structural and purchasing findings
+
+| ID | Finding and required follow-up | Status |
+|---|---|---|
+| F12-2 | [frame.py](../canopy/frame.py) uses vertical rise for wall diagonal drag even for wind perpendicular to the diagonal's plane. The bent diagonal presents about 173 in of length versus 140 in of rise to east-west wind. The long-side diagonals present about 171 and 199 in versus 97 and 140 in to north-south wind. Their east-west edge contribution is missing. The east-west total retains drag from omitted knees and the summary omits the separately applied diagonal loads. Rebuild projected areas for both axes and check actual force and moment sums. | Corrected in round 13, awaiting the reviewer (E-18 stays open) |
+| F12-3 | [design.py](../canopy/design.py) still derives post effective lengths from knee-brace elevations even where those braces are absent. The station check assumes straight moment diagrams between nodes despite distributed drag. Use actual restraint points in each axis and check interior extrema with concurrent forces. | Corrected in round 13, awaiting the reviewer |
+| F12-4 | [study.py](../canopy/study.py) checks peak compression using the length of the largest absolute-force diagonal and a fixed duration. Check each wall member for combined bending, axial force, stability and shear by combination. A's WLN is 198.5 in, so the study's own stock rule gives 20 ft versus the priced 18 ft. Price removed knees by purchased cuts and spares. The quoted $72 difference between A and B has no decision value at this precision. | Corrected in round 13, awaiting the reviewer (W-4 stays open) |
+| F12-5 | The offset pier transfer includes bending from vertical force but omits vertical-axis torque from horizontal reactions. At PS1_0 in the lapped A model for 0.6D+0.6W180CA the anchor term alone, (dz × Fx − dx × Fz) / 12, is −1,133 lb-ft with full post stiffness. Preserve signed moments through the pier check. In centreline A, WB1 and WLS share the PS1 foot, and WB1 and WLN share the PN1 top. Show how the hardware fits, including real offsets, splitting and slip. | Partly corrected in round 13: the shared top joint in A is not solved. Open, W-8, W-10 |
+| F12-6 | Study section 8 asserts stability immediately after raising a braced bent while also saying erection stability is unverified. Withdraw the assurance until the erection stages, temporary restraints and release criteria have been checked. | Assurance withdrawn in round 13; the stages are still to be worked out. Open, W-8 |
+
+### A12-1. The driving interval and the green drawing disagree (W-11)
+
+In [access.py](../canopy/access.py), `drawing_shapes` uses the bare vehicle's midpoint even when green
+is determined from the enlarged vehicle. For the wide C box profile at the west south entry, the drawn
+centre is −134.168 in. The driving interval is −133.168 to −131.534 in, centred at −132.351 in.
+The east end mirrors this. The path exists in the ideal geometry but the depicted centre misses it by
+1 in. Export both intervals, draw the allowed swept path, and assert that every green centre is inside it.
+
+The 2.67 in passage and 1.63 in south end-bay figures are **total available centreline ranges after
+allowances**, not extra room on each side. The 77.7 in middle opening at roll-bar height applies to the
+96 in case. Lowering the beam to 90 in reduces it to about 65.7 in. In the filed proposal distinguish
+wood-to-wood spacing from the 72.6 in between projecting piers, clear headroom from brace obstructions,
+and original-loading results from adopted-loading failures. Keep O-18 open for the actual tractor and grade.
+
+## Round 13 (2026-12-30) — corrections after round 12, and an open frame on hinged bases
+
+The author's answer to round 12. **The round 11 recommendation of A over B is withdrawn. The construction hold stays, and no choice between A and B
+is asked of the owner.** Results: [study/comparison.md](study/comparison.md). This round is for the reviewer to check; the author's word that a finding is
+corrected is not a review of the correction.
+
+### Round 12 findings
+
+The reviewer's figures came back exactly on the round 11 code before anything was changed: A 0.631 held, 2.205 free to twist and 2.376 with rigid grip;
+B 0.979 held and 1.596 free.
+
+| ID | What was done | Where to check |
+|---|---|---|
+| F12-1 | Parts a variant leaves out are not built at all, nor their nodes, loads or feet. An installed brace that is idle until its play is taken up stays a separate option | [frame.py](../canopy/frame.py), [test_round12.py](../tests/test_round12.py) |
+| F12-2 | Wind on a member uses its length projected square to the wind, both ways, wall diagonals included. A test balances all loads and reactions in force and moment | as above |
+| F12-3 | Post effective lengths come from the restraints that exist, each axis for itself. Moments are taken at the extremes inside each member with the forces acting there | [design.py](../canopy/design.py) |
+| F12-4 | Every diagonal is checked by combination for bending, axial force, buckling and shear, and priced at its own length. Omitted knees leave the cut list with their spares. The A to B price difference is not used | [study.py](../canopy/study.py) |
+| F12-5 | **Partly.** Pier moments keep their signs and the twist about the pier's axis is included; feet are placed where they clear the base. **The shared top joint of two diagonals in A is not solved**, nor splitting and slip there | study section 5; W-8, W-10 |
+| F12-6 | The erection assurance is withdrawn. No bent of any option is claimed to be stable while it is raised | study section 8; W-8, W-12 |
+| A12-1 | Green outlines are drawn from the allowed driving interval, both intervals are exported, and a test holds every green centre inside its interval | [access.py](../canopy/access.py), [access.csv](study/access.csv) |
+
+### Results on the adopted loading
+
+| Option | Post base, bases hold twist | Bases free to twist | Rows above 1.00 | Pier uplift / weight alone | Both canopies |
+|---|---:|---|---|---:|---:|
+| Filed frame | 1.42 | not run | 10 | 1.63 | $43,045 |
+| C, filed kind of bracing | 1.57 | 1.59 | 18; 24 free | 1.03 | $44,160 |
+| B | 0.95 | 1.54; 1.06 if the rafters grip rigidly | 1; 8 free; 4 with grip | 1.03 | $45,300 |
+| A | 0.65 | **a mechanism on hinged bases** (1.94 and 2.03 on the bases' bending stiffness alone) | 1 | 1.05 | $44,080 |
+| D, 8x8 No.1 posts | no moment base | designed for it | 0 of its own list | 0.86 | $73,530 |
+| D, 10x10 No.2 posts | no moment base | designed for it | 0 of its own list | 0.85 | $83,308 |
+
+- The figures differ from round 12's because loads, diagonal feet, effective lengths and pier moments changed as well, not only the omitted braces.
+- A and B pass uplift only with skin friction from soil nobody has tested (E-7, O-3). Their post-top screws are at 1.48 and 1.36 even with the bases holding.
+- **D** puts beams, braces and posts in one plane with fabricated steel joints, so the wind no longer turns the posts. All three bays and the passage pass for the bare
+  tractor with the driving allowances. The highest row is the field rafter at 0.96. It costs about $30,000 more than the filed design at a guessed $7 per pound of steel.
+- **D's reserve is limited.** With wind on every rib one row reaches 1.07 with 8x8 posts (none with 10x10); No.2 8x8 posts fail at 1.28; if one of the two post-head bolts takes
+  all the load, that joint is at 1.12 (8x8). Embedment is at 0.74 with the doubled soil pressure and 1.03 without.
+
+### Independent review of the corrected model
+
+One reviewer (separate AI agent, given code and outputs) re-solved the frames with its own code. It confirmed the F12 corrections, with F12-5 partly done, and showed the
+mechanism directly: under 1,000 lb east-west on hinged bases A moves about 47,000 in, B 1.11, C 1.08 and D 0.18.
+
+| ID | Severity | Finding | Status |
+|---|---|---|---|
+| N13-1 | Major | A diagonal's foot moved clear of the base raises pier uplift above the pier's own weight | Closed in the model; the result is reported. Uplift now rests on E-7 |
+| N13-2 | Moderate | A's free-twist ratios charged the diagonal's force to the post base | Closed: 1.94 and 2.03 are the base alone |
+| N13-3 | Moderate | Two different answers for the same pier embedment | Closed: one row in the study, from shear and moment acting together. The report on the filed design keeps its own two rows |
+| N13-4 | Moderate | Second-order sway was checked for D only | Closed: a counted row for every variant, limit 0.10. B free to twist is at 0.143 |
+| N13-5 | Minor | D called the only option not resting on an unpublished property | Closed: reworded to the limits checked |
+| N13-6 | Minor | Wrong sentence on floor space in the proposal | Closed |
+| N13-7 | Minor | Basis of D's extra cost not stated | Closed: the auger credit is stated |
+| N13-8 | Minor | This section was missing | Closed |
+
+### Independent review of D's joints
+
+A second reviewer checked the steel joints three times. **The first set did not work; do not use any earlier drawing of it.**
+
+| Pass | Findings | Status |
+|---|---|---|
+| First issue | Brace plates 1.1 in off the brace; joint could not be assembled; brace ends too near the bolts; no room for the hanger's bolts; head bolts too near the edge; base plate size inconsistent; rafters and beam ends in the same space; south post buckling length short; smaller errors | Redrawn. `open_frame.placements` now lists 51 distances and clearances and a test fails if one is short |
+| Second issue | Upper bolt of the east-west post plate blocked by the tube (1.04 with one bolt); tube past the end of the saddle; welded ends treated as pins; hanger 0.07 in from the rafters | Redrawn: two tubes with a slot, longer saddle, lower hanger, welded end's moment counted |
+| Second issue | Hanger nuts at interior posts cannot be retightened; the north-south brace needs shims | Open: listed as not checked in study section 9 (E-21) |
+| Third check, narrow | Both bolts can be fitted. Bending of the post plate understated: 0.76 printed, 0.85 to about 0.95 found | Arm and working width corrected, plate made 1/2 in: 0.64. **Not seen by a reviewer** |
+
+### Verification (2026-12-30)
+
+| Command | Result |
+|---|---|
+| `python -m canopy.study` | All variants run; the six D variants were run again after the last plate change |
+| `python -m canopy.report`, twice, different hash seeds | Exits with an error by design (10 rows above 1.00 on the adopted loading). Checksums of `docs/`, `bom/` and `cad/` identical |
+| `python -m pytest -q` | 140 passed (one process per file) |
+| `ruff check canopy tests`; `git diff --check` | Clean |
+| `python -m canopy.site`, `mkdocs build --strict` | Built, no broken link |
+
+Three tests of round 11 described behaviour this round replaced (the diagonal's foot sharing the base's support, the old embedment rows) and failed first. They were rewritten to the new behaviour.
+
+### What is not reviewed or not done
+
+- The last post-plate correction of D, and D's sensitivity runs with the redrawn joints.
+- D's welds, prying, anchor rods and concrete breakout, tolerances, erection stages and temporary bracing. D's roof seats and ties are taken from the wide C frame, not run on D.
+- For A and B: the end joints of the diagonals, their slip, and the pier anchors.
+- The makers' PDFs behind study section 7: not opened by the author, for want of `poppler-utils` in the container.
+- D's prices: guesses, no quote.
+
+## Round 14 — Astra, 2026-12-30
+
+Focused check of the revised handoff. The construction hold remains. No design inputs or owner decisions changed.
+This review did not repeat the full sensitivity study or verify vehicle drawings.
+
+| Finding | Evidence and disposition |
+|---|---|
+| F14-1 Lateral stability | With hinged bases free to twist, a horizontal test load distributed over the post tops confirms negligible east-west stiffness for A even with top grip. Reject that arrangement. D has finite stiffness in the ideal model. This does not establish that the rocking shoe or knee joints provide the modeled behavior. See W-10 and E-21. |
+| F14-2 D gravity and geometry | The steel list totals about 2,337 lb per 8x8 canopy including shoes at supports. The frame uses timber density even for the east-west brace proxy and does not assign the individual steel weights. The 8x8 plane buckling lengths reproduce, but the south beam axis in the plane model is about 11 in below the 3D model axis (beam centre versus rafter axis). Open under W-13. |
+| F14-3 D brace ends | The revised south plate ratio of 0.64 reproduces under the stated assumptions. The tube length in welded_end and plates exceeds the clear length in placements by about 1.24 in. End rotations can cancel in the fixed-end expression. Check partial and released saddle restraint too. The nominal socket has only 0.075 in each side before welds, coatings and tolerances. Open under W-13 and E-21. |
+| F14-4 D cost | The hanger and east-west brace bolt allowances each count 36 per canopy. Each appears to require 24 beam bolts and 16 shared post bolts. The difference across both canopies is 16 bolts, about $144 at the study allowance. Open under W-13. |
 
 ## Open items
 
