@@ -4,30 +4,26 @@ Date: 2026-12-30. Written by hand for whoever continues, person or agent. Update
 
 ## State
 
-- Branch `design-development` holds all the design development since commit `1fcd21c` on `main` (review rounds 8 to 13). It is not merged: `main` publishes the
-  public site on every push, and that is the owner's decision.
+- Branch `design-development` holds the design development since commit `1fcd21c` on `main` (review rounds 8 to 15, the parking study included). It is not merged: `main` publishes
+  the public site on every push, and that is the owner's decision.
 - **The construction hold stays.** No frame is ready to build. The bill of materials, cut lists, 3D model and build guide still describe the filed design.
-- Astra, the independent reviewer, has been asked to check round 13. **The next step is Astra's review**, not more design work.
-- The owner has not been asked to choose between options A and B, and should not be until that review is done.
+- The owner gave up drive-through access on 2026-12-30 in exchange for tractor parking, simpler construction and lower cost. The parking study answers that. It proposes F15 for review.
+- **The next step is Astra's review** of the parking study. The owner has not been asked to choose, and should not be until it is done.
 
 ## Read in this order
 
 1. [AGENTS.md](AGENTS.md): the standing rules. They apply to every session.
-2. [ASTRA_HANDOFF.md](ASTRA_HANDOFF.md): the results in short, and what Astra was asked to check.
-3. [docs/review.md](docs/review.md), rounds 12 and 13: the findings and their status.
-4. [docs/open_questions.md](docs/open_questions.md): what is open, and who has to answer.
-5. [docs/study/comparison.md](docs/study/comparison.md): the full comparison.
+2. [ASTRA_HANDOFF.md](ASTRA_HANDOFF.md): the results in short, and what Astra is asked to check.
+3. [docs/study/parking/comparison.md](docs/study/parking/comparison.md): the parking study in full.
+4. [docs/review.md](docs/review.md), round 15, and [docs/open_questions.md](docs/open_questions.md).
 
-[CLAUDE_HANDOFF.md](CLAUDE_HANDOFF.md) is the earlier request that began this work, kept for the record.
+[CLAUDE_PARKING_HANDOFF.md](CLAUDE_PARKING_HANDOFF.md) is the request behind the study. [CLAUDE_HANDOFF.md](CLAUDE_HANDOFF.md) and [docs/study/comparison.md](docs/study/comparison.md) are the earlier access study.
 
 ## What to do next
 
-1. Take in Astra's findings on round 13 when they come. Log each in `docs/review.md`; keep Astra's own text.
-2. Points Astra was asked to look at first: option D's last change (east-west post plate to 1/2 in, seen by no reviewer), D's stability on knee braces and hinged bases, its
-   post buckling lengths, and option A's mechanism.
-3. Known gaps: the shared top joint of two diagonals in A (W-10); D's welds, prying, anchors, tolerances and erection stages (E-21, W-12); B with its beams in the
-   posts' plane was suggested as a fallback but never run.
-4. Only when the reviewer has borne out a frame: put the choice to the owner, get quotes, then detail it.
+1. Take in Astra's findings. Log each in `docs/review.md`; keep Astra's own text.
+2. Most in need of a second look: the beam-to-post joint with slots and cleats, its drying gap (E-22), and corrections F15-8 to F15-13 (W-14).
+3. When the reviewer has borne out a frame: put the tilt (O-19) and the stall width (O-20) to the owner with the measurements of the field sheet. Then ask the makers, get quotes and detail it.
 
 ## Setting up
 
@@ -37,8 +33,9 @@ Date: 2026-12-30. Written by hand for whoever continues, person or agent. Update
 
 | Command | Expected |
 |---|---|
-| `python -m pytest -q` | 140 passed. About 5 minutes in one process, a little over 2 with one process per test file |
+| `python -m pytest -q` | 163 passed. Run one process per test file at the same time: the study file alone takes several minutes |
+| `python -m canopy.parking_report` | About a minute on 16 cores or more. Leaves its files unchanged |
 | `ruff check canopy tests` | Clean |
-| `python -m canopy.report` | Exits with an error on purpose while the hold stands: 10 rows above 1.00. Leaves `git status` unchanged |
+| `python -m canopy.report` | Exits with an error on purpose while the hold stands: 10 rows above 1.00. Should leave `git status` unchanged; on 2026-12-30 six files differed only in which of two equal members is named, and were put back |
 | `python -m canopy.study` | About 5 minutes on 16 cores. Needed after any change to an input, the loads, the frame or the checks |
 | `python -m canopy.site`, then `mkdocs build --strict` | Builds without a warning |

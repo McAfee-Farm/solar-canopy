@@ -1,0 +1,613 @@
+concept,group,item,check,demand,capacity,unit,ratio,combo,where,run,ref,note
+E22,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.4748,1.0,ratio,1.4748,D+0.6W180CA,PN2_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+E22,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",3481.7,3046.4,lb,1.1429,D+0.6W180CA,DN2,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,2.00 if the wet factor were 0.4
+E22,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2699.1,2379.3,lb,1.1344,0.6D+0.6W180CA,PN2_DN2,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+E22,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",375.31,392.0,lb,0.95742,D+0.6W0OB,PS2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+E22,Members,Beam 3-2x12,bending and axial together,0.95322,1.0,ratio,0.95322,D+0.6W180CA,BMN1,bent rafters grip,"NDS 3.9, Cr 4.3.9",
+E22,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",6.1058,6.5,ft,0.93935,0.6D+0.6W180CA,PN2_0,"bases hold, bent rafters give","IBC 1807.3.2.1, ASSUMED soil",
+E22,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",3664.0,3931.5,lb,0.93196,0.6D+0.6W0OB,PN2_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.42 with the assumed skin friction
+E22,Racking,L-foot and lag,"lift, corner pressure",573.26,628.6,lb,0.91197,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+E22,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",346.52,392.0,lb,0.88397,0.6D+0.6WW-,PN3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+E22,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2070.2,2352.0,lb,0.88021,0.6D+0.6WW-,PN3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.54 at a wet factor of 0.4
+E22,Members,South post 8x8 No.2,bending and axial together,0.77142,1.0,ratio,0.77142,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 103 in"
+E22,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1753.1,2352.0,lb,0.74536,D+0.6W0OB,PS0,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.30 at a wet factor of 0.4
+E22,Members,Bent rafter 2x12,bending and axial together,0.73923,1.0,ratio,0.73923,0.6D+0.6WW-,RB3,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+E22,Beams to posts,"Beam bolts, 3/4 in",lift,2332.2,3195.8,lb,0.72976,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+E22,Members,Field rafter 2x12,bending and axial together,0.72184,1.0,ratio,0.72184,D+0.45Wcc++0.75S,RF0,bent rafters grip,NDS 3.9,
+E22,Beams to posts,Cleat beside the post,its end bearing on the side of the post,263.53,375.0,psi,0.70275,D+0.45W180CB+0.75S,LKS0,bent rafters grip,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+E22,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2321.2,3569.0,lb,0.65037,0.6D+0.6WE+,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+E22,Beams to posts,Beam end at its bolts,splitting when lifted,2332.2,3615.0,lb,0.64513,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+E22,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",365.6,571.1,lb,0.64018,D+0.6WW-,RF5N,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+E22,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",249.95,392.0,lb,0.63763,D+0.45W180CB+0.75S,LKS0,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+E22,Bases and piers,Concrete pier,"end bearing, friction not counted",931.65,1500.0,psf,0.6211,D+0.6W180CA,PN2_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+E22,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",1.4916,2.4298,in,0.6139,0.6D+0.6WW-,N,bent rafters give,ASSUMED limit,
+E22,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",2848.4,4704.0,lb,0.60553,0.6D+0.6WE+,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.06 if the wet factor were 0.4
+E22,Racking,Panel,"press, corner pressure",44.897,75.187,psf,0.59713,C&C,corner,-,Aptos test load / 1.5,
+E22,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",1402.2,2352.0,lb,0.59619,0.6D+0.6WE+,RB1,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+E22,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,852.31,1579.2,lb,0.53971,0.6D+0.6WE-,S2,bent rafters grip,ICC-ES ESR-2105 Table 3,
+E22,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",40.395,75.187,psf,0.53725,C&C,corner,-,Aptos test load / 1.5,
+E22,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",3664.0,6988.3,lb,0.5243,0.6D+0.6W0OB,PN2_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",1.60 without the friction
+E22,Racking,Rail XR100,"bending over 47 in, corner pressure",3177.4,6120.0,lb-in,0.51919,C&C,corner,-,Aluminum Design Manual,
+E22,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.050633,0.1,ratio,0.50633,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+E22,Rafter seats,Field rafter on the beam,bearing across the grain,187.31,378.55,psi,0.49481,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+E22,Beams to posts,"Seat block bolts, 3/4 in",download,2660.0,5666.3,lb,0.46944,D+0.6W180CA,PS0,post tops hold,NDS 12.3,
+E22,Members,North post 8x8 No.2,bending and axial together,0.45977,1.0,ratio,0.45977,0.6D+0.6W0OB,PN2,bent rafters give,NDS 3.9,"buckling length the full height, 146 in"
+E22,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,668.23,1568.0,lb,0.42617,0.6D+0.6WE+,DR0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,
+E22,Members,Bent rafter 2x12,shear,0.4145,1.0,ratio,0.4145,D+0.6W180CA,RB0,post tops hold,NDS 3.4,
+E22,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",601.92,1456.0,lb,0.41341,0.6D+0.6Wcc-,RF5N,bent rafters grip,ICC-ES ESR-2613 x 0.7,ties carry no other load
+E22,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1312.6,3180.6,lb,0.4127,D+0.6W0OB,LKS3,post tops hold,NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+E22,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.68016,1.7218,in,0.39504,0.6D+0.6WE-,S,bent rafters give,ASSUMED limit,
+E22,Racking,L-foot and lag,pull down the slope,97.44,257.6,lb,0.37826,D+S,corner,-,IronRidge GF-1 letter x 0.7,
+E22,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,3481.7,9333.1,lb,0.37305,D+0.6W180CA,DN2,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+E22,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,2707.3,7938.9,lb,0.34101,D+0.6WW-,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+E22,Members,Field rafter 2x12,shear,0.31531,1.0,ratio,0.31531,D+0.45Wcc++0.75S,RF5,bent rafters give,NDS 3.4,
+E22,Members,Roof diagonal 2x6,compression or tension,0.30426,1.0,ratio,0.30426,0.6D+0.6WE+,DR0,bent rafters give,"NDS 3.7, 3.8","held at each rafter it crosses, 56 in free"
+E22,Members,North post 8x8 No.2,shear,0.27428,1.0,ratio,0.27428,0.6D+0.6W180CA,PN2,bent rafters give,NDS 3.4,
+E22,Members,South post 8x8 No.2,shear,0.23656,1.0,ratio,0.23656,0.6D+0.6WE+,PS0,bent rafters give,NDS 3.4,
+E22,Beams to posts,Beam on its seat block,bearing across the grain,81.532,378.55,psi,0.21538,D+0.6W180CA,PS0,post tops hold,NDS 3.10,
+E22,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.20452,1.0,ratio,0.20452,D+0.6W0OB,DN2,bent rafters give,NDS 3.9,spacers 30 in apart
+E22,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.31389,1.7218,in,0.1823,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+E22,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.17486,1.0,ratio,0.17486,D+0.6WW-,DES0,bent rafters give,NDS 3.9,spacers 37 in apart
+E22,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.32018,2.4298,in,0.13177,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+E22,Members,Beam 3-2x12,shear,0.1308,1.0,ratio,0.1308,D+0.45Wcc++0.75S,BMS0,bent rafters grip,NDS 3.4,
+E22,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.009583,0.1,ratio,0.09583,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+E20,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.3324,1.0,ratio,1.3324,D+0.6W180CA,PN2_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+E20,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",3133.6,3046.4,lb,1.0286,D+0.6W180CA,DN2,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.80 if the wet factor were 0.4
+E20,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2433.1,2379.3,lb,1.0226,0.6D+0.6W180CA,PN2_DN2,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+E20,Racking,L-foot and lag,"lift, corner pressure",564.1,628.6,lb,0.89739,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+E20,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.8149,6.5,ft,0.8946,0.6D+0.6W180CA,PN2_0,"bases hold, bent rafters give","IBC 1807.3.2.1, ASSUMED soil",
+E20,Members,Beam 3-2x12,bending and axial together,0.87194,1.0,ratio,0.87194,D+0.6W180CA,BMN1,bent rafters grip,"NDS 3.9, Cr 4.3.9",
+E20,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",334.29,392.0,lb,0.85278,0.6D+0.6WW-,PN3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+E20,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",334.13,392.0,lb,0.85237,D+0.6W0OB,PS2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+E20,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1996.8,2352.0,lb,0.84896,0.6D+0.6WW-,PN3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.49 at a wet factor of 0.4
+E20,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",3331.3,3931.5,lb,0.84735,0.6D+0.6W0OB,PN2_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.39 with the assumed skin friction
+E20,Members,Bent rafter 2x12,bending and axial together,0.76701,1.0,ratio,0.76701,0.6D+0.6WW-,RB3,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+E20,Members,South post 8x8 No.2,bending and axial together,0.743,1.0,ratio,0.743,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 103 in"
+E20,Members,Field rafter 2x12,bending and axial together,0.70663,1.0,ratio,0.70663,D+0.45Wcc++0.75S,RF0,"post tops hold, bent rafters give",NDS 3.9,
+E20,Beams to posts,Cleat beside the post,its end bearing on the side of the post,260.6,375.0,psi,0.69492,D+0.6WW+,LKN0,bent rafters grip,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+E20,Beams to posts,"Beam bolts, 3/4 in",lift,2151.8,3195.8,lb,0.67334,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+E20,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1574.7,2352.0,lb,0.66952,D+0.6W0OB,PS0,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.17 at a wet factor of 0.4
+E20,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2280.5,3569.0,lb,0.63897,0.6D+0.6WE+,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+E20,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",247.17,392.0,lb,0.63053,D+0.6WW+,LKN0,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+E20,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",347.35,571.1,lb,0.60821,D+0.6WW-,RF5N,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+E20,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",1.42,2.3501,in,0.60423,0.6D+0.6WW-,N,bent rafters give,ASSUMED limit,
+E20,Beams to posts,Beam end at its bolts,splitting when lifted,2151.8,3615.0,lb,0.59525,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+E20,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",2788.5,4704.0,lb,0.59278,0.6D+0.6WE+,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.04 if the wet factor were 0.4
+E20,Bases and piers,Concrete pier,"end bearing, friction not counted",879.92,1500.0,psf,0.58662,D+0.6W180CA,PN2_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+E20,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",1379.6,2352.0,lb,0.58655,0.6D+0.6WE+,RB1,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+E20,Racking,Panel,"press, corner pressure",43.227,75.187,psf,0.57493,C&C,corner,-,Aptos test load / 1.5,
+E20,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",39.749,75.187,psf,0.52866,C&C,corner,-,Aptos test load / 1.5,
+E20,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,826.72,1579.2,lb,0.5235,0.6D+0.6WE-,S2,bent rafters grip,ICC-ES ESR-2105 Table 3,
+E20,Racking,Rail XR100,"bending over 47 in, corner pressure",3071.6,6120.0,lb-in,0.5019,C&C,corner,-,Aluminum Design Manual,
+E20,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.048859,0.1,ratio,0.48859,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+E20,Rafter seats,Field rafter on the beam,bearing across the grain,183.3,378.55,psi,0.48421,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+E20,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",3331.3,6988.3,lb,0.4767,0.6D+0.6W0OB,PN2_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",1.45 without the friction
+E20,Beams to posts,"Seat block bolts, 3/4 in",download,2448.3,5666.3,lb,0.43208,D+0.6W180CA,PS0,post tops hold,NDS 12.3,
+E20,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,656.79,1568.0,lb,0.41887,0.6D+0.6WE+,DR0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,
+E20,Members,North post 8x8 No.2,bending and axial together,0.41802,1.0,ratio,0.41802,0.6D+0.6W0OB,PN2,bent rafters give,NDS 3.9,"buckling length the full height, 141 in"
+E20,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",599.11,1456.0,lb,0.41148,0.6D+0.6Wcc-,RF5N,bent rafters grip,ICC-ES ESR-2613 x 0.7,ties carry no other load
+E20,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.66442,1.7161,in,0.38717,0.6D+0.6WE-,S,bent rafters give,ASSUMED limit,
+E20,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1215.4,3180.6,lb,0.38212,D+0.6W0OB,LKS3,post tops hold,NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+E20,Members,Bent rafter 2x12,shear,0.37923,1.0,ratio,0.37923,D+0.6W180CA,RB0,post tops hold,NDS 3.4,
+E20,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,3133.6,9081.1,lb,0.34507,D+0.6W180CA,DN2,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+E20,Racking,L-foot and lag,pull down the slope,88.376,257.6,lb,0.34307,D+S,corner,-,IronRidge GF-1 letter x 0.7,
+E20,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,2645.0,7938.9,lb,0.33316,D+0.6WW-,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+E20,Members,Field rafter 2x12,shear,0.3086,1.0,ratio,0.3086,D+0.45Wcc++0.75S,RF5,bent rafters give,NDS 3.4,
+E20,Members,Roof diagonal 2x6,compression or tension,0.30015,1.0,ratio,0.30015,0.6D+0.6WE+,DR0,bent rafters give,"NDS 3.7, 3.8","held at each rafter it crosses, 56 in free"
+E20,Members,North post 8x8 No.2,shear,0.24741,1.0,ratio,0.24741,0.6D+0.6W180CA,PN2,bent rafters give,NDS 3.4,
+E20,Members,South post 8x8 No.2,shear,0.23243,1.0,ratio,0.23243,0.6D+0.6WE+,PS0,bent rafters give,NDS 3.4,
+E20,Beams to posts,Beam on its seat block,bearing across the grain,75.045,378.55,psi,0.19824,D+0.6W180CA,PS0,post tops hold,NDS 3.10,
+E20,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.18887,1.0,ratio,0.18887,D+0.6W0OB,DN2,bent rafters give,NDS 3.9,spacers 31 in apart
+E20,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.17084,1.0,ratio,0.17084,D+0.6WW-,DES0,bent rafters give,NDS 3.9,spacers 37 in apart
+E20,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.27856,1.7161,in,0.16233,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+E20,Members,Beam 3-2x12,shear,0.12757,1.0,ratio,0.12757,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+E20,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.28385,2.3501,in,0.12078,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+E20,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.010118,0.1,ratio,0.10118,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+E15,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.0822,1.0,ratio,1.0822,D+0.6W180CA,PN2_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+E15,Racking,L-foot and lag,"lift, corner pressure",545.88,628.6,lb,0.8684,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+E15,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",2525.5,3046.4,lb,0.82901,D+0.6W180CA,DN2,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.45 if the wet factor were 0.4
+E15,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,1968.8,2379.3,lb,0.82746,D+0.6W0OB,PN2_DN2,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+E15,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.3423,6.5,ft,0.82189,0.6D+0.6WE+,PS0_0,bent rafters give,"IBC 1807.3.2.1, ASSUMED soil",
+E15,Members,Bent rafter 2x12,bending and axial together,0.81855,1.0,ratio,0.81855,0.6D+0.6WW-,RB3,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+E15,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",310.2,392.0,lb,0.79132,0.6D+0.6WW-,PN3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+E15,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1851.9,2352.0,lb,0.78739,0.6D+0.6WW-,PN3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.38 at a wet factor of 0.4
+E15,Beams to posts,Cleat beside the post,its end bearing on the side of the post,276.98,375.0,psi,0.73861,D+0.45WE++0.75S,LKN3,post tops hold,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+E15,Members,Beam 3-2x12,bending and axial together,0.72307,1.0,ratio,0.72307,D+0.6W180CA,BMN1,bent rafters grip,"NDS 3.9, Cr 4.3.9",
+E15,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2753.4,3931.5,lb,0.70036,0.6D+0.6W0OB,PN2_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.32 with the assumed skin friction
+E15,Members,South post 8x8 No.2,bending and axial together,0.68704,1.0,ratio,0.68704,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 102 in"
+E15,Members,Field rafter 2x12,bending and axial together,0.67341,1.0,ratio,0.67341,D+0.45Wcc++0.75S,RF0,"post tops hold, bent rafters give",NDS 3.9,
+E15,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",263.71,392.0,lb,0.67274,D+0.6W0OB,PS2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+E15,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",262.71,392.0,lb,0.67017,D+0.45WE++0.75S,LKN3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+E15,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2193.4,3569.0,lb,0.61458,0.6D+0.6WE+,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+E15,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",1.2891,2.1871,in,0.58941,0.6D+0.6WW-,N,bent rafters give,ASSUMED limit,
+E15,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",1331.0,2352.0,lb,0.56591,0.6D+0.6WE+,RB1,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+E15,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",2660.2,4704.0,lb,0.56553,0.6D+0.6WE+,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,0.99 if the wet factor were 0.4
+E15,Beams to posts,"Beam bolts, 3/4 in",lift,1805.4,3195.8,lb,0.56493,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+E15,Bases and piers,Concrete pier,"end bearing, friction not counted",811.3,1500.0,psf,0.54087,D+0.45W180CA+0.75S,PN2_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+E15,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",308.72,571.1,lb,0.54057,D+0.6WW-,RF5N,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+E15,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1262.7,2352.0,lb,0.53686,D+0.6W0OB,PS0,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 0.94 at a wet factor of 0.4
+E15,Racking,Panel,"press, corner pressure",39.82,75.187,psf,0.52961,C&C,corner,-,Aptos test load / 1.5,
+E15,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",38.465,75.187,psf,0.51159,C&C,corner,-,Aptos test load / 1.5,
+E15,Beams to posts,Beam end at its bolts,splitting when lifted,1805.4,3615.0,lb,0.49942,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+E15,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,773.88,1579.2,lb,0.49005,0.6D+0.6WE-,S2,bent rafters grip,ICC-ES ESR-2105 Table 3,
+E15,Racking,Rail XR100,"bending over 47 in, corner pressure",2850.9,6120.0,lb-in,0.46584,C&C,corner,-,Aluminum Design Manual,
+E15,Rafter seats,Field rafter on the beam,bearing across the grain,174.23,378.55,psi,0.46024,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+E15,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.045234,0.1,ratio,0.45234,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+E15,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",590.33,1456.0,lb,0.40545,0.6D+0.6Wcc-,RF5N,bent rafters grip,ICC-ES ESR-2613 x 0.7,ties carry no other load
+E15,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,629.91,1568.0,lb,0.40173,0.6D+0.6WE+,DR0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,
+E15,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2753.4,6988.3,lb,0.39401,0.6D+0.6W0OB,PN2_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",1.20 without the friction
+E15,Members,Bent rafter 2x12,shear,0.37348,1.0,ratio,0.37348,D+0.45WE++0.75S,RB3,post tops hold,NDS 3.4,
+E15,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.63373,1.7058,in,0.37152,0.6D+0.6WE-,S,bent rafters give,ASSUMED limit,
+E15,Beams to posts,"Seat block bolts, 3/4 in",download,2039.4,5666.3,lb,0.35991,D+0.6W180CA,PS0,post tops hold,NDS 12.3,
+E15,Members,North post 8x8 No.2,bending and axial together,0.34346,1.0,ratio,0.34346,0.6D+0.6W0OB,PN2,bent rafters give,NDS 3.9,"buckling length the full height, 131 in"
+E15,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1026.5,3180.6,lb,0.32275,D+0.6W0OB,LKS3,post tops hold,NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+E15,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,2513.3,7938.9,lb,0.31657,D+0.6WW-,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+E15,Members,Field rafter 2x12,shear,0.29393,1.0,ratio,0.29393,D+0.45Wcc++0.75S,RF0,bent rafters grip,NDS 3.4,
+E15,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,2525.5,8682.5,lb,0.29087,D+0.6W180CA,DN2,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+E15,Members,Roof diagonal 2x6,compression or tension,0.28955,1.0,ratio,0.28955,0.6D+0.6WE+,DR0,bent rafters give,"NDS 3.7, 3.8","held at each rafter it crosses, 56 in free"
+E15,Racking,L-foot and lag,pull down the slope,68.496,257.6,lb,0.2659,D+S,corner,-,IronRidge GF-1 letter x 0.7,
+E15,Members,South post 8x8 No.2,shear,0.22359,1.0,ratio,0.22359,0.6D+0.6WE+,PS0,bent rafters give,NDS 3.4,
+E15,Members,North post 8x8 No.2,shear,0.21331,1.0,ratio,0.21331,D+0.6WW+,PN0,bent rafters grip,NDS 3.4,
+E15,Beams to posts,Beam on its seat block,bearing across the grain,62.51,378.55,psi,0.16513,D+0.6W180CA,PS0,post tops hold,NDS 3.10,
+E15,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.16287,1.0,ratio,0.16287,D+0.6WE+,DES0,bent rafters give,NDS 3.9,spacers 37 in apart
+E15,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.16123,1.0,ratio,0.16123,D+0.6W0OB,DN2,bent rafters give,NDS 3.9,spacers 31 in apart
+E15,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.2185,1.7058,in,0.12809,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+E15,Members,Beam 3-2x12,shear,0.12079,1.0,ratio,0.12079,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+E15,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.011655,0.1,ratio,0.11655,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+E15,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.22223,2.1871,in,0.10161,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+F22,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.3485,1.0,ratio,1.3485,D+0.6W180CA,PN2_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+F22,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2508.5,2379.3,lb,1.0543,0.6D+0.6W180CA,PN2_DN2,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+F22,Members,Field rafter 2x12,bending and axial together,1.0268,1.0,ratio,1.0268,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.9,
+F22,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",2973.7,3046.4,lb,0.97613,D+0.6W180CA,DN2,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.71 if the wet factor were 0.4
+F22,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",379.32,392.0,lb,0.96765,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+F22,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2267.1,2352.0,lb,0.9639,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.69 at a wet factor of 0.4
+F22,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",2187.3,2352.0,lb,0.92998,0.6D+0.6WW+,RB3,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+F22,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.9134,6.5,ft,0.90975,0.6D+0.6W180CA,PN2_0,"bases hold, bent rafters give","IBC 1807.3.2.1, ASSUMED soil",
+F22,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",511.26,571.1,lb,0.89522,D+0.6WW-,RF5N,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+F22,Members,South post 8x8 No.2,bending and axial together,0.8372,1.0,ratio,0.8372,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 103 in"
+F22,Members,Beam 3-2x12,bending and axial together,0.79205,1.0,ratio,0.79205,D+0.6WE+,BMS0,bent rafters give,"NDS 3.9, Cr 4.3.9",
+F22,Racking,L-foot and lag,"lift, corner pressure",486.36,628.6,lb,0.77373,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+F22,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",302.23,392.0,lb,0.77099,D+0.6WE-,PS1,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+F22,Members,Bent rafter 2x12,bending and axial together,0.75216,1.0,ratio,0.75216,0.6D+0.6WW-,RB3,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+F22,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",3514.3,4704.0,lb,0.74708,0.6D+0.6WE+,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.31 if the wet factor were 0.4
+F22,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2661.9,3569.0,lb,0.74584,0.6D+0.6WE+,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+F22,Beams to posts,Cleat beside the post,its end bearing on the side of the post,278.16,375.0,psi,0.74177,D+0.6WW-,LKN0,bent rafters give,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+F22,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2884.3,3931.5,lb,0.73366,0.6D+0.6W0OB,PN2_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.33 with the assumed skin friction
+F22,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",1.8914,2.6849,in,0.70444,0.6D+0.6WW+,N,bent rafters give,ASSUMED limit,
+F22,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1593.3,2352.0,lb,0.67743,D+0.45WE-+0.75S,PS3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.19 at a wet factor of 0.4
+F22,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",263.83,392.0,lb,0.67303,D+0.6WW-,LKN0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+F22,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.062661,0.1,ratio,0.62661,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+F22,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,956.94,1579.2,lb,0.60597,0.6D+0.6WW-,S1,bent rafters give,ICC-ES ESR-2105 Table 3,
+F22,Racking,Panel,"press, corner pressure",44.891,75.187,psf,0.59706,C&C,corner,-,Aptos test load / 1.5,
+F22,Bases and piers,Concrete pier,"end bearing, friction not counted",839.33,1500.0,psf,0.55955,D+0.45W180CA+0.75S,PN2_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+F22,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,876.08,1568.0,lb,0.55872,D+0.6WE-,DR2,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,
+F22,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",40.398,75.187,psf,0.5373,C&C,corner,-,Aptos test load / 1.5,
+F22,Beams to posts,"Beam bolts, 3/4 in",lift,1685.2,3195.8,lb,0.52733,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+F22,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,2973.7,5795.6,lb,0.51309,D+0.6W180CA,DN2,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+F22,Beams to posts,Beam end at its bolts,splitting when lifted,1685.2,3615.0,lb,0.46618,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+F22,Rafter seats,Field rafter on the beam,bearing across the grain,173.95,378.55,psi,0.45953,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+F22,Members,Roof diagonal 2x6,compression or tension,0.43734,1.0,ratio,0.43734,D+0.6WE-,DR2,bent rafters grip,"NDS 3.7, 3.8","held at each rafter it crosses, 58 in free"
+F22,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1386.1,3180.6,lb,0.4358,D+0.6WW+,LKN3,"post tops hold, bent rafters give",NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+F22,Members,North post 8x8 No.2,bending and axial together,0.42286,1.0,ratio,0.42286,D+0.6W180CA,PN2,bent rafters give,NDS 3.9,"buckling length the full height, 161 in"
+F22,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2884.3,6988.3,lb,0.41274,0.6D+0.6W0OB,PN2_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",1.26 without the friction
+F22,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",538.88,1456.0,lb,0.37011,0.6D+0.6Wcc-,RF3S,bent rafters give,ICC-ES ESR-2613 x 0.7,ties carry no other load
+F22,Members,Bent rafter 2x12,shear,0.34093,1.0,ratio,0.34093,D+0.45WE-+0.75S,RB3,post tops hold,NDS 3.4,
+F22,Beams to posts,"Seat block bolts, 3/4 in",download,1785.3,5666.3,lb,0.31506,D+0.45W180CB+0.75S,PS2,bent rafters give,NDS 12.3,
+F22,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,3361.9,11606.0,lb,0.28965,D+0.6WW-,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+F22,Racking,Rail XR100,"bending over 30 in, corner pressure",1691.8,6120.0,lb-in,0.27644,C&C,corner,-,Aluminum Design Manual,
+F22,Members,South post 8x8 No.2,shear,0.2714,1.0,ratio,0.2714,0.6D+0.6WE+,PS0,bent rafters give,NDS 3.4,
+F22,Members,Field rafter 2x12,shear,0.26643,1.0,ratio,0.26643,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.4,
+F22,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.25991,1.0,ratio,0.25991,D+0.6W180CA,DN2,bent rafters give,NDS 3.9,spacers 39 in apart
+F22,Members,North post 8x8 No.2,shear,0.25503,1.0,ratio,0.25503,0.6D+0.6W180CA,PN2,bent rafters give,NDS 3.4,
+F22,Racking,L-foot and lag,pull down the slope,62.422,257.6,lb,0.24232,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+F22,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.41465,1.7218,in,0.24083,D+0.6W180CA,S,bent rafters give,ASSUMED limit,
+F22,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.19118,1.0,ratio,0.19118,D+0.6WE+,DES0,bent rafters give,NDS 3.9,spacers 31 in apart
+F22,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.28361,1.7218,in,0.16472,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+F22,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.015584,0.1,ratio,0.15584,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+F22,Beams to posts,Beam on its seat block,bearing across the grain,54.721,378.55,psi,0.14455,D+0.45W180CB+0.75S,PS2,bent rafters give,NDS 3.10,
+F22,Members,Beam 3-2x12,shear,0.12384,1.0,ratio,0.12384,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+F22,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.29037,2.6849,in,0.10815,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+F20,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.2138,1.0,ratio,1.2138,D+0.6W180CA,PN2_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+F20,Members,Field rafter 2x12,bending and axial together,1.0056,1.0,ratio,1.0056,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.9,
+F20,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",376.52,392.0,lb,0.96051,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+F20,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2249.0,2352.0,lb,0.95622,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.67 at a wet factor of 0.4
+F20,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2252.8,2379.3,lb,0.94682,0.6D+0.6W180CA,PN2_DN2,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+F20,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",2114.8,2352.0,lb,0.89915,0.6D+0.6WW+,RB3,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+F20,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.7986,6.5,ft,0.89209,0.6D+0.6WE+,PS0_0,bent rafters give,"IBC 1807.3.2.1, ASSUMED soil",
+F20,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",2672.7,3046.4,lb,0.87734,D+0.6W180CA,DN2,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.54 if the wet factor were 0.4
+F20,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",493.27,571.1,lb,0.86371,D+0.6WW-,RF5N,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+F20,Members,South post 8x8 No.2,bending and axial together,0.79546,1.0,ratio,0.79546,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 103 in"
+F20,Members,Beam 3-2x12,bending and axial together,0.78474,1.0,ratio,0.78474,D+0.6WE+,BMS0,bent rafters give,"NDS 3.9, Cr 4.3.9",
+F20,Racking,L-foot and lag,"lift, corner pressure",478.6,628.6,lb,0.76138,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+F20,Beams to posts,Cleat beside the post,its end bearing on the side of the post,282.71,375.0,psi,0.75389,D+0.6WW-,LKN0,bent rafters give,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+F20,Members,Bent rafter 2x12,bending and axial together,0.75132,1.0,ratio,0.75132,0.6D+0.6WW-,RB3,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+F20,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2602.4,3569.0,lb,0.72917,0.6D+0.6WE+,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+F20,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",3428.0,4704.0,lb,0.72875,0.6D+0.6WE+,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.28 if the wet factor were 0.4
+F20,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",279.97,392.0,lb,0.71421,D+0.6WE-,PS1,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+F20,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",1.7848,2.5781,in,0.6923,0.6D+0.6WW+,N,bent rafters give,ASSUMED limit,
+F20,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",268.14,392.0,lb,0.68403,D+0.6WW-,LKN0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+F20,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1597.9,2352.0,lb,0.6794,D+0.45WE-+0.75S,PS3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.19 at a wet factor of 0.4
+F20,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2620.8,3931.5,lb,0.66661,0.6D+0.6W0OB,PN2_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.30 with the assumed skin friction
+F20,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.059568,0.1,ratio,0.59568,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+F20,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,927.5,1579.2,lb,0.58732,0.6D+0.6WW-,S1,bent rafters give,ICC-ES ESR-2105 Table 3,
+F20,Racking,Panel,"press, corner pressure",43.221,75.187,psf,0.57485,C&C,corner,-,Aptos test load / 1.5,
+F20,Bases and piers,Concrete pier,"end bearing, friction not counted",809.47,1500.0,psf,0.53965,D+0.45W180CA+0.75S,PN2_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+F20,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,843.17,1568.0,lb,0.53773,D+0.6WE-,DR2,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,
+F20,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",39.752,75.187,psf,0.52871,C&C,corner,-,Aptos test load / 1.5,
+F20,Beams to posts,"Beam bolts, 3/4 in",lift,1541.7,3195.8,lb,0.48241,D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+F20,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,2672.7,5621.9,lb,0.47541,D+0.6W180CA,DN2,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+F20,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1439.4,3180.6,lb,0.45257,D+0.6WW+,LKN3,"post tops hold, bent rafters give",NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+F20,Rafter seats,Field rafter on the beam,bearing across the grain,170.28,378.55,psi,0.44981,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+F20,Beams to posts,Beam end at its bolts,splitting when lifted,1541.7,3615.0,lb,0.42646,D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+F20,Members,Roof diagonal 2x6,compression or tension,0.42303,1.0,ratio,0.42303,D+0.6WE-,DR2,bent rafters grip,"NDS 3.7, 3.8","held at each rafter it crosses, 58 in free"
+F20,Members,North post 8x8 No.2,bending and axial together,0.37622,1.0,ratio,0.37622,0.6D+0.6W0OB,PN2,bent rafters give,NDS 3.9,"buckling length the full height, 155 in"
+F20,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2620.8,6988.3,lb,0.37502,0.6D+0.6W0OB,PN2_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",1.14 without the friction
+F20,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",534.98,1456.0,lb,0.36743,0.6D+0.6Wcc-,RF3S,bent rafters give,ICC-ES ESR-2613 x 0.7,ties carry no other load
+F20,Members,Bent rafter 2x12,shear,0.33898,1.0,ratio,0.33898,D+0.45WE-+0.75S,RB3,post tops hold,NDS 3.4,
+F20,Beams to posts,"Seat block bolts, 3/4 in",download,1754.3,5666.3,lb,0.3096,D+0.45W180CB+0.75S,PS2,bent rafters give,NDS 12.3,
+F20,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,3272.0,11606.0,lb,0.28191,D+0.6WW+,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+F20,Members,South post 8x8 No.2,shear,0.26534,1.0,ratio,0.26534,0.6D+0.6WE+,PS0,bent rafters give,NDS 3.4,
+F20,Members,Field rafter 2x12,shear,0.26101,1.0,ratio,0.26101,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.4,
+F20,Racking,Rail XR100,"bending over 30 in, corner pressure",1594.4,6120.0,lb-in,0.26053,C&C,corner,-,Aluminum Design Manual,
+F20,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.24008,1.0,ratio,0.24008,D+0.6W180CA,DN2,bent rafters give,NDS 3.9,spacers 39 in apart
+F20,Members,North post 8x8 No.2,shear,0.22919,1.0,ratio,0.22919,0.6D+0.6W180CA,PN2,bent rafters give,NDS 3.4,
+F20,Racking,L-foot and lag,pull down the slope,56.616,257.6,lb,0.21978,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+F20,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.3706,1.7161,in,0.21596,D+0.6W180CA,S,bent rafters give,ASSUMED limit,
+F20,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.18707,1.0,ratio,0.18707,D+0.6WE+,DES0,bent rafters give,NDS 3.9,spacers 31 in apart
+F20,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.017052,0.1,ratio,0.17052,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+F20,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.24991,1.7161,in,0.14563,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+F20,Beams to posts,Beam on its seat block,bearing across the grain,53.771,378.55,psi,0.14205,D+0.45W180CB+0.75S,PS2,bent rafters give,NDS 3.10,
+F20,Members,Beam 3-2x12,shear,0.12059,1.0,ratio,0.12059,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+F20,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.25562,2.5781,in,0.099148,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+F15,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",0.97619,1.0,ratio,0.97619,D+0.6W180CA,PN2_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+F15,Members,Field rafter 2x12,bending and axial together,0.95934,1.0,ratio,0.95934,D+0.45Wcc++0.75S,RF3,"post tops hold, bent rafters give",NDS 3.9,
+F15,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",367.86,392.0,lb,0.93841,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+F15,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2194.8,2352.0,lb,0.93316,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.63 at a wet factor of 0.4
+F15,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.6457,6.5,ft,0.86857,0.6D+0.6WE+,PS0_0,bent rafters give,"IBC 1807.3.2.1, ASSUMED soil",
+F15,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",1975.9,2352.0,lb,0.84009,0.6D+0.6WW+,RB3,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+F15,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",454.08,571.1,lb,0.79509,D+0.6WW-,RF5N,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+F15,Beams to posts,Cleat beside the post,its end bearing on the side of the post,293.82,375.0,psi,0.78353,D+0.6WW+,LKN0,bent rafters give,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+F15,Members,Beam 3-2x12,bending and axial together,0.76975,1.0,ratio,0.76975,D+0.6WE+,BMS0,bent rafters give,"NDS 3.9, Cr 4.3.9",
+F15,Members,Bent rafter 2x12,bending and axial together,0.75638,1.0,ratio,0.75638,0.6D+0.6WW-,RB3,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+F15,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,1796.4,2379.3,lb,0.75501,0.6D+0.6W180CA,PN2_DN2,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+F15,Racking,L-foot and lag,"lift, corner pressure",463.15,628.6,lb,0.73679,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+F15,Members,South post 8x8 No.2,bending and axial together,0.71923,1.0,ratio,0.71923,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 102 in"
+F15,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",278.85,392.0,lb,0.71135,D+0.45WE++0.75S,PS3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+F15,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",278.68,392.0,lb,0.71092,D+0.6WW+,LKN0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+F15,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",2142.7,3046.4,lb,0.70335,D+0.6W180CA,DN2,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.23 if the wet factor were 0.4
+F15,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1622.1,2352.0,lb,0.68965,D+0.45WE++0.75S,PS3,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.21 at a wet factor of 0.4
+F15,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2461.0,3569.0,lb,0.68955,0.6D+0.6WE+,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+F15,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",3229.8,4704.0,lb,0.6866,0.6D+0.6WE+,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.20 if the wet factor were 0.4
+F15,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",1.5896,2.3596,in,0.67365,0.6D+0.6WW+,N,bent rafters give,ASSUMED limit,
+F15,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,886.73,1579.2,lb,0.56151,0.6D+0.6WW-,S1,bent rafters give,ICC-ES ESR-2105 Table 3,
+F15,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2160.1,3931.5,lb,0.54945,0.6D+0.6W0OB,PN2_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.25 with the assumed skin friction
+F15,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.054318,0.1,ratio,0.54318,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+F15,Racking,Panel,"press, corner pressure",39.814,75.187,psf,0.52954,C&C,corner,-,Aptos test load / 1.5,
+F15,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",38.468,75.187,psf,0.51163,C&C,corner,-,Aptos test load / 1.5,
+F15,Bases and piers,Concrete pier,"end bearing, friction not counted",756.56,1500.0,psf,0.50437,D+0.45W180CA+0.75S,PN2_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+F15,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,773.49,1568.0,lb,0.4933,D+0.6WE-,DR2,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,
+F15,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1538.7,3180.6,lb,0.4838,D+0.6WW+,LKN3,"post tops hold, bent rafters give",NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+F15,Rafter seats,Field rafter on the beam,bearing across the grain,161.96,378.55,psi,0.42784,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+F15,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,2142.7,5349.5,lb,0.40054,D+0.6W180CA,DN2,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+F15,Beams to posts,"Beam bolts, 3/4 in",lift,1272.4,3195.8,lb,0.39816,D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+F15,Members,Roof diagonal 2x6,compression or tension,0.39117,1.0,ratio,0.39117,D+0.6WE-,DR2,bent rafters grip,"NDS 3.7, 3.8","held at each rafter it crosses, 59 in free"
+F15,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",525.37,1456.0,lb,0.36083,0.6D+0.6Wcc-,RF5N,bent rafters grip,ICC-ES ESR-2613 x 0.7,ties carry no other load
+F15,Beams to posts,Beam end at its bolts,splitting when lifted,1272.4,3615.0,lb,0.35198,D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+F15,Members,Bent rafter 2x12,shear,0.3425,1.0,ratio,0.3425,D+0.45WE++0.75S,RB3,post tops hold,NDS 3.4,
+F15,Members,North post 8x8 No.2,bending and axial together,0.32044,1.0,ratio,0.32044,0.6D+0.6WW+,PN3,"bases hold, bent rafters give",NDS 3.9,"buckling length the full height, 142 in"
+F15,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2160.1,6988.3,lb,0.30911,0.6D+0.6W0OB,PN2_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",0.94 without the friction
+F15,Beams to posts,"Seat block bolts, 3/4 in",download,1232.0,4072.7,lb,0.30252,D+S,PN1,bent rafters give,NDS 12.3,
+F15,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,3087.4,11606.0,lb,0.266,D+0.6WW+,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+F15,Members,South post 8x8 No.2,shear,0.25095,1.0,ratio,0.25095,0.6D+0.6WE+,PS0,bent rafters give,NDS 3.4,
+F15,Members,Field rafter 2x12,shear,0.24912,1.0,ratio,0.24912,D+0.45Wcc++0.75S,RF1,bent rafters give,NDS 3.4,
+F15,Racking,Rail XR100,"bending over 30 in, corner pressure",1510.3,6120.0,lb-in,0.24678,C&C,corner,-,Aluminum Design Manual,
+F15,Members,North post 8x8 No.2,shear,0.22783,1.0,ratio,0.22783,D+0.6WW+,PN0,bent rafters give,NDS 3.4,
+F15,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.20131,1.0,ratio,0.20131,D+0.6W180CA,DN2,bent rafters give,NDS 3.9,spacers 40 in apart
+F15,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.020057,0.1,ratio,0.20057,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+F15,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.32081,1.7058,in,0.18807,0.6D+0.6WE-,S,bent rafters give,ASSUMED limit,
+F15,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.17764,1.0,ratio,0.17764,D+0.6WE+,DES0,bent rafters give,NDS 3.9,spacers 31 in apart
+F15,Racking,L-foot and lag,pull down the slope,43.88,257.6,lb,0.17034,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+F15,Beams to posts,Beam on its seat block,bearing across the grain,52.06,378.55,psi,0.13752,D+0.45W180CA+0.75S,PN1,bent rafters give,NDS 3.10,
+F15,Members,Beam 3-2x12,shear,0.11384,1.0,ratio,0.11384,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+F15,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.19255,1.7058,in,0.11288,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+F15,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.19662,2.3596,in,0.083326,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+G22,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.5096,1.0,ratio,1.5096,0.6D+0.6WE-,PN0_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+G22,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",3.6398,2.6849,in,1.3557,0.6D+0.6WW-,N,bent rafters give,ASSUMED limit,
+G22,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.12435,0.1,ratio,1.2435,D+0.45WE++0.75S,N,bent rafters give,,all the load at the worst line's sway
+G22,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",482.34,392.0,lb,1.2305,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+G22,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2886.1,2352.0,lb,1.2271,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 2.15 at a wet factor of 0.4
+G22,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2698.5,2379.3,lb,1.1341,0.6D+0.6W180CA,PN1_DN1,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+G22,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",3164.2,3046.4,lb,1.0387,D+0.6W180CA,DN1,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.82 if the wet factor were 0.4
+G22,Members,Field rafter 2x12,bending and axial together,1.0206,1.0,ratio,1.0206,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.9,
+G22,Beams to posts,Cleat beside the post,its end bearing on the side of the post,377.12,375.0,psi,1.0057,D+0.6WE+,LKN3,"post tops hold, bent rafters give",NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+G22,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",6.1316,6.5,ft,0.94332,0.6D+0.6W180CA,PN1_0,"bases hold, bent rafters give","IBC 1807.3.2.1, ASSUMED soil",
+G22,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",357.69,392.0,lb,0.91247,D+0.6WE+,LKN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+G22,Members,Bent rafter 2x12,bending and axial together,0.86544,1.0,ratio,0.86544,D+0.6WE+,RB3,"post tops hold, bent rafters give",NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+G22,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",319.05,392.0,lb,0.8139,D+0.6W0OB,PS1,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+G22,Members,North post 8x8 No.2,bending and axial together,0.77939,1.0,ratio,0.77939,0.6D+0.6WE-,PN0,bent rafters grip,NDS 3.9,"buckling length the full height, 161 in"
+G22,Racking,L-foot and lag,"lift, corner pressure",486.36,628.6,lb,0.77373,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+G22,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2993.6,3931.5,lb,0.76144,0.6D+0.6W0OB,PN1_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.35 with the assumed skin friction
+G22,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",426.67,571.1,lb,0.7471,D+0.6WE-,RF0N,bent rafters grip,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+G22,Members,Beam 3-2x12,bending and axial together,0.69127,1.0,ratio,0.69127,D+0.6W180CA,BMN1,post tops hold,"NDS 3.9, Cr 4.3.9",
+G22,Racking,Panel,"press, corner pressure",44.891,75.187,psf,0.59706,C&C,corner,-,Aptos test load / 1.5,
+G22,Members,South post 8x8 No.2,bending and axial together,0.5731,1.0,ratio,0.5731,D+0.6W0OB,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 103 in"
+G22,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",2688.4,4704.0,lb,0.57151,D+0.6WW-,DEN0,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,1.00 if the wet factor were 0.4
+G22,Bases and piers,Concrete pier,"end bearing, friction not counted",855.71,1500.0,psf,0.57048,D+0.6W180CA,PN1_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+G22,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,3164.2,5795.6,lb,0.54596,D+0.6W180CA,DN1,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+G22,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",40.398,75.187,psf,0.5373,C&C,corner,-,Aptos test load / 1.5,
+G22,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1208.9,2352.0,lb,0.51397,D+0.45W0OB+0.75S,PS0,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 0.90 at a wet factor of 0.4
+G22,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1593.8,3180.6,lb,0.50111,D+0.6WW+,LKN3,"post tops hold, bent rafters give",NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+G22,Members,Bent rafter 2x12,shear,0.49789,1.0,ratio,0.49789,D+0.6WE+,RB3,"post tops hold, bent rafters give",NDS 3.4,
+G22,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,1764.8,3569.0,lb,0.49449,0.6D+0.6WE-,PN0_DEN0,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+G22,Beams to posts,"Beam bolts, 3/4 in",lift,1578.3,3195.8,lb,0.49386,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+G22,Rafter seats,Field rafter on the beam,bearing across the grain,172.56,378.55,psi,0.45584,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+G22,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,713.76,1579.2,lb,0.45198,0.6D+0.6WW-,S2,bent rafters grip,ICC-ES ESR-2105 Table 3,
+G22,Beams to posts,Beam end at its bolts,splitting when lifted,1578.3,3615.0,lb,0.43659,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+G22,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2993.6,6988.3,lb,0.42837,0.6D+0.6W0OB,PN1_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",1.31 without the friction
+G22,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",535.07,1456.0,lb,0.3675,0.6D+0.6Wcc-,RF5N,post tops hold,ICC-ES ESR-2613 x 0.7,ties carry no other load
+G22,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,2688.4,8166.3,lb,0.32921,D+0.6WW-,DEN0,bent rafters grip,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+G22,Beams to posts,"Seat block bolts, 3/4 in",download,1772.6,5666.3,lb,0.31283,D+0.45W180CB+0.75S,PS2,bent rafters give,NDS 12.3,
+G22,Members,North post 8x8 No.2,shear,0.29044,1.0,ratio,0.29044,D+0.6WE+,PN3,"post tops hold, bent rafters give",NDS 3.4,
+G22,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.27656,1.0,ratio,0.27656,D+0.6W180CA,DN1,bent rafters give,NDS 3.9,spacers 39 in apart
+G22,Racking,Rail XR100,"bending over 30 in, corner pressure",1691.8,6120.0,lb-in,0.27644,C&C,corner,-,Aluminum Design Manual,
+G22,Members,Field rafter 2x12,shear,0.26494,1.0,ratio,0.26494,D+0.45Wcc++0.75S,RF1,bent rafters give,NDS 3.4,
+G22,Racking,L-foot and lag,pull down the slope,62.422,257.6,lb,0.24232,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+G22,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.41109,1.7218,in,0.23876,D+0.6W180CA,S,bent rafters give,ASSUMED limit,
+G22,Members,South post 8x8 No.2,shear,0.21303,1.0,ratio,0.21303,D+0.6W180CA,PS1,bent rafters give,NDS 3.4,
+G22,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.31252,1.7218,in,0.18151,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+G22,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.1694,1.0,ratio,0.1694,D+0.6WW-,DEN0,bent rafters grip,NDS 3.9,spacers 37 in apart
+G22,Beams to posts,Beam on its seat block,bearing across the grain,54.333,378.55,psi,0.14353,D+0.45W180CB+0.75S,PS2,bent rafters give,NDS 3.10,
+G22,Members,Beam 3-2x12,shear,0.12275,1.0,ratio,0.12275,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+G22,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.31999,2.6849,in,0.11918,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+G22,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.0079412,0.1,ratio,0.079412,D+0.45WW++0.75S,N,post tops hold,,all the load at the worst line's sway
+G15,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",3.2927,2.3596,in,1.3955,0.6D+0.6WW-,N,bent rafters give,ASSUMED limit,
+G15,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.3216,1.0,ratio,1.3216,D+0.6WW+,PN0_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+G15,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",482.37,392.0,lb,1.2305,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+G15,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2881.7,2352.0,lb,1.2252,0.6D+0.6WW-,PN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 2.14 at a wet factor of 0.4
+G15,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.11723,0.1,ratio,1.1723,D+0.45WE++0.75S,N,bent rafters give,,all the load at the worst line's sway
+G15,Beams to posts,Cleat beside the post,its end bearing on the side of the post,427.44,375.0,psi,1.1398,D+0.6WE+,LKN3,"post tops hold, bent rafters give",NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+G15,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",405.41,392.0,lb,1.0342,D+0.6WE+,LKN3,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+G15,Members,Bent rafter 2x12,bending and axial together,0.97651,1.0,ratio,0.97651,0.6D+0.6WW-,RB3,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+G15,Members,Field rafter 2x12,bending and axial together,0.95327,1.0,ratio,0.95327,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.9,
+G15,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,1960.2,2379.3,lb,0.82385,D+0.6W0OB,PN1_DN1,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+G15,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.2975,6.5,ft,0.815,D+0.6W0OB,PN1_0,"bases hold, bent rafters give","IBC 1807.3.2.1, ASSUMED soil",
+G15,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",2293.7,3046.4,lb,0.75291,D+0.6W180CA,DN1,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.32 if the wet factor were 0.4
+G15,Racking,L-foot and lag,"lift, corner pressure",463.15,628.6,lb,0.73679,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+G15,Members,North post 8x8 No.2,bending and axial together,0.71826,1.0,ratio,0.71826,0.6D+0.6WE-,PN0,bent rafters grip,NDS 3.9,"buckling length the full height, 142 in"
+G15,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",395.13,571.1,lb,0.69187,D+0.6WE-,RF0N,bent rafters grip,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+G15,Members,Beam 3-2x12,bending and axial together,0.63891,1.0,ratio,0.63891,0.6D+0.6WE-,BMN0,"post tops hold, bent rafters give","NDS 3.9, Cr 4.3.9",
+G15,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",244.67,392.0,lb,0.62416,D+0.45W0OB+0.75S,PS1,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+G15,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2233.8,3931.5,lb,0.56818,0.6D+0.6W0OB,PN1_0,bent rafters give,ASCE 7 2.4.1,pier 6552 lb; 0.26 with the assumed skin friction
+G15,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1761.8,3180.6,lb,0.55394,D+0.6WW+,LKN3,"post tops hold, bent rafters give",NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+G15,Members,Bent rafter 2x12,shear,0.55042,1.0,ratio,0.55042,D+0.6WE+,RB3,"post tops hold, bent rafters give",NDS 3.4,
+G15,Racking,Panel,"press, corner pressure",39.814,75.187,psf,0.52954,C&C,corner,-,Aptos test load / 1.5,
+G15,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",880.12,1690.5,lb,0.52062,D+S,PS0,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 0.91 at a wet factor of 0.4
+G15,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",38.468,75.187,psf,0.51163,C&C,corner,-,Aptos test load / 1.5,
+G15,Bases and piers,Concrete pier,"end bearing, friction not counted",767.37,1500.0,psf,0.51158,D+0.45W180CA+0.75S,PN1_0,bent rafters give,"IBC Table 1806.2, ASSUMED soil",
+G15,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",2402.7,4704.0,lb,0.51078,D+0.6WW-,DEN0,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,0.89 if the wet factor were 0.4
+G15,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,1694.3,3569.0,lb,0.47473,0.6D+0.6WE-,PN0_DEN0,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+G15,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,2293.7,5349.5,lb,0.42877,D+0.6W180CA,DN1,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+G15,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,674.72,1579.2,lb,0.42726,0.6D+0.6WW-,S2,bent rafters grip,ICC-ES ESR-2105 Table 3,
+G15,Rafter seats,Field rafter on the beam,bearing across the grain,160.87,378.55,psi,0.42496,D+0.45Wcc++0.75S,RF5N,bent rafters grip,NDS 3.10,
+G15,Members,South post 8x8 No.2,bending and axial together,0.40797,1.0,ratio,0.40797,D+0.6W0OB,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 102 in"
+G15,Beams to posts,"Beam bolts, 3/4 in",lift,1186.0,3195.8,lb,0.37113,D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+G15,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",526.7,1456.0,lb,0.36174,0.6D+0.6Wcc-,RF5N,bent rafters grip,ICC-ES ESR-2613 x 0.7,ties carry no other load
+G15,Beams to posts,Beam end at its bolts,splitting when lifted,1186.0,3615.0,lb,0.32809,D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+G15,Members,North post 8x8 No.2,shear,0.32273,1.0,ratio,0.32273,D+0.6WE+,PN3,"post tops hold, bent rafters give",NDS 3.4,
+G15,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2233.8,6988.3,lb,0.31965,0.6D+0.6W0OB,PN1_0,bent rafters give,"ASCE 7 2.4.1, ASSUMED soil",0.97 without the friction
+G15,Beams to posts,"Seat block bolts, 3/4 in",download,1214.1,4072.7,lb,0.29811,D+S,PN2,"post tops hold, bent rafters give",NDS 12.3,
+G15,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,2402.7,9645.2,lb,0.24911,D+0.6WW-,DEN0,bent rafters grip,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+G15,Members,Field rafter 2x12,shear,0.24755,1.0,ratio,0.24755,D+0.45Wcc++0.75S,RF1,bent rafters give,NDS 3.4,
+G15,Racking,Rail XR100,"bending over 30 in, corner pressure",1510.3,6120.0,lb-in,0.24678,C&C,corner,-,Aluminum Design Manual,
+G15,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.21549,1.0,ratio,0.21549,D+0.6W180CA,DN1,bent rafters give,NDS 3.9,spacers 40 in apart
+G15,Racking,L-foot and lag,pull down the slope,43.88,257.6,lb,0.17034,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+G15,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.28992,1.7058,in,0.16997,D+0.6W180CA,S,bent rafters give,ASSUMED limit,
+G15,Members,South post 8x8 No.2,shear,0.15418,1.0,ratio,0.15418,D+0.6W180CA,PS1,bent rafters give,NDS 3.4,
+G15,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.14357,1.0,ratio,0.14357,D+0.6WE-,DEN0,bent rafters grip,NDS 3.9,spacers 34 in apart
+G15,Beams to posts,Beam on its seat block,bearing across the grain,51.695,378.55,psi,0.13656,D+0.45W180CA+0.75S,PN1,bent rafters give,NDS 3.10,
+G15,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.21469,1.7058,in,0.12586,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+G15,Members,Beam 3-2x12,shear,0.11314,1.0,ratio,0.11314,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+G15,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.0095375,0.1,ratio,0.095375,D+0.45WW++0.75S,N,post tops hold,,all the load at the worst line's sway
+G15,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.21925,2.3596,in,0.092919,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+H22,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",1153.6,571.1,lb,2.02,0.6D+0.6WW-,RF3S,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+H22,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.7211,1.0,ratio,1.7211,0.6D+0.6WE-,PN0_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+H22,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2783.4,2379.3,lb,1.1698,0.6D+0.6W180CA,PN0_DN0,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+H22,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",3138.2,3046.4,lb,1.0301,D+0.6W180CA,DN0,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,1.80 if the wet factor were 0.4
+H22,Members,Field rafter 2x12,bending and axial together,1.0079,1.0,ratio,1.0079,D+0.45Wcc++0.75S,RF2,bent rafters give,NDS 3.9,
+H22,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",377.36,392.0,lb,0.96266,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+H22,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",6.2451,6.5,ft,0.96078,0.6D+0.6W180CA,PN0_0,bases hold,"IBC 1807.3.2.1, ASSUMED soil",
+H22,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2257.4,2352.0,lb,0.95976,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.68 at a wet factor of 0.4
+H22,Beams to posts,"Beam bolts, 3/4 in",lift,2920.4,3195.8,lb,0.91384,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+H22,Members,Bent rafter 2x12,bending and axial together,0.91113,1.0,ratio,0.91113,0.6D+0.6WW-,RB2,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+H22,Members,Beam 3-2x12,bending and axial together,0.90585,1.0,ratio,0.90585,D+0.6W180CA,BMS0,bent rafters grip,"NDS 3.9, Cr 4.3.9",
+H22,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",350.7,392.0,lb,0.89463,D+0.6W0OB,PS1,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+H22,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",3439.6,3931.5,lb,0.8749,0.6D+0.6W0OB,PN0_0,bent rafters grip,ASCE 7 2.4.1,pier 6552 lb; 0.40 with the assumed skin friction
+H22,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",2.195,2.6849,in,0.81753,D+0.6WW-,N,bent rafters give,ASSUMED limit,
+H22,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.081023,0.1,ratio,0.81023,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+H22,Beams to posts,Beam end at its bolts,splitting when lifted,2920.4,3615.0,lb,0.80786,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+H22,Beams to posts,Cleat beside the post,its end bearing on the side of the post,301.58,375.0,psi,0.8042,0.6D+0.6WW-,LKS2,post tops hold,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+H22,Members,North post 8x8 No.2,bending and axial together,0.77902,1.0,ratio,0.77902,0.6D+0.6WE-,PN0,bent rafters grip,NDS 3.9,"buckling length the full height, 161 in"
+H22,Racking,L-foot and lag,"lift, corner pressure",486.36,628.6,lb,0.77373,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+H22,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",286.03,392.0,lb,0.72968,0.6D+0.6WW-,LKS2,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+H22,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",1.2499,1.7218,in,0.72593,0.6D+0.6WE-,S,bent rafters give,ASSUMED limit,
+H22,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1652.6,2352.0,lb,0.70265,D+0.45W0OB+0.75S,PS0,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.23 at a wet factor of 0.4
+H22,Bases and piers,Concrete pier,"end bearing, friction not counted",949.98,1500.0,psf,0.63332,D+0.45W180CA+0.75S,PN0_0,bent rafters grip,"IBC Table 1806.2, ASSUMED soil",
+H22,Beams to posts,"Seat block bolts, 3/4 in",download,3457.8,5666.3,lb,0.61023,D+0.6W180CA,PS0,post tops hold,NDS 12.3,
+H22,Racking,Panel,"press, corner pressure",44.891,75.187,psf,0.59706,C&C,corner,-,Aptos test load / 1.5,
+H22,Members,South post 8x8 No.2,bending and axial together,0.5615,1.0,ratio,0.5615,D+0.6WW-,PS1,bent rafters grip,NDS 3.9,"buckling length the full height, 103 in"
+H22,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,3138.2,5795.6,lb,0.54148,D+0.6W180CA,DN0,bent rafters grip,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+H22,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",40.398,75.187,psf,0.5373,C&C,corner,-,Aptos test load / 1.5,
+H22,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,1858.6,3569.0,lb,0.52076,0.6D+0.6WE-,PS0_DES0,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+H22,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1618.2,3180.6,lb,0.50876,D+0.6WW+,LKN1W,bent rafters give,NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+H22,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",3439.6,6988.3,lb,0.4922,0.6D+0.6W0OB,PN0_0,bent rafters grip,"ASCE 7 2.4.1, ASSUMED soil",1.50 without the friction
+H22,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",2311.6,4704.0,lb,0.4914,D+0.6WW+,DEN0,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,0.86 if the wet factor were 0.4
+H22,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,758.46,1579.2,lb,0.48028,0.6D+0.6WW+,N1,bent rafters grip,ICC-ES ESR-2105 Table 3,
+H22,Rafter seats,Field rafter on the beam,bearing across the grain,174.4,378.55,psi,0.46071,D+0.45Wcc++0.75S,RF0S,post tops hold,NDS 3.10,
+H22,Members,Bent rafter 2x12,shear,0.44289,1.0,ratio,0.44289,D+0.6W0OB,RB0,post tops hold,NDS 3.4,
+H22,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",604.83,1456.0,lb,0.4154,0.6D+0.6WW-,RF3N,bent rafters give,ICC-ES ESR-2613 x 0.7,ties carry no other load
+H22,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,2311.6,6642.6,lb,0.34799,D+0.6WW+,DEN0,bent rafters grip,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+H22,Members,North post 8x8 No.2,shear,0.28279,1.0,ratio,0.28279,0.6D+0.6W180CA,PN0,bent rafters grip,NDS 3.4,
+H22,Beams to posts,Beam on its seat block,bearing across the grain,105.99,378.55,psi,0.27998,D+0.6W180CA,PS0,post tops hold,NDS 3.10,
+H22,Racking,Rail XR100,"bending over 30 in, corner pressure",1691.8,6120.0,lb-in,0.27644,C&C,corner,-,Aluminum Design Manual,
+H22,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.27429,1.0,ratio,0.27429,D+0.6W180CA,DN0,bent rafters grip,NDS 3.9,spacers 39 in apart
+H22,Members,Field rafter 2x12,shear,0.26174,1.0,ratio,0.26174,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.4,
+H22,Racking,L-foot and lag,pull down the slope,62.422,257.6,lb,0.24232,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+H22,Members,South post 8x8 No.2,shear,0.23913,1.0,ratio,0.23913,D+0.6W180CA,PS0,bent rafters grip,NDS 3.4,
+H22,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.17507,1.0,ratio,0.17507,D+0.6WW+,DEN0,bent rafters grip,NDS 3.9,spacers 41 in apart
+H22,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.29929,1.7218,in,0.17383,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+H22,Members,Beam 3-2x12,shear,0.1689,1.0,ratio,0.1689,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+H22,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.30642,2.6849,in,0.11412,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+H22,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.0083013,0.1,ratio,0.083013,D+0.45WW++0.75S,N,post tops hold,,all the load at the worst line's sway
+H15,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",1037.7,571.1,lb,1.8169,0.6D+0.6WW-,RF3S,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+H15,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.5249,1.0,ratio,1.5249,0.6D+0.6WE-,PN0_0,"bases hold, bent rafters give","ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+H15,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",388.97,392.0,lb,0.99228,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+H15,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2318.4,2352.0,lb,0.98573,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.73 at a wet factor of 0.4
+H15,Members,Field rafter 2x12,bending and axial together,0.94025,1.0,ratio,0.94025,D+0.45Wcc++0.75S,RF2,post tops hold,NDS 3.9,
+H15,Beams to posts,Cleat beside the post,its end bearing on the side of the post,322.45,375.0,psi,0.85987,D+0.6WE+,LKN2,"post tops hold, bent rafters give",NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+H15,Members,Bent rafter 2x12,bending and axial together,0.85228,1.0,ratio,0.85228,0.6D+0.6WW-,RB2,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+H15,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",2.0015,2.3596,in,0.84822,D+0.6WW-,N,bent rafters give,ASSUMED limit,
+H15,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2009.8,2379.3,lb,0.84469,0.6D+0.6W180CA,PN0_DN0,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+H15,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.3662,6.5,ft,0.82556,0.6D+0.6W180CA,PN0_0,bases hold,"IBC 1807.3.2.1, ASSUMED soil",
+H15,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.078845,0.1,ratio,0.78845,D+0.45WW++0.75S,N,bent rafters give,,all the load at the worst line's sway
+H15,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",305.83,392.0,lb,0.78019,D+0.6WE+,LKN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+H15,Members,Beam 3-2x12,bending and axial together,0.74132,1.0,ratio,0.74132,0.6D+0.6WE-,BMN0,bent rafters give,"NDS 3.9, Cr 4.3.9",
+H15,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",2245.9,3046.4,lb,0.73722,D+0.6W180CA,DN1,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.29 if the wet factor were 0.4
+H15,Racking,L-foot and lag,"lift, corner pressure",463.15,628.6,lb,0.73679,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+H15,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",1.2105,1.7058,in,0.70964,0.6D+0.6WE-,S,bent rafters give,ASSUMED limit,
+H15,Members,North post 8x8 No.2,bending and axial together,0.70339,1.0,ratio,0.70339,0.6D+0.6WE-,PN0,bent rafters grip,NDS 3.9,"buckling length the full height, 142 in"
+H15,Beams to posts,"Beam bolts, 3/4 in",lift,2187.8,3195.8,lb,0.68458,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+H15,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2567.1,3931.5,lb,0.65297,0.6D+0.6W0OB,PN0_0,bent rafters grip,ASCE 7 2.4.1,pier 6552 lb; 0.30 with the assumed skin friction
+H15,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",251.95,392.0,lb,0.64272,D+0.6W0OB,PS1,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+H15,Beams to posts,Beam end at its bolts,splitting when lifted,2187.8,3615.0,lb,0.60519,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+H15,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1417.4,2352.0,lb,0.60265,D+0.45WE++0.75S,PS2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.05 at a wet factor of 0.4
+H15,Bases and piers,Concrete pier,"end bearing, friction not counted",851.6,1500.0,psf,0.56773,D+0.45W180CA+0.75S,PN0_0,bent rafters grip,"IBC Table 1806.2, ASSUMED soil",
+H15,Racking,Panel,"press, corner pressure",39.814,75.187,psf,0.52954,C&C,corner,-,Aptos test load / 1.5,
+H15,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,1860.2,3569.0,lb,0.52123,0.6D+0.6WE-,PS0_DES0,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+H15,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",38.468,75.187,psf,0.51163,C&C,corner,-,Aptos test load / 1.5,
+H15,Members,South post 8x8 No.2,bending and axial together,0.50631,1.0,ratio,0.50631,D+0.6WW-,PS1,bent rafters grip,NDS 3.9,"buckling length the full height, 102 in"
+H15,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1495.9,3180.6,lb,0.47034,D+0.6WW+,LKN1W,bent rafters give,NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+H15,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,731.49,1579.2,lb,0.4632,0.6D+0.6WW+,N1,bent rafters grip,ICC-ES ESR-2105 Table 3,
+H15,Beams to posts,"Seat block bolts, 3/4 in",download,2584.2,5666.3,lb,0.45607,D+0.6W180CA,PS0,post tops hold,NDS 12.3,
+H15,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",2085.5,4704.0,lb,0.44336,D+0.6WW+,DEN0,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,0.78 if the wet factor were 0.4
+H15,Members,Bent rafter 2x12,shear,0.43448,1.0,ratio,0.43448,D+0.6WE+,RB2,"post tops hold, bent rafters give",NDS 3.4,
+H15,Rafter seats,Field rafter on the beam,bearing across the grain,164.34,378.55,psi,0.43413,D+0.45Wcc++0.75S,RF0S,bent rafters grip,NDS 3.10,
+H15,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,2245.9,5349.5,lb,0.41983,D+0.6W180CA,DN1,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+H15,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2567.1,6988.3,lb,0.36735,0.6D+0.6W0OB,PN0_0,bent rafters grip,"ASCE 7 2.4.1, ASSUMED soil",1.12 without the friction
+H15,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",527.31,1456.0,lb,0.36216,0.6D+0.6Wcc-,RF3N,bent rafters give,ICC-ES ESR-2613 x 0.7,ties carry no other load
+H15,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,2085.5,7590.7,lb,0.27475,D+0.6WW+,DEN0,bent rafters grip,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+H15,Racking,Rail XR100,"bending over 30 in, corner pressure",1510.3,6120.0,lb-in,0.24678,C&C,corner,-,Aluminum Design Manual,
+H15,Members,North post 8x8 No.2,shear,0.24577,1.0,ratio,0.24577,D+0.6WE+,PN2,"post tops hold, bent rafters give",NDS 3.4,
+H15,Members,Field rafter 2x12,shear,0.24421,1.0,ratio,0.24421,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.4,
+H15,Members,South post 8x8 No.2,shear,0.23271,1.0,ratio,0.23271,0.6D+0.6WW-,PS2,"post tops hold, bent rafters give",NDS 3.4,
+H15,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.211,1.0,ratio,0.211,D+0.6W180CA,DN1,bent rafters give,NDS 3.9,spacers 40 in apart
+H15,Beams to posts,Beam on its seat block,bearing across the grain,79.21,378.55,psi,0.20925,D+0.6W180CA,PS0,post tops hold,NDS 3.10,
+H15,Racking,L-foot and lag,pull down the slope,43.88,257.6,lb,0.17034,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+H15,Members,Beam 3-2x12,shear,0.15711,1.0,ratio,0.15711,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+H15,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.14014,1.0,ratio,0.14014,D+0.6WW+,DEN0,bent rafters grip,NDS 3.9,spacers 38 in apart
+H15,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.20799,1.7058,in,0.12193,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+H15,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.21237,2.3596,in,0.090001,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+H15,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.0087861,0.1,ratio,0.087861,D+0.45WW++0.75S,N,post tops hold,,all the load at the worst line's sway
+J22,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.5758,1.0,ratio,1.5758,D+0.6W180CA,PN2_0,bases hold,"ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+J22,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,2753.0,2379.3,lb,1.157,0.6D+0.6W180CA,PN2_DN2,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+J22,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",3220.1,3046.4,lb,1.057,D+0.6W180CA,DN2,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,1.85 if the wet factor were 0.4
+J22,Members,Field rafter 2x12,bending and axial together,1.0144,1.0,ratio,1.0144,D+0.45Wcc++0.75S,RF5,bent rafters give,NDS 3.9,
+J22,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",378.78,392.0,lb,0.96628,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+J22,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2262.8,2352.0,lb,0.96206,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.68 at a wet factor of 0.4
+J22,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",6.2141,6.5,ft,0.95602,0.6D+0.6W180CA,PN2_0,bases hold,"IBC 1807.3.2.1, ASSUMED soil",
+J22,Members,Beam 3-2x12,bending and axial together,0.93294,1.0,ratio,0.93294,D+0.6W180CA,BMS0,bent rafters grip,"NDS 3.9, Cr 4.3.9",
+J22,Members,South post 8x8 No.2,bending and axial together,0.92983,1.0,ratio,0.92983,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 103 in"
+J22,Members,Bent rafter 2x12,bending and axial together,0.92215,1.0,ratio,0.92215,D+0.6WE-,RB2,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+J22,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",2161.3,2352.0,lb,0.9189,D+0.6WE-,RB2,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+J22,Beams to posts,"Beam bolts, 3/4 in",lift,2900.9,3195.8,lb,0.90774,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+J22,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",3490.9,3931.5,lb,0.88793,0.6D+0.6W0OB,PN2_0,bent rafters grip,ASCE 7 2.4.1,pier 6552 lb; 0.40 with the assumed skin friction
+J22,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",336.07,392.0,lb,0.85731,D+0.6WE-,PS2,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+J22,Beams to posts,Cleat beside the post,its end bearing on the side of the post,314.93,375.0,psi,0.83982,D+0.6WW+,LKN0,bent rafters give,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+J22,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1955.4,2352.0,lb,0.83137,D+0.6WE-,PS2,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.45 at a wet factor of 0.4
+J22,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.082642,0.1,ratio,0.82642,D+0.45WE++0.75S,N,bent rafters give,,all the load at the worst line's sway
+J22,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2932.7,3569.0,lb,0.82172,0.6D+0.6WE-,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+J22,Beams to posts,Beam end at its bolts,splitting when lifted,2900.9,3615.0,lb,0.80247,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+J22,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",2.1162,2.6849,in,0.78819,0.6D+0.6WW+,N,bent rafters give,ASSUMED limit,
+J22,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",3675.9,4704.0,lb,0.78144,D+0.6WW-,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.37 if the wet factor were 0.4
+J22,Racking,L-foot and lag,"lift, corner pressure",486.36,628.6,lb,0.77373,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+J22,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",298.7,392.0,lb,0.76199,D+0.6WW+,LKN0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+J22,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",434.86,571.1,lb,0.76145,D+0.6WW-,RF7S,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+J22,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,1058.0,1579.2,lb,0.66994,0.6D+0.6WW-,S1,bent rafters give,ICC-ES ESR-2105 Table 3,
+J22,Bases and piers,Concrete pier,"end bearing, friction not counted",947.09,1500.0,psf,0.63139,D+0.45W180CA+0.75S,PN2_0,bent rafters grip,"IBC Table 1806.2, ASSUMED soil",
+J22,Beams to posts,"Seat block bolts, 3/4 in",download,3434.9,5666.3,lb,0.60619,D+0.6W180CA,PS0,post tops hold,NDS 12.3,
+J22,Racking,Panel,"press, corner pressure",44.891,75.187,psf,0.59706,C&C,corner,-,Aptos test load / 1.5,
+J22,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,925.65,1568.0,lb,0.59034,D+0.6WE-,DR1,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,
+J22,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,3220.1,5795.6,lb,0.55562,D+0.6W180CA,DN2,bent rafters grip,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+J22,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",40.398,75.187,psf,0.5373,C&C,corner,-,Aptos test load / 1.5,
+J22,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",3490.9,6988.3,lb,0.49953,0.6D+0.6W0OB,PN2_0,bent rafters grip,"ASCE 7 2.4.1, ASSUMED soil",1.52 without the friction
+J22,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1534.2,3180.6,lb,0.48237,0.6D+0.6WE-,LKS2,post tops hold,NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+J22,Members,North post 8x8 No.2,bending and axial together,0.48178,1.0,ratio,0.48178,D+0.6W180CA,PN2,bent rafters grip,NDS 3.9,"buckling length the full height, 161 in"
+J22,Rafter seats,Field rafter on the beam,bearing across the grain,175.69,378.55,psi,0.46412,D+0.45Wcc++0.75S,RF7S,bent rafters grip,NDS 3.10,
+J22,Members,Bent rafter 2x12,shear,0.44267,1.0,ratio,0.44267,D+0.6W0OB,RB0,post tops hold,NDS 3.4,
+J22,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,3675.9,8761.8,lb,0.41954,D+0.6WW-,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+J22,Members,Roof diagonal 2x6,compression or tension,0.39339,1.0,ratio,0.39339,D+0.6WE-,DR1,bent rafters grip,"NDS 3.7, 3.8","held at each rafter it crosses, 54 in free"
+J22,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",553.31,1456.0,lb,0.38002,0.6D+0.6Wcc-,RF4N,bent rafters give,ICC-ES ESR-2613 x 0.7,ties carry no other load
+J22,Members,South post 8x8 No.2,shear,0.29813,1.0,ratio,0.29813,0.6D+0.6WE-,PS0,bent rafters give,NDS 3.4,
+J22,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.28145,1.0,ratio,0.28145,D+0.6W180CA,DN2,bent rafters grip,NDS 3.9,spacers 39 in apart
+J22,Members,North post 8x8 No.2,shear,0.27972,1.0,ratio,0.27972,0.6D+0.6W180CA,PN2,bent rafters grip,NDS 3.4,
+J22,Beams to posts,Beam on its seat block,bearing across the grain,105.28,378.55,psi,0.27813,D+0.6W180CA,PS0,post tops hold,NDS 3.10,
+J22,Racking,Rail XR100,"bending over 30 in, corner pressure",1691.8,6120.0,lb-in,0.27644,C&C,corner,-,Aluminum Design Manual,
+J22,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.45941,1.7218,in,0.26682,0.6D+0.6WE-,S,bent rafters give,ASSUMED limit,
+J22,Members,Field rafter 2x12,shear,0.26332,1.0,ratio,0.26332,D+0.45Wcc++0.75S,RF3,bent rafters give,NDS 3.4,
+J22,Racking,L-foot and lag,pull down the slope,62.422,257.6,lb,0.24232,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+J22,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.21791,1.0,ratio,0.21791,D+0.6WW-,DES0,bent rafters give,NDS 3.9,spacers 35 in apart
+J22,Members,Beam 3-2x12,shear,0.17132,1.0,ratio,0.17132,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+J22,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.015621,0.1,ratio,0.15621,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+J22,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.26848,1.7218,in,0.15593,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+J22,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.27492,2.6849,in,0.10239,D+0.6W0OB,N,bent rafters give,ASSUMED limit,
+J15,Bases and piers,Simpson MPB88Z,"axial, shear and moment added",1.1543,1.0,ratio,1.1543,D+0.6W180CA,PN2_0,bases hold,"ICC-ES ESR-3050, wet service",a hinge carries no moment; the moment is that of the run with the published stiffness
+J15,Members,Field rafter 2x12,bending and axial together,0.94669,1.0,ratio,0.94669,D+0.45Wcc++0.75S,RF5,"post tops hold, bent rafters give",NDS 3.9,
+J15,Post tops,Bent rafters to the north posts,"worst screw, with the turning the tight group holds",367.68,392.0,lb,0.93797,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+J15,Post tops,Bent rafters to the north posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",2188.2,2352.0,lb,0.93037,D+0.6WW+,PN2,"post tops hold, bent rafters give",ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.63 at a wet factor of 0.4
+J15,Bases and piers,Concrete pier,"depth for the side load, soil pressure doubled for a post that may move 1/2 in",5.8879,6.5,ft,0.90583,D+0.6WW+,PS0_0,bent rafters give,"IBC 1807.3.2.1, ASSUMED soil",
+J15,Beams to posts,Cleat beside the post,its end bearing on the side of the post,326.07,375.0,psi,0.86951,D+0.6WW+,LKN0,bent rafters give,NDS 3.10,"even pressure on 5.25 in of its height, the push 2 in off the middle"
+J15,Diagonals,Post at a north-south diagonal's screws,splitting: shear beside the joint,1974.2,2379.3,lb,0.82974,0.6D+0.6W180CA,PN2_DN2,bent rafters grip,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+J15,Members,Bent rafter 2x12,bending and axial together,0.82045,1.0,ratio,0.82045,D+0.6WE+,RB2,bent rafters grip,NDS 3.9,equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks
+J15,Roof bracing,Block to the bent rafters,"6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",1890.5,2352.0,lb,0.80376,D+0.6WE-,RB2,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,"half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+J15,Post tops,Bent rafters to the south posts,"worst screw, with the turning the tight group holds",314.15,392.0,lb,0.8014,D+0.45WE-+0.75S,PS2,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,added in a straight line; the group as a spring of its load-slip stiffness
+J15,Beams to posts,Cleat beside the post,"east-west push, worst of 12 SDS 1/4 x 4-1/2",309.26,392.0,lb,0.78894,D+0.6WW+,LKN0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,push taken 2 in off the middle
+J15,Members,South post 8x8 No.2,bending and axial together,0.78192,1.0,ratio,0.78192,D+0.6WE-,PS1,bent rafters give,NDS 3.9,"buckling length the full height, 102 in"
+J15,Post tops,Bent rafters to the south posts,"6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",1830.4,2352.0,lb,0.77824,D+0.45WE-+0.75S,PS2,post tops hold,ICC-ES ESR-2236 Table 3 x 0.7,equal shares; bearing of these rafters on the beam is not counted; 1.36 at a wet factor of 0.4
+J15,Diagonals,Post at an east-west diagonal's screws,splitting: shear beside the joint,2693.0,3569.0,lb,0.75456,D+0.6WW+,PS0_DES0,bent rafters give,NDS 3.4.3.3,"screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+J15,Sway,"North posts, east-west","0.6 W with screw slip, against height/60",1.78,2.3596,in,0.75435,D+0.6WE-,N,bent rafters give,ASSUMED limit,
+J15,Diagonals,North-south diagonal to the post,"8 SDS 1/4 x 3-1/2, 4 a side",2297.5,3046.4,lb,0.75417,D+0.6W180CA,DN2,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,1.32 if the wet factor were 0.4
+J15,Racking,L-foot and lag,"lift, corner pressure",463.15,628.6,lb,0.73679,C&C,corner,-,IronRidge GF-1 letter x 0.7,
+J15,Sway,"Second-order effect, east-west","load x sway / (shear x height), against 0.10",0.072702,0.1,ratio,0.72702,D+0.45WE++0.75S,N,bent rafters give,,all the load at the worst line's sway
+J15,Diagonals,East-west diagonal to the post,"12 SDS 1/4 x 4-1/2, 6 a side",3318.6,4704.0,lb,0.70549,D+0.6WW-,DES0,bent rafters give,ICC-ES ESR-2236 Table 3 x 0.7,1.23 if the wet factor were 0.4
+J15,Rafter seats,Field rafter on the beam,"push along the slope and sideways, 4 x 16d toe-nails",399.24,571.1,lb,0.69908,D+0.6WW-,RF7S,bent rafters give,"NDS 12.1.6, 12.5.4.1",a push to the north with the rafter bearing goes through the birdsmouth heel
+J15,Members,Beam 3-2x12,bending and axial together,0.69097,1.0,ratio,0.69097,D+0.6W180CA,BMS0,bent rafters grip,"NDS 3.9, Cr 4.3.9",
+J15,Beams to posts,"Beam bolts, 3/4 in",lift,2157.6,3195.8,lb,0.67513,0.6D+0.6W0OA,LKS0,post tops hold,"NDS 12.3, 12.5.1","slots are level, so the bolts carry no east-west push; the seat block takes the download"
+J15,Bases and piers,Concrete pier,"uplift against 0.6 of its own weight, no soil friction",2609.8,3931.5,lb,0.66383,0.6D+0.6W0OB,PN2_0,bent rafters grip,ASCE 7 2.4.1,pier 6552 lb; 0.30 with the assumed skin friction
+J15,Beams to posts,Strap across a beam butt joint (MSTA36Z),the whole pull of one beam end,982.89,1579.2,lb,0.6224,0.6D+0.6WW-,S1,bent rafters give,ICC-ES ESR-2105 Table 3,
+J15,Beams to posts,Beam end at its bolts,splitting when lifted,2157.6,3615.0,lb,0.59684,0.6D+0.6W0OA,LKS0,post tops hold,NDS 3.4.3.3,
+J15,Bases and piers,Concrete pier,"end bearing, friction not counted",848.58,1500.0,psf,0.56572,D+0.45W180CA+0.75S,PN2_0,bent rafters grip,"IBC Table 1806.2, ASSUMED soil",
+J15,Racking,Panel,"press, corner pressure",39.814,75.187,psf,0.52954,C&C,corner,-,Aptos test load / 1.5,
+J15,Roof bracing,Roof diagonal to its block,4 SDS 1/4 x 4-1/2,824.85,1568.0,lb,0.52605,D+0.6WE-,DR1,bent rafters grip,ICC-ES ESR-2236 Table 3 x 0.7,
+J15,Racking,Panel,"lift, corner pressure, clamps at the quarter points of the long edges",38.468,75.187,psf,0.51163,C&C,corner,-,Aptos test load / 1.5,
+J15,Beams to posts,"Seat block bolts, 3/4 in",download,2545.4,5666.3,lb,0.44922,D+0.6W180CA,PS0,post tops hold,NDS 12.3,
+J15,Rafter seats,Field rafter on the beam,bearing across the grain,165.49,378.55,psi,0.43717,D+0.45Wcc++0.75S,RF7S,bent rafters grip,NDS 3.10,
+J15,Beams to posts,"Beam bolts, 3/4 in","beam pulled off or prised off the post: worst bolt, bearing under its plate washer",1370.3,3180.6,lb,0.43084,D+0.6WE-,LKS2,post tops hold,NDS 3.10,"pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+J15,Members,"North-south diagonal, pair of 2x8",buckling of the pair as a ladder,2297.5,5349.5,lb,0.42948,D+0.6W180CA,DN2,bent rafters grip,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+J15,Members,Bent rafter 2x12,shear,0.39694,1.0,ratio,0.39694,D+0.6WE+,RB0,"post tops hold, bent rafters give",NDS 3.4,
+J15,Members,North post 8x8 No.2,bending and axial together,0.38331,1.0,ratio,0.38331,D+0.6WW+,PN2,"bases hold, bent rafters give",NDS 3.9,"buckling length the full height, 142 in"
+J15,Members,"East-west diagonal, pair of 2x10",buckling of the pair as a ladder,3318.6,8761.8,lb,0.37876,D+0.6WW-,DES0,bent rafters give,"Engesser, NDS Emin",spacer slip taken as halving the shear stiffness
+J15,Bases and piers,Concrete pier,"uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",2609.8,6988.3,lb,0.37346,0.6D+0.6W0OB,PN2_0,bent rafters grip,"ASCE 7 2.4.1, ASSUMED soil",1.14 without the friction
+J15,Rafter seats,Field rafter on the beam,"uplift, two H10AZ",533.33,1456.0,lb,0.36629,0.6D+0.6Wcc-,RF4N,bent rafters give,ICC-ES ESR-2613 x 0.7,ties carry no other load
+J15,Members,Roof diagonal 2x6,compression or tension,0.35445,1.0,ratio,0.35445,D+0.6WE-,DR1,bent rafters grip,"NDS 3.7, 3.8","held at each rafter it crosses, 54 in free"
+J15,Members,South post 8x8 No.2,shear,0.27394,1.0,ratio,0.27394,D+0.6WW+,PS0,bent rafters give,NDS 3.4,
+J15,Members,North post 8x8 No.2,shear,0.2522,1.0,ratio,0.2522,D+0.6WW+,PN0,bent rafters give,NDS 3.4,
+J15,Racking,Rail XR100,"bending over 30 in, corner pressure",1510.3,6120.0,lb-in,0.24678,C&C,corner,-,Aluminum Design Manual,
+J15,Members,Field rafter 2x12,shear,0.24586,1.0,ratio,0.24586,D+0.45Wcc++0.75S,RF3,bent rafters grip,NDS 3.4,
+J15,Sway,"South posts, east-west","0.6 W with screw slip, against height/60",0.39887,1.7058,in,0.23383,D+0.6WW+,S,bent rafters give,ASSUMED limit,
+J15,Members,"North-south diagonal, pair of 2x8","one plank between spacers, bending and axial",0.21585,1.0,ratio,0.21585,D+0.6W180CA,DN2,bent rafters grip,NDS 3.9,spacers 40 in apart
+J15,Beams to posts,Beam on its seat block,bearing across the grain,78.02,378.55,psi,0.2061,D+0.6W180CA,PS0,post tops hold,NDS 3.10,
+J15,Members,"East-west diagonal, pair of 2x10","one plank between spacers, bending and axial",0.19673,1.0,ratio,0.19673,D+0.6WW-,DES0,bent rafters give,NDS 3.9,spacers 35 in apart
+J15,Sway,"Second-order effect, north-south","load x sway / (shear x height), against 0.10",0.018702,0.1,ratio,0.18702,D+0.45WE++0.75S,N,"post tops hold, bent rafters give",,all the load at the worst line's sway
+J15,Racking,L-foot and lag,pull down the slope,43.88,257.6,lb,0.17034,D+S,corner,-,IronRidge GF-1 letter x 0.7,along the rail where rails run up the slope: slip of rail and clamps has no published value
+J15,Members,Beam 3-2x12,shear,0.1591,1.0,ratio,0.1591,D+0.45Wcc++0.75S,BMS0,post tops hold,NDS 3.4,
+J15,Sway,"South posts, north-south","0.6 W with screw slip, against height/60",0.18303,1.7058,in,0.1073,D+0.6W0OB,S,bent rafters give,ASSUMED limit,
+J15,Sway,"North posts, north-south","0.6 W with screw slip, against height/60",0.18691,2.3596,in,0.079212,D+0.6W0OB,N,bent rafters give,ASSUMED limit,

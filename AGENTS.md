@@ -38,8 +38,9 @@ Resuming work in progress: read [RESUME.md](RESUME.md) for the state and the nex
 7. **Persist rules here.** Standing rules and guidelines go in this file, not only in a chat or a private note.
 8. **Tooling.** If a task needs software the dev container lacks, say so; the owner will rebuild the container. Do not work around
    a missing tool with an unreviewed substitute.
-9. **Farm access and construction (2026-12-29).** Prefer three open bays and east-west passage under each canopy when
-   the added cost and effort are reasonable. Compare alternatives using actual wheel and overhead clearances. Develop the design
+9. **Farm access and construction (2026-12-29, changed 2026-12-30).** Drive-through access is given up in exchange for
+   practical tractor parking, simpler construction and lower cost: at least one usable stall for the New Holland, in and reverse
+   out by the same opening; braces may cross the former routes; the outdoor lane for the Cat 420F stays. Compare alternatives using actual wheel and overhead clearances. Develop the design
    for review by the family's civil engineers before the family builds it with a backhoe and skid steer with a 36 in auger.
    The New Holland tractor is the minimum for access. Housing the Cat 420F is optional (O-18). Confirm equipment reach
    and any required approvals separately.
@@ -102,6 +103,8 @@ These were adopted while building the proposal. They are how the repository stay
   edge and spacing distance of those joints; a test fails if one is short. Add to it with every new steel part, and look at the drawing.
 - Pier rows of the study use shear and moment that act together, with their signs; a diagonal's foot is modelled where it can really land.
   The second-order share of sway (limit 0.10) is a row for every variant.
+- **The parking study** (`python -m canopy.parking_report`, about a minute; `canopy/parking*.py`, inputs in `design/parking.toml`) writes `docs/study/parking/`.
+  Run it after any change to its inputs, the loads or the timber values: `tests/test_parking.py` fails while the stored results do not match.
 - The open frame of the study (option D) is checked by `canopy/open_frame.py` with the steel parts in `design/open_frame.toml`: a concept, not approved for fabrication.
 - Where a load path is replaced, rows for parts that are no longer there are marked not applicable (`study.applies`), and the
   checks the new parts still need are named beside the count of failing rows.

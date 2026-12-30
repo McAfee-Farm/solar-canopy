@@ -1,105 +1,98 @@
-# Revised results for Astra's independent review
+# Parking study: results for Astra's independent review
 
-Date: 2026-12-30. This answers [round 12](docs/review.md) and items W-10 and W-11, and replaces the earlier hand-over of the same date. It is a
-summary written by hand: where it differs from the generated documents, those govern. This is not a stamped design and the author is not a
-licensed engineer.
+Date: 2026-12-30. This answers [CLAUDE_PARKING_HANDOFF.md](CLAUDE_PARKING_HANDOFF.md) and replaces the earlier hand-over about options A to D. It is a summary
+written by hand: where it differs from the generated documents, those govern. This is not a stamped design and the author is not a licensed engineer.
 
-**Your main finding was right, and it reverses the round 11 recommendation.** With the omitted braces really gone, option A cannot stand on hinged bases
-that are free to twist: it is a mechanism. B stands but fails its limits. The preference for A is withdrawn, the construction hold stays, and the owner has not been
-asked to choose.
+**One layout is worth your time: F15.** Four rows of five panels laid sideways at 15 degrees, eight posts per canopy, three tractor stalls entered from the north. It uses
+stock timber and rated hardware, no custom steel, and costs about $44,850 for both canopies. All 52 of its check rows are at or under 1.00.
 
-A new open frame, option D, needs no twist or moment resistance from the bases and has no checked row above 1.00. It is a concept, costs about $30,000
-more than the filed design on guessed prices, and needs your review before anyone relies on it.
+**It is not ready to build, and the pass is thin.** The post base is at 0.98. When the green posts dry and leave a gap at the beam joint, it is estimated at 1.08 to 1.10. The construction
+hold stays. The owner has not been asked to approve anything, and F15 needs the owner to accept 15 degrees in place of 22.5.
 
 ## Results
 
-Adopted loading, limit 1.00, cost for both canopies. All but the filed frame are at 96 in clear.
+Same loading and same scope for all, auger from the farm. Costs are estimates for both canopies, without family labour.
 
-| Option | Post base, bases hold twist | Post base, bases free to twist | Rows above 1.00 | Cost |
-|---|---:|---|---|---:|
-| Filed frame | 1.42 | not run | 10 | $43,045 |
-| C: three open bays and passage, filed kind of bracing | 1.57 | 1.59 | 18 (24 if free) | $44,160 |
-| B: three stalls, a diagonal in every bent | 0.95 | 1.54; 1.06 if the rafters grip the posts rigidly | 1 (8 if free, 4 with grip) | $45,300 |
-| A: two stalls, middle bay braced | 0.65 | mechanism; 1.94 and 2.03 on the bases' bending stiffness alone | 1 | $44,080 |
-| D: three open bays and passage, 8x8 No.1 posts | no moment base | designed for it | 0 | $73,530 |
-| D with 10x10 No.2 posts | no moment base | designed for it | 0 | $83,308 |
+| Option | Tractor stalls per canopy | Room to get off | Rows above 1.00 | Post base | Cost | Energy a year |
+|---|---:|---:|---:|---:|---:|---:|
+| **F15**: 4 x 5 sideways, 15°, eight posts | 3 | 24 in | 0 of 52 | 0.98 | $44,847 | 26,429 kWh |
+| J15: the same on six posts | 2 | 44 in | 1 of 52 | 1.15 | $39,535 | 26,429 kWh |
+| F20 / F22: F15 at 20° / 22.5° | 3 | 24 in | 2 / 3 | 1.21 / 1.35 | about $45,000 | 26,972 / 27,185 kWh |
+| E15 to E22: panels as they are now | 0: tail 18 to 23 in outside the roof | | 1 to 3 | 1.08 to 1.47 | about $43,400 | 26,448 to 27,205 kWh |
+| G, H: one bay braced across the front | 2 or 1 | | 2 to 9 | 1.40 to 2.02 | $39,100 to $44,700 | as F |
+| Design as filed | drive-through | | 10 | 1.42 | $41,795 | 27,205 kWh |
+| Option D, custom steel | drive-through | | 0 | none | $72,280 | 27,205 kWh |
 
-- **The row counts are not like for like.** D has its own list of checks, and its piers are checked separately. The diagonals' end joints and pier anchors in A and B are not
-  designed, so those have no rows.
-- **A and B have further problems.** Their post-top screws are at 1.48 and 1.36 even when the bases hold. Their pier uplift is 1.05 and 1.03 of the pier's own weight, so both
-  depend on skin friction from untested soil.
-- **Your round 12 figures** (0.631, 2.205, 2.376, 0.979 and 1.596) reproduced exactly on the round 11 code. The figures above differ because the loads, diagonal feet,
-  effective lengths and pier moments were corrected too.
+- **Cost:** F15 is about $3,050 more than the filed bill, but the filed frame fails. It is about $27,400 less than D. A plain ground mount would be about $18,200, with no cover.
+- **Extra stalls** are almost free (about $280). Eight posts instead of six cost about $5,300.
+- **Tilt** costs 776 kWh a year (2.9 %) and 8.5 % from December to February.
 
-## Round 12 findings
+## What takes F15 over 1.00
 
-| Finding | State |
-|---|---|
-| F12-1 omitted braces | Corrected: absent members are not built |
-| F12-2 projected wind areas | Corrected, with a force and moment balance test |
-| F12-3 effective lengths and moment extremes | Corrected |
-| F12-4 diagonal checks and prices | Corrected |
-| F12-5 pier torque and shared joints | **Partly.** Signed moments and torque are in. The top joint that two diagonals share in A is not solved, nor are splitting and slip there |
-| F12-6 erection stability | Claim withdrawn. The erection stages are not worked out |
-| A12-1 driving interval | Corrected: green is drawn only inside the allowed interval, and both intervals are exported |
+| If | Highest row |
+|---|---:|
+| Wind also counts on the ribs inside the roof (E-18) | 1.22 |
+| The rafters shelter each other less, 0.50 instead of 0.30 (E-9) | 1.13 |
+| The cleats have the play of a dried post (E-22) | 1.08 (author), 1.10 (reviewer) |
+| The post base is half as stiff again as published | 1.04 |
+| The roof is built just under 15° and takes the 20 psf snow minimum | 1.02 |
+| Screws in green posts take the 0.4 wet factor (E-2) | 1.64 at the north post tops |
+| The doubled soil pressure is not allowed (E-7) | 7.9 ft of pier needed, 6.5 ft drawn |
 
-## Option D
+## What needs your check most
 
-Beams, braces and posts lie in one plane, so the wind no longer turns the posts. Purpose-made steel joins them: a rocking base shoe, a post-head sleeve, brace brackets, beam
-hangers and short steel east-west braces. See [the joint sketch](docs/study/D1_joints_d_open_8x8.png) and [study section 9](docs/study/comparison.md).
+1. **The beam-to-post joint.** The first version would have split the end posts at the beam bolts, and no row said so. Now the bolts sit in level slots and carry lift only, and screwed cleats push on the sides of
+   the post. See the [joint sheet](docs/study/parking/F15_joint.png). Is this sound, and is there a simpler joint without the drying gap?
+2. **The last corrections, which no second person has seen:** cleat bearing, slot length, turning on the bolts, the beam's axial offset, the extra post-top run and the play estimate (findings F15-8 to F15-13).
+3. **Stability.** The frame stands on hinged bases that are free to twist, but only because the bent rafters hold the post heads. With next to no hold it fails at 2.36.
+4. **The post base sum,** taken with the published stiffness: lift or load 0.30, shear about a third, moment about a third. It governs every option.
+5. **Wind:** open single-slope coefficients at 15 degrees with a parked tractor as obstruction, and the drag on framing.
+6. **Rails up the slope.** IronRidge neither requires nor forbids it, gives no slip value along the rail, and its certification does not cover open roofs.
+7. **The parking claim.** F15's 24 in to get off narrows to 19 in at the piers. This decides between F15 and J15.
 
-- **Tightest row:** the field rafter at 0.96. Posts are at up to 0.75.
-- **Limited reserve:**
-  - Wind on every rib inside the roof depth takes one row to 1.07 with 8x8 posts; none exceeds 1.00 with 10x10.
-  - Ordinary No.2 8x8 posts fail at 1.28.
-  - One post-head bolt carrying all the load would be at 1.12 (8x8).
-  - Pier embedment is 0.74 with the doubled soil pressure and 1.03 without.
-- **Access:** the bare T2410 passes every bay from both sides and the passage, after driving allowances. The least room left is 2.2 in overhead at the south entries and 4.8 in of side range
-  in the passage. See [the access drawing](docs/study/A1_access_d_open_8x8.png).
-- **Cost:** about 4,700 lb of steel at an assumed $7 per pound. At $4 or $10 the total moves by about $14,000 either way. No fabricator or timber yard has quoted.
-- **Not designed:** welds, prying, anchor rods and concrete breakout, tolerances, erection and temporary bracing. The roof seats and ties are taken from the wide C frame.
+## Reviews so far
 
-## Where to start
+Two separate AI reviewers looked at the work. Their findings and status are in [docs/review.md](docs/review.md), round 15.
 
-Two separate AI reviewers checked this work. One re-solved the frames. The other checked D's joints three times and found real faults in the first two sets, since redrawn.
-These points most need your eyes:
+- **Frame, twice:** the first look overturned the first "all rows pass". Seven findings, then six more on the corrections.
+- **Parking, cost, energy and field sheet, once:** ten findings, all corrected. The main one: the room to get off had been overstated by 5 in.
 
-1. **D's last change, which no reviewer has seen:** the east-west post plate went from 3/8 to 1/2 in after its bending was found understated; the row is now 0.64. D's sensitivity runs
-   with the redrawn joints were not reviewed either.
-2. **D's stability:** whether knee braces alone, on hinged bases, are an acceptable system in both directions, and whether a post rocking on a 3 in bar is an acceptable hinge.
-3. **D's post buckling lengths:** 165 to 224 in for the 8x8, from a plane-frame calculation in [buckling.py](canopy/buckling.py).
-4. **The mechanism result for A,** since it decides the comparison.
+Not designed or checked: pier cage and anchors in the 20 in square top, frost, beam plies and strap screws, screw groups at the diagonals' ends against turning, stages of erection, vehicle impact, guards for the diagonals.
 
-## Recommendation, for your review
+## Remaining decisions
 
-If D holds up, develop it and get the steel quoted. It is the only option here that keeps the three open bays and the passage the owner prefers, and the only one within the limits
-checked without twist resistance from the bases. If the price is out of reach, B is the better fallback, with its beams and east-west braces brought into the posts' plane; that
-version has not been run. A should not be developed as it stands.
+- **Owner,** after your review: 15 degrees (O-19); three narrow stalls or two wide ones (O-20); the measurements in the [field sheet](docs/study/parking/field_sheet.md) (O-18).
+  A tractor longer than 152 in with what stays on it, wider than 79 in at the wheels, or a wish for more room to get off would change the recommendation.
+- **Engineer:** E-2, E-7, E-9, E-18, E-22.
+- **Makers:** Simpson, stiffness and interaction of the MPB88Z; IronRidge (M-6); Aptos (M-10).
+- **Package:** W-14.
 
-## Verification
+If F15 fails your review, the smallest next step is a softer or better documented base figure from Simpson. After that, a second diagonal pair crossing the first in each partition, which has not been run.
 
-- All 140 tests pass. Lint, `git diff --check` and the strict site build are clean. Three round 11 tests were rewritten because they described behaviour this round replaced.
-- Two runs of `python -m canopy.report` gave identical files. It exits with an error on purpose while the hold stands.
-- `python -m canopy.study` regenerates the comparison in about five minutes.
-- The bill of materials, cut lists, 3D model and build guide still describe the filed design and carry the hold.
-- The makers' PDFs behind study section 7 have not been opened by the author: the dev container needs `poppler-utils`.
-- Nothing is committed or staged. The earlier uncommitted changes are preserved.
-
-## Still open
-
-Details are in [docs/open_questions.md](docs/open_questions.md).
-
-- **Owner:** O-17 (no choice asked yet), O-18 (the tractor's real width and height, ground fall, auger reach), O-3 (test hole).
-- **Engineer:** E-7 (soil), E-18 (wind loading), E-19 (base stiffness), E-20 (load sharing in bent pairs), E-21 (D's steel).
-- **Package:** W-8, W-10 (your check, and the shared joint in A), W-11 (your check), W-12 (quotes and erection stages for D).
-
-## Where to look
+## Changed files
 
 | What | Where |
 |---|---|
-| Findings, both reviewers' results and their status | [docs/review.md](docs/review.md), round 13 |
-| Comparison of the options | [docs/study/comparison.md](docs/study/comparison.md) |
-| Every check row of every variant | [docs/study/rows.csv](docs/study/rows.csv) |
-| Variants and D's steel parts | [design/variants.toml](design/variants.toml), [design/open_frame.toml](design/open_frame.toml) |
-| Frame model, checks and study code | [frame.py](canopy/frame.py), [design.py](canopy/design.py), [study.py](canopy/study.py), [open_frame.py](canopy/open_frame.py) |
-| New tests | [tests/test_round12.py](tests/test_round12.py) |
+| Inputs | [design/parking.toml](design/parking.toml) (new). `params.toml`, `variants.toml`, `equipment.toml` unchanged |
+| Geometry, clearances, frame model | [canopy/parking.py](canopy/parking.py) (new) |
+| Checks | [canopy/parking_checks.py](canopy/parking_checks.py) (new) |
+| Costs, energy, runs, text, drawings | [parking_report.py](canopy/parking_report.py), [parking_doc.py](canopy/parking_doc.py), [parking_draw.py](canopy/parking_draw.py) (new) |
+| Solar model | [canopy/solar.py](canopy/solar.py): `simulate` accepts another geometry; default unchanged |
+| Results | [docs/study/parking/](docs/study/parking/comparison.md) (new): comparison, field sheet, CSV, JSON, DXF, SVG, PNG |
+| Tests | [tests/test_parking.py](tests/test_parking.py) (new) |
+| Records | `docs/review.md`, `docs/open_questions.md`, `AGENTS.md` (rule 9 and the study command), `README.md`, `RESUME.md`, `mkdocs.yml` |
+
+## Reproduce
+
+Run from the repository root with `/opt/venv/bin/python`.
+
+| Command | Result on 2026-12-30 |
+|---|---|
+| `python -m canopy.parking_report` | About a minute. A second run gave identical files |
+| `python -m pytest -q` | Before the work: 140 passed. After: 163 passed (23 new), run as one process per test file; no failures |
+| `ruff check canopy tests` | Clean |
+| `python -m canopy.report` | Exits with an error on purpose: the filed design has 10 rows above 1.00. **Not byte-identical on this machine:** six filed files name the mirror-image member (PS1 for PS2) where two are equal, with the same ratios; one reaction moves in its last digit and one picture (`step_22.png`) changes slightly. The committed versions were put back |
+| `python -m canopy.study` | Not run again: its inputs did not change, and `tests/test_study.py` confirms the stored results match them |
+| `python -m canopy.site`, then `mkdocs build --strict` | Builds in strict mode without an error |
+
+A passing test suite does not clear the hold. Nothing was ordered or sent. The work was committed to `design-development` at the owner's request, for this review; `main` is untouched.

@@ -42,11 +42,11 @@ def horizon_elevation_deg(sun_az_deg, p: P, array_height_ft: float, setback_ft: 
     return np.degrees(np.arctan2(max(t.height_ft - array_height_ft, 0.0), dist))
 
 
-def simulate(p: P, tilt=None, azimuth=None, shading=True, setback_ft=None, bifacial=True) -> P:
-    """Hourly simulation of the whole array (all modules). Returns energy in kWh."""
+def simulate(p: P, tilt=None, azimuth=None, shading=True, setback_ft=None, bifacial=True, g: P | None = None) -> P:
+    """Hourly simulation of the whole array (all modules). Returns energy in kWh. g: another geometry than the design's (parking study)."""
     tilt = p.layout.tilt_deg if tilt is None else tilt
     azimuth = p.layout.azimuth_deg if azimuth is None else azimuth
-    g = geometry.build(p)
+    g = geometry.build(p) if g is None else g
     w = weather(p)
     lat, lon = p.site.latitude_deg, p.site.longitude_deg
     sp = pvlib.solarposition.get_solarposition(w.index, lat, lon, altitude=p.site.elevation_ft * 0.3048)

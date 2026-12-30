@@ -1,0 +1,270 @@
+# Inputs of the parking study:  python -m canopy.parking_report     (results: docs/study/parking/)
+#
+# Each [[concept]] is a braced shed open to the north: panels on a south slope, tractor in from the high side and out the same way.
+# NONE OF THESE IS AN APPROVED CONSTRUCTION DIMENSION. The design as filed is design/params.toml and is not changed by this file.
+# Loads, ratings and lumber values come from params.toml, materials.toml and the adopted loading of variants.toml.
+# Lengths in inches. x east, y north, z up; x = 0 is the middle of a canopy, y = 0 the low end of the rafters.
+
+[common]
+clear_height_in = 90.0              # under the south (low) beam, as in the design as filed
+beam_from_rafter_end_in = 10.0      # beam centreline to the rafter's end, along the slope
+rafter_seat_in = 3.5
+seat_block_length_in = 16.0
+pedestal_square_in = 20.0           # square top of each pier, from pedestal_below_grade_in up: the least ESR-3050 Fig. 11A allows. Keeps wheel room between piers
+pedestal_below_grade_in = 6.0
+pier_dia_in = 36.0                  # the auger on the farm
+form_tube_length_in = 0.0           # concrete against soil below the pedestal; no smooth tube (frost grip is then a question for the engineer, E-10)
+diagonal_ns = "2x8"                 # the same north-south: narrower, so that its foot can sit lower (its height bends the post base)
+screw_rows_ns_in = [-1.5, 1.5]      # and with two rows of screws, for the same reason
+diagonal = "2x10"                   # east-west; full-height diagonals: a pair, one on each opposite face of the posts, with 8x8 offcuts as spacers
+diagonal_spacers = 3                # spacers along each pair, evenly spaced
+roof_diagonal = "2x6"               # flat under the rafters, screwed to an 8x8 offcut between the bent rafters at each end
+foot_ns_in = 18.5                   # joint centre on the north post above grade, north-south diagonals. Low, because its height bends the post base;
+                                    # the plank's lowest corner is cut level 1/2 in above the base's steel sleeve
+foot_ew_in = 20.0                   # on the south posts, east-west diagonals
+foot_ew_front_in = 36.0             # on the north posts: above the foot of the north-south diagonal
+screw_ns_length_in = 3.5            # Simpson SDS 1/4 x 3-1/2 north-south: short enough to miss the bolts on the post's centreline
+screw_ns_lb = 340.0                 # ESR-2236 Table 3, 1-1/2 in side member, reference value
+screw_ew_length_in = 4.5            # SDS 1/4 x 4-1/2 east-west: these joints lie below the seat blocks and their bolts
+screw_ew_lb = 350.0
+screw_columns_in = [-2.0, 2.0]      # across the post: at least 1-1/2 in to each edge of the post and 1 in to the plank's (ESR-2236 Table 4A)
+screw_rows_in = [-3.0, 0.0, 3.0]    # up the post
+diagonal_end_past_screw_in = 3.0    # along the grain, load along the grain (ESR-2236 Table 4A)
+post_top_screws_each_side = 6       # SDS25412, each bent rafter to the post (as filed)
+roof_diagonal_screws = 4            # SDS25412 at each end, into the offcut
+roof_block_length_in = 13.0         # offcut between the bent rafters, against the post
+roof_block_screws_each_side = 6     # SDS25412 through each bent rafter into the offcut
+field_seat_toe_nails = 4            # 16d, as filed
+ties_per_field_seat = 2             # H10AZ, as filed
+beam_bolts_per_end = 3              # 3/4 in, one vertical row, in level slots through the beam: they hold it down and against the post, never east-west
+beam_bolt_spacing_in = 2.625        # leaves 4 diameters to the beam's lower edge, which is the loaded one under uplift (NDS Table 12.5.1C)
+beam_slot_half_in = 0.375           # slot reaches this far past the bolt each way; no more, or the bolt is nearer than 2 diameters to a butted beam end
+post_shrink_ratio = 0.04            # a green 8x8 across its width, half of it on each side; as filed
+slot_other_in = 0.195               # ASSUMED: turning of the joint 0.03, screw slip 0.01, play in the post's hole 0.03, error of layout 1/8
+cleat_length_in = 15.0              # 2x10 offcut, grain level, 1/8 in below the beam's underside to clear the bent rafters, screwed to the beam's post side hard against each side of the post: takes the east-west push
+cleat_screw_columns = 4             # SDS25412, 3 in apart
+cleat_screw_rows = 3
+cleat_height_in = 9.25              # its square end bears on the post; with the push off the middle only part of the height bears
+cleat_offset_in = 2.0               # ASSUMED: the push may act this far above or below the middle
+seat_block_bolts = 3
+lfoot_spacing_in = 30.0             # rails that run up the slope: L-feet along each rafter
+wheel_stop_clear_in = 2.0           # vehicle to the nearest thing behind it, with a wheel stop
+
+[parking]                           # room a person needs
+walk_in = 20.0                      # ASSUMED: least clear width beside a parked tractor to step down and walk out sideways
+car_door_in = 24.0                  # ASSUMED: a car door opened far enough to get out, one side
+nose_to_rear_axle_in = 99.0         # ASSUMED from the wheelbase of 74.8 in: decides how far out the turn has to end. Measure it
+turn_radius_in = 156.0              # ASSUMED (13 ft): outside turning radius of the tractor, no figure found. Measure it (O-18)
+apron_ft = 30.0                     # level ground north of the front drip line to turn in and straighten up
+
+[[car]]
+key = "pickup"
+name = "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)"
+source = "Ford technical specifications 2024: length 232.0, width 79.9 without mirrors, 83.6 mirrors folded, height 77.1 in"
+length_in = 232.0
+width_in = 83.6
+height_in = 77.1
+
+[[car]]
+key = "crossover"
+name = "Compact crossover (2024 Honda CR-V)"
+source = "Honda specifications 2024: length 184.8, width 73.5, height 66.5 in; mirrors ASSUMED 4 in each side"
+length_in = 184.8
+width_in = 81.5
+height_in = 66.5
+
+# --------------------------------------------------------------------------- concepts
+# layout "portrait": 2 rows of 10, rails east-west on four lines. "landscape": 4 rows of 5, rails up the slope on every second-point rafter.
+# posts_x: post lines. rear, front: bays (numbered from 0, west) with a diagonal on the south or north post line. roof: bays with a flat roof diagonal.
+
+[[concept]]
+id = "E22"
+group = "E"
+title = "Panels as now (2 rows of 10 upright), braced rear with its middle bay open"
+layout = "portrait"
+tilt_deg = 22.5
+rafter_length_in = 144.0
+posts_x = [-211.5, -70.5, 70.5, 211.5]
+beam_end_x = 230.5
+rear = [0, 2]
+front = []
+roof = [0, 1, 2]
+blocking_lines = 2
+edge_plies = 1
+pier_depth_in = 78.0
+
+[[concept]]
+id = "E20"
+group = "E"
+title = "Panels as now, braced rear, 20 degrees"
+like = "E22"
+tilt_deg = 20.0
+
+[[concept]]
+id = "E15"
+group = "E"
+title = "Panels as now, braced rear, 15 degrees"
+like = "E22"
+tilt_deg = 15.0
+
+[[concept]]
+id = "F22"
+group = "F"
+title = "4 rows of 5 laid sideways, eight posts, three stalls"
+layout = "landscape"
+tilt_deg = 22.5
+rafter_length_in = 184.0
+posts_x = [-171.02, -57.34, 57.34, 171.02]   # each under a rail line
+beam_end_x = 190.1
+rear = [0, 1, 2]
+front = []
+roof = [0, 1, 2]
+blocking_lines = 3
+edge_plies = 1
+pier_depth_in = 78.0
+
+[[concept]]
+id = "F20"
+group = "F"
+title = "4 rows of 5 laid sideways, eight posts, three stalls"
+like = "F22"
+tilt_deg = 20.0
+
+[[concept]]
+id = "F15"
+group = "F"
+title = "4 rows of 5 laid sideways, eight posts, three stalls"
+like = "F22"
+tilt_deg = 15.0
+
+[[concept]]
+id = "G22"
+group = "G"
+title = "As F, one end bay braced across the front instead of roof bracing: two stalls"
+like = "F22"
+rear = [0, 1, 2]
+front = [0]
+roof = []
+
+[[concept]]
+id = "G15"
+group = "G"
+title = "As F, one end bay braced across the front instead of roof bracing: two stalls"
+like = "G22"
+tilt_deg = 15.0
+
+[[concept]]
+id = "H22"
+group = "H"
+title = "4 rows of 5, six posts, one wide stall, the other bay braced across the front"
+edge_plies = 2                      # the outermost rafter stands alone beyond the end post and takes the wind on the roof's edge
+like = "F22"
+posts_x = [-133.46, 0.0, 133.46]   # end posts under a rail line, the middle one between two
+rear = [0]
+front = [0]
+roof = []
+
+[[concept]]
+id = "H15"
+group = "H"
+title = "4 rows of 5, six posts, one wide stall, the other bay braced across the front"
+like = "H22"
+tilt_deg = 15.0
+
+[[concept]]
+id = "J22"
+group = "J"
+title = "4 rows of 5, six posts, two wide stalls"
+like = "H22"
+rear = [0, 1]
+front = []
+roof = [0, 1]
+
+[[concept]]
+id = "J15"
+group = "J"
+title = "4 rows of 5, six posts, two wide stalls"
+like = "J22"
+tilt_deg = 15.0
+
+# --------------------------------------------------------------------------- what is run on the concept carried forward
+[selected]
+id = "F15"
+draw = ["F15", "J15", "E22"]        # plan and section; all sheets for the selected one
+
+[[sensitivity]]
+key = "ribs"
+name = "North-south wind also on the panel edge and the blocking inside the roof's depth (E-18)"
+opts = { ribs = true }
+
+[[sensitivity]]
+key = "shelter"
+name = "Rafters behind the windward one at 0.50 of full drag instead of 0.30 (E-9)"
+opts = { shelter = 0.5 }
+
+[[sensitivity]]
+key = "snow_20"
+name = "Snow of 20 psf on the roof, the least ASCE 7 asks for below 15 degrees, together with wind (a roof built a little flat)"
+extra = { "design_criteria.snow_ct" = 1.42857 }
+
+[[sensitivity]]
+key = "no_grip"
+name = "Bent rafters with a hundredth of their sideways stiffness: next to no hold on the posts' twist"
+opts = { weak = 0.01 }
+
+[[sensitivity]]
+key = "soft_base"
+name = "Post base half as stiff as published (it attracts less)"
+extra = { "connectors.mpb_rot_stiffness_lbin_per_rad" = 2757500 }
+
+[[sensitivity]]
+key = "stiff_base"
+name = "Post base half as stiff again as published"
+extra = { "connectors.mpb_rot_stiffness_lbin_per_rad" = 8272500 }
+
+[[sensitivity]]
+key = "lost_ew"
+name = "The west rear diagonal missing"
+opts = { drop = ["DES0"] }
+
+[[sensitivity]]
+key = "lost_ns"
+name = "One interior north-south diagonal missing"
+opts = { drop = ["DN1"] }
+
+[[sensitivity]]
+key = "six_posts_soft_base"
+concept = "J15"
+name = "J15 (six posts), post base half as stiff as published"
+extra = { "connectors.mpb_rot_stiffness_lbin_per_rad" = 2757500 }
+
+[[sensitivity]]
+key = "low_beam"
+name = "82 in under the south beam instead of 90 (the tractor still fits; needs the owner's word)"
+common = { clear_height_in = 82.0 }
+
+[cost]                              # USD, budget guesses like the bill of materials (W-4); quantities from the geometry, unit prices from canopy/bom.py
+sds_short_usd = 0.95                # SDS 1/4 x 3-1/2, ASSUMED just under the 4-1/2 in screw of the bill
+pedestal_form_usd = 30.0            # ASSUMED: plywood box form for each square pier top, reused
+waste = 1.05                        # hardware spares
+extra_lug_usd = 9.0
+missing = ["wheel stops and gravel floor of the stalls", "guards for the diagonals and posts", "spoil removal", "a deeper reach for the auger if the farm's will not go to depth", "sales tax and delivery", "permit and engineer's fees"]
+
+[ground_mount]                      # benchmark only: no cover, no parking
+source = "sunwatts.com, IronRidge ground mount kit for 40 panels, page read 2026-12-30 (order-by date without a year)"
+kit_usd = 8200.0
+shipping_usd = 1000.0
+concrete_yd3 = 4.6
+
+[hours]                             # family labour, person-hours per piece. ASSUMED, for comparing options with each other only
+pier = 6.0
+post = 3.0
+beam_ply = 0.8
+rafter = 1.2
+block = 0.3
+diagonal_pair = 4.0
+knee_brace = 1.5
+roof_diagonal = 1.5
+panel = 0.8
+rail = 1.0
+common = 160.0                      # trench, wiring, layout, clean-up: the same for all

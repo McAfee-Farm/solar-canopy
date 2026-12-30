@@ -1,0 +1,11 @@
+key,concept,name,rows_over_1,max_ratio,governing
+ribs,F15,North-south wind also on the panel edge and the blocking inside the roof's depth (E-18),1,1.2164,"Simpson MPB88Z: axial, shear and moment added"
+shelter,F15,Rafters behind the windward one at 0.50 of full drag instead of 0.30 (E-9),4,1.1327,"Simpson MPB88Z: axial, shear and moment added"
+snow_20,F15,"Snow of 20 psf on the roof, the least ASCE 7 asks for below 15 degrees, together with wind (a roof built a little flat)",1,1.0204,Field rafter 2x12: bending and axial together
+no_grip,F15,Bent rafters with a hundredth of their sideways stiffness: next to no hold on the posts' twist,5,2.3567,"North posts, east-west: 0.6 W with screw slip, against height/60"
+soft_base,F15,Post base half as stiff as published (it attracts less),0,0.95934,Field rafter 2x12: bending and axial together
+stiff_base,F15,Post base half as stiff again as published,1,1.0382,"Simpson MPB88Z: axial, shear and moment added"
+lost_ew,F15,The west rear diagonal missing,8,1.4113,"Simpson MPB88Z: axial, shear and moment added"
+lost_ns,F15,One interior north-south diagonal missing,7,2.7751,"Bent rafters to the south posts: worst screw, with the turning the tight group holds"
+six_posts_soft_base,J15,"J15 (six posts), post base half as stiff as published",1,1.0212,"Simpson MPB88Z: axial, shear and moment added"
+low_beam,F15,82 in under the south beam instead of 90 (the tractor still fits; needs the owner's word),0,0.96684,"Simpson MPB88Z: axial, shear and moment added"

@@ -1,0 +1,18 @@
+point,east_ft,south_of_front_drip_ft,note
+front corner W,-15.82,0.0,drip line of the panels
+rear corner W,-15.82,14.5,drip line of the panels
+front corner E,15.82,0.0,drip line of the panels
+rear corner E,15.82,14.5,drip line of the panels
+post N1,-14.25,1.15,"pier centre, 36 in hole, 20 in square top"
+post N2,-4.78,1.15,"pier centre, 36 in hole, 20 in square top"
+post N3,4.78,1.15,"pier centre, 36 in hole, 20 in square top"
+post N4,14.25,1.15,"pier centre, 36 in hole, 20 in square top"
+post S1,-14.25,13.35,"pier centre, 36 in hole, 20 in square top"
+post S2,-4.78,13.35,"pier centre, 36 in hole, 20 in square top"
+post S3,4.78,13.35,"pier centre, 36 in hole, 20 in square top"
+post S4,14.25,13.35,"pier centre, 36 in hole, 20 in square top"
+stall 1: nose stop,-9.52,12.74,nearest the nose may come
+stall 2: nose stop,0.0,12.74,nearest the nose may come
+stall 3: nose stop,9.52,12.74,nearest the nose may come
+apron edge W,-15.82,-30.0,level ground to here
+apron edge E,15.82,-30.0,level ground to here

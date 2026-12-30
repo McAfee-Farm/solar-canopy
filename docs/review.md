@@ -36,6 +36,7 @@ state. Keep it current: when a finding is resolved, or a new review is run, chan
   missing from the brace steps). See [Round 6](#round-6-narrow-structural-check-and-first-review-of-the-build-guide).
 - Rounds 8 to 10 and 12 are the independent reviewer's own reviews of the design and of the study. Rounds 11 and 13 (2026-12-29 and 30) are the author's answers, each
   with two reviewers for the changed work. **Round 13 withdraws round 11's preference for option A.** See [Round 13](#round-13-2026-12-30-corrections-after-round-12-and-an-open-frame-on-hinged-bases).
+- Round 14 is the independent reviewer's. Round 15 (2026-12-30) is the [parking study](study/parking/comparison.md) and its reviews.
 - Where a later round replaced an earlier fix, the earlier row says so and points to the later one.
 
 Status words used below:
@@ -65,6 +66,7 @@ Status words used below:
 | Round 8 to 10, decision review and framing trials | see the rounds | Hold on construction; trials now stored as code |
 | Round 11, frame, loads and study | 6 major, 6 minor, wording | **The filed design fails with wind on its framing; no alternative is ready.** The study's first conclusions were wrong in three places and were corrected: option A has the most reserve, one-sided diagonals do not work, and the reliance on base twist is a range. See round 11 below and the [study](study/comparison.md) |
 | Round 11, access study | 2 major, 3 moderate, 2 minor | Every opening reproduced. The drawing no longer calls a bay passable without driving room |
+| Round 15, parking study: frame (twice), and parking, cost and field sheet | 7 confirmed, then 6 on the corrections; 10 on parking and documents | The first version of F15 failed a check that had not been run (post splitting at the beam bolts). Joint redesigned. **All rows of F15 are at or under 1.00 again, but the post base is estimated at about 1.1 while the cleats have play. Open before building** |
 
 What the first round changed, in one list: the posts are no longer notched (the beam sits on a bolted seat block on the outer
 post face); threaded rod became full-shank bolts; the bent rafters got a third bolt and a joint check for the real force; the
@@ -1031,6 +1033,54 @@ This review did not repeat the full sensitivity study or verify vehicle drawings
 | F14-2 D gravity and geometry | The steel list totals about 2,337 lb per 8x8 canopy including shoes at supports. The frame uses timber density even for the east-west brace proxy and does not assign the individual steel weights. The 8x8 plane buckling lengths reproduce, but the south beam axis in the plane model is about 11 in below the 3D model axis (beam centre versus rafter axis). Open under W-13. |
 | F14-3 D brace ends | The revised south plate ratio of 0.64 reproduces under the stated assumptions. The tube length in welded_end and plates exceeds the clear length in placements by about 1.24 in. End rotations can cancel in the fixed-end expression. Check partial and released saddle restraint too. The nominal socket has only 0.075 in each side before welds, coatings and tolerances. Open under W-13 and E-21. |
 | F14-4 D cost | The hanger and east-west brace bolt allowances each count 36 per canopy. Each appears to require 24 beam bolts and 16 shared post bolts. The difference across both canopies is 16 bolts, about $144 at the study allowance. Open under W-13. |
+
+## Round 15 (2026-12-30) — parking study: braced sheds entered from the north
+
+The owner gave up drive-through access for practical tractor parking, simpler construction and lower cost. The author's answer is
+[study/parking/comparison.md](study/parking/comparison.md), from `python -m canopy.parking_report`. Three reviews by two separate AI reviewers followed: the frame,
+the frame again after its corrections, and parking, cost and the field sheet. They were given inputs and outputs, not the author's conclusions. None is a licensed engineer.
+**The construction hold remains. The design as filed is unchanged.**
+
+### Frame, first look
+
+| Finding | What was wrong | Status |
+|---|---|---|
+| F15-1 | No splitting check on the posts at the beam bolts under east-west force: 1.30 as modelled, about 2 with the joint modelled right (NDS 3.4.3.3, one bolt row on the centreline near the post's end) | Joint redesigned: bolts in level slots carry lift only, cleats screwed to the beam bear on the post's sides. Holds only while the bolts stay clear of the slot ends |
+| F15-2 | The end posts and beams worked as a stiff portal that three bolts cannot give (bolts at 6.2) | Corrected: hinge about the bolts, at the beam's real height |
+| F15-3 | "Bases hold" was not run with rafters that give: post base 0.96 became 1.02 | Run added. Partition diagonals changed to 2x8 with two rows of screws, so that their foot sits lower: 0.98 |
+| F15-4 | Bolts 2-5/8 in from the loaded beam edge, 3 in needed | Spacing 2-5/8 in, geometry factors applied, placement test corrected |
+| F15-5 | Splitting at the diagonals counted the post's whole breadth, though the screws do not cross it | Only the breadth reached is counted. Longer screws east-west |
+| F15-6 | The turning that tight post-top screws attract was left out | Runs and row added: 0.94 |
+| F15-7 | East-west force left out of the rafter seats | Added: 0.80 |
+
+### Frame, second look at the corrections
+
+| Finding | What was wrong | Status |
+|---|---|---|
+| F15-8 | Green posts shrink away from the cleats (0.15 in a side). The reviewer estimates the post base at 1.10, the author at 1.08 | **Open before building** (E-22). Printed beside the row in the study; shims after drying |
+| F15-9 | Cleat bearing assumed even pressure while the screws assumed a push 2 in off the middle: 2.06 | Corrected: full-height end, pressure on the part that bears: 0.78 |
+| F15-10 | Slots had almost no spare length; a bolt that touches brings the splitting back (1.87) | Slots 3/8 in each way with a placement test that adds up the movements. Uplift on a slot is outside the NDS hole rules (E-22) |
+| F15-11 | Post tops held, with rafters giving, was not run: 0.94 | Run added |
+| F15-12 | Turning on the beam bolts not checked | Row added: 0.48 |
+| F15-13 | Beam axial force taken 11 in too high | Added to the beam's moment: 0.77 |
+
+The changes for F15-8 to F15-13 have not been looked at by a second person. Still open from both looks: side load on the piers without the doubled soil pressure needs about 7.9 ft
+against 6.5 ft (E-7); turning held by the screws at the diagonals' ends; the MPB88Z on a 20 in square top (M-1); the code reports' PDFs could not be opened by the reviewer.
+
+### Parking, cost, energy and documents
+
+| Finding | What was wrong | Status |
+|---|---|---|
+| P15-1 | Room to get off was given as 29 in with the tractor partly inside a pier. Real figures: 24 in to the partition, 19 in at the piers. Bears on the choice between three narrow and two wide stalls | Corrected everywhere |
+| P15-2 | A plank "at the nose stop" stops the tire, not the nose | Field sheet corrected, nose-to-tire measurement added |
+| P15-3 | Cars were said to fit the width of F15; with the allowances they do not | Corrected |
+| P15-4 | Field limits rounded up; no limits for the turn | Rounded down; radius and apron limits added; the turn is drawn |
+| P15-5 | The sheet said "no digging" and asked for a hole | Test hole moved to later, on the engineer's word |
+| P15-6 | Trees were said to cost winter sun; they stand north of the array | Corrected |
+| P15-7 | The ground mount included auger hire that the canopies leave out | Corrected |
+| P15-8 | Wrong question numbers; missing round 15 | Corrected |
+| P15-9 | Drawings: wrong diagonal size, unclear boxes, crossed lettering | Corrected; joint sheet and J15 elevations added |
+| P15-10 | L-feet over-counted, about $336 | Corrected |
 
 ## Open items
 
