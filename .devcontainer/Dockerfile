@@ -13,9 +13,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # OpenSCAD development snapshot. The packaged release (2021.01) lacks the
 # Manifold backend, which is dramatically faster. Snapshots are deleted upstream
 # after about a year; to update, pick a build from
-# https://files.openscad.org/snapshots/ and change both values.
+# https://files.openscad.org/snapshots/ and change both values. Pick one at least a
+# day old: a snapshot can be rebuilt under the same name on the day it comes out.
 ARG OPENSCAD_VERSION=2026.12.27
-ARG OPENSCAD_SHA256=1ba67e45329941e412faffce0dff9e68ab9093773b32b025fa0180956834c66d
+ARG OPENSCAD_SHA256=78b41233ce85eff2fffe2371e883e307325cf8c04d27be25b7b531dd3a8b612d
 RUN cd /opt \
     && curl -fsSL -o openscad.AppImage "https://files.openscad.org/snapshots/OpenSCAD-${OPENSCAD_VERSION}-x86_64.AppImage" \
     && echo "${OPENSCAD_SHA256}  openscad.AppImage" | sha256sum -c - \
