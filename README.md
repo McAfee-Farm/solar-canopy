@@ -1,43 +1,39 @@
 # McAfee farm solar canopy
 
-Engineering proposal for two timber solar canopies (40 panels, 18.4 kW) at the farm.
+Two solar canopies for the farm: 40 panels, 18.4 kW, on galvanized steel posts with a timber top, open underneath for storage.
 
-**Construction hold (2026-12-29).** The design as filed fails its own checks once wind on its framing is counted, and no tested
-alternative is ready. Nothing here is to be ordered, dug or built yet: see the [comparison study](docs/study/comparison.md).
+**Start here: [the plan](docs/plan/plan.md)**, then [how it goes up](docs/plan/build.md).
 
-**Start here:** [docs/proposal.md](docs/proposal.md).
+**Not for construction yet.** Nothing here is to be ordered, dug or built before the family's engineers have reviewed it.
 
-**Web site:** <https://mcafee-farm.github.io/solar-canopy/> has the same documents with navigation and search.
+![One canopy from two sides](docs/plan/overview.png)
 
-![Both canopies, seen from the south-west](docs/guide/overview_site.png)
-
-![One canopy, finished, with its main dimensions](docs/guide/cover.png)
-
-![One canopy seen from the north-east: the frame and the room underneath](docs/guide/overview_under.png)
+**Web site:** <https://mcafee-farm.github.io/solar-canopy/> has the documents with navigation and search. It is built from the `main` branch.
 
 | | |
 |---|---|
-| [docs/proposal.md](docs/proposal.md) | The proposal: what to build, why, what it produces and costs, what to settle first |
-| [docs/study/comparison.md](docs/study/comparison.md) | Framing options compared on one loading: strength, tractor clearance, foundations, cost |
-| [docs/study/parking/comparison.md](docs/study/parking/comparison.md) | Parking study: braced sheds the tractor backs out of, with a [field sheet](docs/study/parking/field_sheet.md) to measure and stake |
-| [docs/calcs/](docs/calcs/) | Structural, solar and electrical calculations, plus `checks.csv` and `results.json` for tools |
-| [docs/build_guide.md](docs/build_guide.md) | Illustrated build guide: one picture per step, with the parts and fasteners for that step (`docs/guide/steps.json` holds the same steps as data) |
-| [docs/assembly.md](docs/assembly.md) | Build sequence with set-out dimensions, cut list and hold points |
-| [docs/sourcing.md](docs/sourcing.md) | What to look for when buying each part, with a proposed product and an alternative (`bom/sourcing.csv` holds the same as data) |
-| [docs/assumptions.md](docs/assumptions.md) | Assumptions and open items for the reviewing engineer |
-| [docs/review.md](docs/review.md) | Independent reviews and how each finding was resolved |
+| [docs/plan/plan.md](docs/plan/plan.md) | The plan: what it is, strength, cost, what is not settled |
+| [docs/plan/build.md](docs/plan/build.md) | The four building steps with pictures |
+| [docs/plan/](docs/plan/) | Materials, cutting list, checks and forces (CSV), drawings (DXF, SVG, PNG), 3D model (STEP) |
+| [docs/calcs/solar.md](docs/calcs/solar.md), [docs/calcs/electrical.md](docs/calcs/electrical.md) | Production; strings and wire sizes (still valid) |
 | [docs/open_questions.md](docs/open_questions.md) | Everything not yet settled, by who has to answer |
-| [bom/](bom/) | Bill of materials, cut list, hardware schedule (CSV) |
-| [cad/](cad/) | STEP model (millimetres), OpenSCAD source, drawings as DXF, SVG and PNG |
+| [docs/review.md](docs/review.md) | Independent reviews and how each finding was resolved |
+| [design/steel_canopy.toml](design/steel_canopy.toml), [design/params.toml](design/params.toml) | Every design input: the canopy; loads, soil, panels, wiring |
 | [references/](references/) | Data sheets, code reports and weather data |
-| [design/params.toml](design/params.toml) | Every design input ([design/variants.toml](design/variants.toml): the study's overrides) |
 | [AGENTS.md](AGENTS.md) | Rules and conventions for working in this repository |
+
+Earlier designs, superseded on 2026-12-31 and kept for the record: the [first, all-timber proposal](docs/proposal.md) with its [build guide](docs/build_guide.md), [bom/](bom/) and [cad/](cad/);
+the [comparison study](docs/study/comparison.md); the [parking study](docs/study/parking/comparison.md).
 
 Not a stamped design: it needs review by an Ohio professional engineer before construction.
 
 ## Changing the design
 
-All inputs are in `design/params.toml` (lumber properties in `design/materials.toml`). After a change:
+The canopy is in `design/steel_canopy.toml`; loads, soil, panels and wiring are in `design/params.toml`, lumber properties in `design/materials.toml`. After a change:
+
+    python -m canopy.steel             # the plan: rewrites docs/plan/ (about a minute)
+
+The earlier designs share the loads and lumber values and have their own commands:
 
     python -m canopy.report            # recalculates and rewrites docs/, bom/ and cad/
     python -m canopy.report --no-cad   # the same without the 3D model and renders
@@ -57,7 +53,8 @@ The web site is built by GitHub Actions on every push to `main` (`.github/workfl
 
 | Module | Does |
 |---|---|
-| `canopy/geometry.py` | Every member, rail, panel and pier position from the parameters |
+| `canopy/steel.py`, `canopy/steel_doc.py` | **The plan:** geometry, frame model, checks, quantities; pictures, drawings, documents |
+| `canopy/geometry.py` | First design: every member, rail, panel and pier position from the parameters |
 | `canopy/loads.py` | ASCE 7-16 wind, snow, dead, seismic and load combinations |
 | `canopy/frame.py` | 3D frame analysis (Pynite) |
 | `canopy/timber.py`, `canopy/foundation.py` | NDS 2018 member and bolt checks; pier checks |

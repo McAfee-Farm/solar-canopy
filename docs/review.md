@@ -1100,6 +1100,30 @@ The owner prefers the steeper roof and gives up parking large equipment. A separ
 Concerns kept open: with the drying gap and slip of the screws the base is at 1.01 to 1.03 at 115 mph (E-22); the outer planks' screws at 264 lb might be 225 lb by an NDS footnote (row 0.35 to 0.41, no effect on the result); W-15.
 The reviewer's hand sums of base shear and overturning agree with the model.
 
+## Round 17 (2026-12-31) — the plan on steel posts
+
+Two separate AI reviewers, not licensed engineers, were given inputs, code and outputs of [the plan](plan/plan.md): one for the structure, one as builder and fabricator. **The hold remains.** The corrections have not been looked at by a second person.
+
+| Finding | What was wrong | Status |
+|---|---|---|
+| P17-1 | Weight and snow were put on the crossbeam's middle; the panels lie about 7 in higher, so they tip it downhill. Bearing row 0.52 would be 1.04 as it was written | Corrected: the tipping is in the model. Downhill the crossbeam leans on the angles, uphill the bolts hold it; new row for the lean. Bearing 0.51 with the angles carrying the tipping |
+| P17-2 | Arm of the uplift on the beam bolts 2.25 in, should be 4 in | Corrected: 0.58 to 0.77 with P17-1 |
+| P17-3 | The weld inside the saddle keeps the beam from sitting down (both reviewers) | Corrected: the beam's lower edges are cut off 3/8 in at the saddles; bearing row counts the narrower width |
+| P17-4 | No case without shelter, with wind from two sides, or with beams stuck in their saddles | Added: 0.98, 0.93, 0.92 |
+| P17-5 | Text claimed the harsher reading of both wind questions | Corrected: half shelter is said |
+| P17-6 | Sway given for stiff ground only; a loose footing also leans | Both given |
+| P17-7 | Nothing mechanical holds the post in the concrete; water in the tube | Bar through the foot; vent hole plugged |
+| P17-8 | Doubled soil pressure is IBC 1806.3.4, not 1807.3.4 | Corrected |
+| B17-1 | People were to work at the bottom of a 7 ft hole | Corrected: nobody enters a hole, the post hangs from timbers |
+| B17-2 | Lifting, tolerances, drill sizes, places without screws, holding posts down in the pour were missing | Added |
+| B17-3 | Rails ended flush with the panels: no room for end clamps | 1-1/2 in longer at each end |
+| B17-4 | Fabricator had no drawing of the post; left and right angles not shown; "all alike" in the list | P5 and P6 added, list corrected |
+| B17-5 | Beam bolts 6-1/2 in had thread in the shear plane; no spares | 7 in; spares added |
+| B17-6 | Lower row of panels first means reaching over glass | Upper row first |
+
+Passed on to the engineers: bending on plain concrete if the pier and not the post took it (reviewer: 39 psi against about 100), frost grip on a pier without a smooth form (E-10), the assumption that a saddle lets the beam rock.
+The reviewer's own sums of loads and reactions agree with the model.
+
 ## Open items
 
 The open items, sorted by who has to answer, are kept in one place: [open_questions.md](open_questions.md). Answers are

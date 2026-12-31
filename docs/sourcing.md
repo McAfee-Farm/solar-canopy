@@ -17,8 +17,8 @@
 > - Concrete pier: embedment for base shear + moment (spring-base model) = **1.11** (0.6D+0.6W180CA)
 > - N-S brace to rafter, north: 2 x 0.75 in bolts, single shear (compression) = **1.03** (D+0.6W180CA)
 >
-> No alternative is ready either: see the [comparison study](study/comparison.md) and [review.md](review.md), rounds 11 to 13.
-> This package still describes the first design. It is kept as the baseline, not as something to build.
+> **It is superseded: the plan followed since 2026-12-31 is [two canopies on steel posts](plan/plan.md).** See also [review.md](review.md).
+> This package describes the first, all-timber design. It is kept as the baseline, not as something to build. Its production, string and wire calculations stay valid.
 
 > **OPEN BEFORE BUILDING: the post bases.** Every check row passes on the loading as filed, but the post-base row (0.89) assumes the knee-brace bolts have
 > no play in their holes. With the holes as specified (1/16 in over the bolt), estimates of the same check are

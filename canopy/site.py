@@ -112,9 +112,9 @@ def data_page(staged: dict[str, str]) -> str:
     hold = ROOT / "bom" / "HOLD.txt"
     parts = ["# Data and drawings\n", *([f"> **{hold.read_text().splitlines()[0]}**\n"] if hold.is_file() else []), ("Every file here is generated from the same parameters as the documents. Tables are CSV, results JSON, inputs TOML, "
               "the model STEP (millimetres) and the drawings DXF, SVG and PNG.\n")]
-    for title, prefix, suffixes in (("Bill of materials", "bom/", (".csv",)), ("Calculation tables", "docs/calcs/", (".csv", ".json")),
-                                    ("Build guide as data", "docs/guide/", (".json",)), ("Comparison study", "docs/study/", (".csv", ".json", ".dxf", ".svg", ".png")), ("Design inputs", "design/", (".toml",)),
-                                    ("3D model", "cad/", (".step", ".scad", ".json")), ("Drawings", "cad/drawings/", (".png", ".svg", ".dxf"))):
+    for title, prefix, suffixes in (("The plan: tables, drawings, 3D model", "docs/plan/", (".csv", ".step", ".dxf", ".svg", ".png")), ("First design: bill of materials", "bom/", (".csv",)), ("First design: calculation tables", "docs/calcs/", (".csv", ".json")),
+                                    ("First design: build guide as data", "docs/guide/", (".json",)), ("Comparison study", "docs/study/", (".csv", ".json", ".dxf", ".svg", ".png")), ("Design inputs", "design/", (".toml",)),
+                                    ("First design: 3D model", "cad/", (".step", ".scad", ".json")), ("First design: drawings", "cad/drawings/", (".png", ".svg", ".dxf"))):
         found = [r for r in rows(prefix, suffixes) if prefix != "cad/" or "/drawings/" not in r]
         if found:
             parts += [f"## {title}\n", "\n".join(found) + "\n"]

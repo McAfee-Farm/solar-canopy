@@ -1,0 +1,25 @@
+category,item,specification,quantity,unit,unit_cost_usd,cost_usd,note
+Steel,South post with its saddle,"HSS 6x6x1/4, ASTM A500 Grade C, 13 ft 9-1/2 in on its long side, top cut at 22.5 degrees; hot-dip galvanized after welding (ASTM A123)",6,ea,1096,6576,estimate: get a quote
+Steel,North post with its saddle,"HSS 6x6x1/4, ASTM A500 Grade C, 16 ft 11 in on its long side, top cut at 22.5 degrees; hot-dip galvanized after welding (ASTM A123)",6,ea,1296,7776,estimate: get a quote
+Steel,Angle for the crossbeams,"L4x4x3/8, 15.5 in long, three holes, half of them mirror-image, hot-dip galvanized after drilling",48,ea,22.0,1056,estimate
+Steel,Delivery,to the farm,1,lot,500.0,500,
+Lumber,2x12 x 12 ft,"Southern Pine No.2, treated for ground contact (UC4A), dried after treatment",19,ea,43.2,821,"18 needed, the rest spare"
+Lumber,4x8 x 20 ft,the same,17,ea,90.0,1530,"16 needed, the rest spare"
+Hardware,"Bolt 3/4 x 7-1/2 in, nut, 2 washers","hex, hot-dip galvanized, ASTM A307 or better; saddles",26,ea,13.0,338,
+Hardware,"Bolt 5/8 x 7 in, nut, 2 washers",the same; through the sloped beam and both angles,51,ea,7.0,357,
+Hardware,"Bolt 5/8 x 5 in, nut, 2 washers (2 in washer on the timber)",the same; crossbeam to angle,51,ea,7.0,357,
+Hardware,Structural screw 0.22 x 4 in,"beam planks together, 2 rows at 16 in from each side",227,ea,0.45,102,
+Hardware,"Shims, flashing tape, preservative","galvanized shims, butyl tape on the beam tops, copper naphthenate for cuts and holes",2,canopy,150.0,300,
+Concrete,Ready-mix concrete,"3000 psi or better, air-entrained, 12 % over",25.8,yd3,185.0,4774,
+Concrete,Bar #5 x 18 in,"through the foot of each post, holds it in the concrete",12,ea,3.0,36,
+Concrete,Coating and sealant at the concrete line,"epoxy or petrolatum tape, 10 in below to 4 in above the concrete, and a sealant collar",12,post,25.0,300,
+Rails,"Rail XR100, 14 ft",IronRidge,24,ea,68.0,1632,
+Rails,Bonded splice,IronRidge,16,ea,12.0,192,
+Rails,L-foot with lag and pad,"slotted, 5/16 x 4 in lag",80,ea,8.4,672,
+Rails,Mid clamp,UFO,72,ea,4.2,302,
+Rails,End clamp,for 35 mm frames,16,ea,5.8,93,
+Rails,Ground lug and end caps,a set for each rail line,8,set,12.0,96,
+"Electrical, site, rentals",Electrical,"from the electrical design, unchanged (bom/bom.csv)",1,lot,6201,6201,
+"Electrical, site, rentals",Rapid shutdown (allowance),"from the electrical design, unchanged (bom/bom.csv)",1,lot,1740,1740,
+"Electrical, site, rentals",Site and temporary works,"from the electrical design, unchanged (bom/bom.csv)",1,lot,1398,1398,
+"Electrical, site, rentals",Equipment rental (allowance),"from the electrical design, unchanged (bom/bom.csv)",1,lot,3870,3870,the auger is on the farm

@@ -1,6 +1,6 @@
 # The public web site (GitHub Pages). Built from a staged copy: python -m canopy.site && mkdocs build --strict
 site_name: McAfee farm solar canopy
-site_description: Engineering proposal, calculations and build guide for two timber solar canopies
+site_description: Engineering proposal, calculations and build steps for two solar canopies
 site_url: https://mcafee-farm.github.io/solar-canopy/
 repo_url: https://github.com/McAfee-Farm/solar-canopy
 repo_name: McAfee-Farm/solar-canopy
@@ -38,19 +38,20 @@ markdown_extensions:
 
 nav:
   - Overview: index.md
-  - Proposal: docs/proposal.md
-  - Build guide: docs/build_guide.md
-  - Assembly notes: docs/assembly.md
-  - Sourcing guide: docs/sourcing.md
-  - Calculations:
-      - Structural: docs/calcs/structural.md
-      - Solar production: docs/calcs/solar.md
-      - Electrical: docs/calcs/electrical.md
-  - Comparison study: docs/study/comparison.md
-  - Simplest option: docs/study/simplest.md
-  - Parking study: docs/study/parking/comparison.md
-  - Parking field sheet: docs/study/parking/field_sheet.md
-  - Assumptions: docs/assumptions.md
+  - The plan: docs/plan/plan.md
+  - How it goes up: docs/plan/build.md
+  - Solar production: docs/calcs/solar.md
+  - Electrical: docs/calcs/electrical.md
   - Open questions: docs/open_questions.md
   - Review log: docs/review.md
   - Data and drawings: data.md
+  - Earlier designs (superseded):
+      - First proposal: docs/proposal.md
+      - Its build guide: docs/build_guide.md
+      - Its assembly notes: docs/assembly.md
+      - Its sourcing guide: docs/sourcing.md
+      - Its calculations: docs/calcs/structural.md
+      - Its assumptions: docs/assumptions.md
+      - Comparison study: docs/study/comparison.md
+      - Parking study: docs/study/parking/comparison.md
+      - Parking field sheet: docs/study/parking/field_sheet.md

@@ -58,6 +58,17 @@ e = 1400000
 emin = 510000
 cfu = 1.2
 
+[lumber."4x8"]
+grade = "SYP No.2"       # 2-4 in thick, 8 in wide (Table 4B); the 1.1 size factor on Fb for 4 in thick pieces is left out
+fb = 925
+ft = 550
+fv = 175
+fc_perp = 565
+fc = 1350
+e = 1400000
+emin = 510000
+cfu = 1.05
+
 [lumber."2x12"]
 grade = "SYP No.2"
 fb = 750

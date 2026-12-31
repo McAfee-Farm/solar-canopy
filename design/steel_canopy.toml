@@ -1,0 +1,78 @@
+# Inputs of the current plan: two canopies on steel posts.   python -m canopy.steel   -> docs/plan/
+# Loads, panel, rail, soil and lumber values come from params.toml and materials.toml. Lengths in inches. x east, y north, z up from finished grade.
+# Owner's decisions 2026-12-31: steel posts in concrete, no diagonals, two canopies of 20 panels, 6 ft 6 in under the low beam.
+
+[layout]                         # three sloped beams a canopy, one on each pair of posts; four crossbeams lie on them, right under the four rails
+tilt_deg = 22.5
+clear_height_in = 78.0           # under the lowest timber, the low end of the sloped beams (owner, 2026-12-31: 6 ft 6 in)
+posts_x = [-168.0, 0.0, 168.0]   # 14 ft apart
+beam = "2x12"
+beam_plies = 3
+beam_length_in = 144.0           # 12 ft stock, no joints
+post_from_beam_end_in = 23.0     # along the slope; keeps the saddles clear of the angles that hold the crossbeams
+crossbeam = "4x8"                # two pieces a line from 20 ft stock, butted on the middle beam
+feet_per_rail = 10
+rail_past_panels_in = 1.5        # at each end, for the end clamps
+
+[post]                           # HSS 6x6x1/4, ASTM A500 Grade C, hot-dip galvanized after welding. AISC Manual Table 1-12
+name = "HSS 6x6x1/4"
+side_in = 6.0
+wall_design_in = 0.233
+area_in2 = 5.24
+i_in4 = 28.6
+z_in3 = 11.2
+r_in = 2.34
+j_in4 = 45.6
+fy_psi = 50000
+weight_plf = 19.02
+bottom_cover_in = 6.0            # concrete under the foot of the post: the post runs nearly the whole depth of the pier
+
+[pier]
+dia_in = 36.0                    # the farm's auger
+depth_in = 84.0
+projection_in = 4.0              # concrete above grade at the post, sloped to drain
+soft_spring_lbin_per_rad = 2e7   # ASSUMED soft case of the pier turning in the soil, for sway and sensitivity
+
+[saddle]                         # shop-welded on every post, all alike: a seat plate at the roof's slope and two upright side plates
+fy_psi = 36000                   # ASTM A36
+seat_plate_in = 0.5
+seat_along_in = 10.0             # along the beam
+seat_across_in = 8.0
+side_plate_in = 0.5
+side_height_in = 9.5
+gap_in = 4.75                    # 1/4 in more than the beam: closed with galvanized shims
+bolt_dia_in = 0.75
+bolts_along = [-3.0, 3.0]
+bolt_above_seat_in = 8.0         # high, so that uplift does not split the beam's lower edge
+beam_chamfer_in = 0.375          # lower edges of the beam cut off at 45 degrees over the saddle, to clear the inside welds
+weld_in = 0.25                   # fillets (E70): both sides of each side plate, and all round the post
+
+[clip]                           # upright steel angles, two at every crossing, mirror images of each other: one leg on the side of the sloped beam, the other on the downhill face of the crossbeam
+name = "L4x4x3/8"                # ASTM A36, hot-dip galvanized after drilling
+leg_in = 4.0
+thickness_in = 0.375
+s_in3 = 1.52                     # AISC Manual Table 1-7
+fy_psi = 36000
+gauge_in = 2.25                  # bolt line from the corner, both legs
+bolt_dia_in = 0.625
+beam_bolts_below_top_in = [3.5, 7.5]   # two bolts through the beam and both angles
+cross_bolt_above_in = 4.25       # one bolt in each angle through the crossbeam, above its middle: uplift then splits it less easily
+length_in = 15.5
+above_beam_in = 6.5              # of the length
+
+[wind]                           # the harsher reading of both open questions (E-9, E-18) is simply designed for
+shelter = 0.5                    # share of the full force on each beam or crossbeam behind the first; rails and panel edge catch wind too
+
+[cost]                           # ASSUMED unit prices in USD unless noted
+tube_per_ft = 45.0               # one online price for black tube, 893 per 20 ft, 2026-12-31
+saddle_each = 175.0
+galvanizing_per_lb = 1.0
+steel_delivery = 500.0
+concrete_per_yd3 = 185.0
+concrete_over = 1.12
+coating_per_post = 25.0          # tape or epoxy at the concrete line, and sealant
+bolt_set = 13.0
+small_bolt_set = 7.0
+angle_each = 22.0
+crossbeam_per_ft = 4.5
+ply_screw = 0.45

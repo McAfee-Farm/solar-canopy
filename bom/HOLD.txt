@@ -1,2 +1,2 @@
 CONSTRUCTION HOLD - NOT FOR CONSTRUCTION OR ORDERING: 10 check rows are above 1.00 with wind on the framing (docs/study/comparison.md)
-The tables in this folder describe the first design, kept as the baseline. Do not order from them.
+The tables in this folder describe the first, all-timber design, superseded on 2026-12-31. The current lists are in docs/plan/. Do not order from these.

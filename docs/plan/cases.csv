@@ -1,0 +1,9 @@
+case,highest,highest_row,moment,shear,uplift,down,sway
+design,0.92005,"Pier 36 in: depth, soil pressure doubled",10857.0,1616.4,2099.7,3090.5,0.38165
+no part shelters another from the wind,0.98447,"Pier 36 in: depth, soil pressure doubled",12917.0,1914.9,2169.7,2983.5,0.45311
+"wind from two sides at once, three quarters of each",0.93115,"Pier 36 in: depth, soil pressure doubled",11227.0,1661.1,2336.8,2635.9,0.40649
+wind 107 mph,0.91797,Crossbeam 4x8: one person of 300 lb at its very end,9392.5,1398.4,1771.1,2921.9,0.33032
+beams stuck in their saddles,0.91797,Crossbeam 4x8: one person of 300 lb at its very end,6143.9,1362.4,2791.4,3404.8,0.16901
+piers turn in soft soil,0.91797,Crossbeam 4x8: one person of 300 lb at its very end,10373.0,1546.3,2074.8,3107.9,0.86966
+one middle north footing holds nothing against turning,1.0144,"Pier 36 in: depth, soil pressure doubled",13943.0,2063.7,2230.4,3088.3,0.49123
+one end south footing holds nothing against turning,1.1086,"Pier 36 in: depth, soil pressure doubled",20750.0,2132.1,2099.6,3517.9,1.4674

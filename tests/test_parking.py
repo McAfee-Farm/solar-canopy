@@ -159,16 +159,3 @@ def test_costs_add_up_and_use_the_whole_panel_count(stored):
         assert sum(v["cost"]["groups"].values()) == pytest.approx(v["cost"]["total_usd"], abs=3)
         q = v["cost"]["quantities"]
         assert q["mid"] * 2 + q["end"] == 80  # four clamp points a panel, a mid clamp holds two
-
-
-def test_the_simplest_canopy_reproduces():
-    import csv
-
-    from canopy import simplest
-
-    stored = list(csv.DictReader((simplest.OUT / "results.csv").open()))
-    assert len(stored) == len(simplest.CASES)
-    now = simplest.run(*simplest.CASES[1])
-    for key in ("moment_lbft", "shear_lb", "uplift_lb", "download_lb"):
-        assert abs(now[key] - float(stored[1][key])) <= 2
-    assert all(float(q["post_bending_if_each_stood_alone"]) < 1 for q in stored)

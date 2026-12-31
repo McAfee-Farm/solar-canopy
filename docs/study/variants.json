@@ -590,7 +590,7 @@
   "middle_bay_south_width_at_rops_in": 0.0,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3825.673,
     "ratio_bearing_and_friction": 0.536,
@@ -624,7 +624,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 197.996,
     "concurrent_shear_lb": 395.992,
@@ -737,7 +737,7 @@
     "demand": 0.227,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2",
+    "note": "member RF3",
     "ratio": 0.2269,
     "unit": "ratio"
    },
@@ -761,7 +761,7 @@
     "demand": 0.253,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2531,
     "unit": "ratio"
    },
@@ -929,7 +929,7 @@
     "demand": 0.176,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1757,
     "unit": "ratio"
    },
@@ -1373,7 +1373,7 @@
     "demand": 275.984,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 199 lb direct, up to 110 lb more from a rotation of 0.0013 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.89); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 199 lb direct, up to 110 lb more from a rotation of 0.0013 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.89); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.704,
     "unit": "lb"
    },
@@ -1433,7 +1433,7 @@
     "demand": 193.611,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S2W; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0304,
     "unit": "lb"
    },
@@ -1493,7 +1493,7 @@
     "demand": 194.081,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S0E; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S3W; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0305,
     "unit": "lb"
    },
@@ -1529,7 +1529,7 @@
     "demand": 1551.288,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.571,
     "unit": "lb"
    },
@@ -1541,7 +1541,7 @@
     "demand": 1207.015,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2438,
     "unit": "lb"
    },
@@ -1613,7 +1613,7 @@
     "demand": 597.226,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3062,
     "unit": "lb"
    },
@@ -1661,7 +1661,7 @@
     "demand": 1073.523,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2169,
     "unit": "lb"
    },
@@ -1709,7 +1709,7 @@
     "demand": 163.848,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.0899,
     "unit": "lb"
    },
@@ -1733,7 +1733,7 @@
     "demand": 717.509,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4697,
     "unit": "lb"
    },
@@ -2055,7 +2055,7 @@
   "max_ratio": 1.049,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3825.673,
     "ratio_bearing_and_friction": 0.536,
@@ -2089,7 +2089,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 197.996,
     "concurrent_shear_lb": 395.992,
@@ -2202,7 +2202,7 @@
     "demand": 0.227,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2",
+    "note": "member RF3",
     "ratio": 0.2269,
     "unit": "ratio"
    },
@@ -2226,7 +2226,7 @@
     "demand": 0.253,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2531,
     "unit": "ratio"
    },
@@ -2394,7 +2394,7 @@
     "demand": 0.176,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1757,
     "unit": "ratio"
    },
@@ -2838,7 +2838,7 @@
     "demand": 275.984,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 199 lb direct, up to 110 lb more from a rotation of 0.0013 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.89); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 199 lb direct, up to 110 lb more from a rotation of 0.0013 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.89); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.704,
     "unit": "lb"
    },
@@ -2898,7 +2898,7 @@
     "demand": 193.611,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S2W; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0304,
     "unit": "lb"
    },
@@ -2958,7 +2958,7 @@
     "demand": 194.081,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S0E; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S3W; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0305,
     "unit": "lb"
    },
@@ -2994,7 +2994,7 @@
     "demand": 1551.288,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.571,
     "unit": "lb"
    },
@@ -3006,7 +3006,7 @@
     "demand": 1207.015,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2438,
     "unit": "lb"
    },
@@ -3078,7 +3078,7 @@
     "demand": 597.226,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3062,
     "unit": "lb"
    },
@@ -3126,7 +3126,7 @@
     "demand": 1073.523,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2169,
     "unit": "lb"
    },
@@ -3174,7 +3174,7 @@
     "demand": 163.848,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.0899,
     "unit": "lb"
    },
@@ -3198,7 +3198,7 @@
     "demand": 717.509,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4697,
     "unit": "lb"
    },
@@ -3522,7 +3522,7 @@
   "max_ratio": 1.0278,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3982.028,
     "ratio_bearing_and_friction": 0.553,
@@ -3556,7 +3556,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 265.032,
     "concurrent_shear_lb": 530.065,
@@ -3669,7 +3669,7 @@
     "demand": 0.227,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2",
+    "note": "member RF3",
     "ratio": 0.2269,
     "unit": "ratio"
    },
@@ -3693,7 +3693,7 @@
     "demand": 0.283,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2826,
     "unit": "ratio"
    },
@@ -3861,7 +3861,7 @@
     "demand": 0.207,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2069,
     "unit": "ratio"
    },
@@ -3921,7 +3921,7 @@
     "demand": 0.185,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1853,
     "unit": "ratio"
    },
@@ -4305,7 +4305,7 @@
     "demand": 319.991,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 230 lb direct, up to 129 lb more from a rotation of 0.0016 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.89); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 230 lb direct, up to 129 lb more from a rotation of 0.0016 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.89); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.8163,
     "unit": "lb"
    },
@@ -4365,7 +4365,7 @@
     "demand": 194.41,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E",
+    "note": "beam end S2W",
     "ratio": 0.0306,
     "unit": "lb"
    },
@@ -4461,7 +4461,7 @@
     "demand": 1826.73,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6724,
     "unit": "lb"
    },
@@ -4473,7 +4473,7 @@
     "demand": 1432.372,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2894,
     "unit": "lb"
    },
@@ -4545,7 +4545,7 @@
     "demand": 680.76,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.349,
     "unit": "lb"
    },
@@ -4581,7 +4581,7 @@
     "demand": 1635.979,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6022,
     "unit": "lb"
    },
@@ -4593,7 +4593,7 @@
     "demand": 1189.856,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2404,
     "unit": "lb"
    },
@@ -4641,7 +4641,7 @@
     "demand": 174.282,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.0956,
     "unit": "lb"
    },
@@ -4665,7 +4665,7 @@
     "demand": 801.042,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5243,
     "unit": "lb"
    },
@@ -5832,7 +5832,7 @@
     "demand": 193.917,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E",
+    "note": "beam end S2W",
     "ratio": 0.0305,
     "unit": "lb"
    },
@@ -6456,7 +6456,7 @@
   "max_ratio": 1.2687,
   "piers": {
    "download": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3705.424,
     "ratio_bearing_and_friction": 0.418,
@@ -6464,7 +6464,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS1_0",
+    "base": "PS2_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 5.0,
     "doubled_ft": 3.986,
@@ -6490,7 +6490,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 191.39,
     "concurrent_shear_lb": 382.78,
@@ -6591,7 +6591,7 @@
     "demand": 1.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF0",
+    "note": "member RF5",
     "ratio": 1.2687,
     "unit": "ratio"
    },
@@ -6603,7 +6603,7 @@
     "demand": 0.233,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF3",
+    "note": "member RF2",
     "ratio": 0.2335,
     "unit": "ratio"
    },
@@ -6615,7 +6615,7 @@
     "demand": 1.081,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.081,
     "unit": "ratio"
    },
@@ -6627,7 +6627,7 @@
     "demand": 0.233,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2327,
     "unit": "ratio"
    },
@@ -6747,7 +6747,7 @@
     "demand": 0.8,
     "group": "Beams",
     "item": "Beam 3-2x12",
-    "note": "member BS0; includes the east-west brace forces; plies not composite sideways; Cr = 1.15 for three plies; posts at 0.35 of their solid torsional stiffness",
+    "note": "member BS2; includes the east-west brace forces; plies not composite sideways; Cr = 1.15 for three plies; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.8004,
     "unit": "ratio"
    },
@@ -6795,7 +6795,7 @@
     "demand": 0.179,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1785,
     "unit": "ratio"
    },
@@ -6855,7 +6855,7 @@
     "demand": 0.173,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1727,
     "unit": "ratio"
    },
@@ -7215,7 +7215,7 @@
     "demand": 1303.712,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 2607 lb on the pair (1566 lb sideways, 2084 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 2607 lb on the pair (1566 lb sideways, 2084 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5543,
     "unit": "lb"
    },
@@ -7227,7 +7227,7 @@
     "demand": 1642.65,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 3285 lb on the pair (2055 lb sideways, 2564 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 3285 lb on the pair (2055 lb sideways, 2564 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6984,
     "unit": "lb"
    },
@@ -7239,7 +7239,7 @@
     "demand": 303.759,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 217 lb direct, up to 126 lb more from a rotation of 0.0015 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.98); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 217 lb direct, up to 126 lb more from a rotation of 0.0015 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.98); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7749,
     "unit": "lb"
    },
@@ -7395,7 +7395,7 @@
     "demand": 1576.113,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5802,
     "unit": "lb"
    },
@@ -7407,7 +7407,7 @@
     "demand": 1231.466,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2488,
     "unit": "lb"
    },
@@ -7479,7 +7479,7 @@
     "demand": 454.171,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2328,
     "unit": "lb"
    },
@@ -7515,7 +7515,7 @@
     "demand": 1524.559,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5612,
     "unit": "lb"
    },
@@ -7527,7 +7527,7 @@
     "demand": 1141.086,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2305,
     "unit": "lb"
    },
@@ -7575,7 +7575,7 @@
     "demand": 101.314,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.0773,
     "unit": "lb"
    },
@@ -7599,7 +7599,7 @@
     "demand": 659.627,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4318,
     "unit": "lb"
    },
@@ -7803,7 +7803,7 @@
     "demand": 3.986,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "773 lb and 2140 lb-ft at grade, pier PS1",
+    "note": "773 lb and 2140 lb-ft at grade, pier PS2",
     "ratio": 0.797,
     "unit": "ft"
    },
@@ -8447,7 +8447,7 @@
   "middle_bay_south_width_at_rops_in": 0.0,
   "piers": {
    "download": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3705.424,
     "ratio_bearing_and_friction": 0.418,
@@ -8455,7 +8455,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS1_0",
+    "base": "PS2_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 5.0,
     "doubled_ft": 3.986,
@@ -8481,7 +8481,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 191.39,
     "concurrent_shear_lb": 382.78,
@@ -8594,7 +8594,7 @@
     "demand": 0.233,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF3",
+    "note": "member RF2",
     "ratio": 0.2335,
     "unit": "ratio"
    },
@@ -8618,7 +8618,7 @@
     "demand": 0.233,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2327,
     "unit": "ratio"
    },
@@ -8738,7 +8738,7 @@
     "demand": 0.8,
     "group": "Beams",
     "item": "Beam 3-2x12",
-    "note": "member BS0; includes the east-west brace forces; plies not composite sideways; Cr = 1.15 for three plies; posts at 0.35 of their solid torsional stiffness",
+    "note": "member BS2; includes the east-west brace forces; plies not composite sideways; Cr = 1.15 for three plies; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.8004,
     "unit": "ratio"
    },
@@ -8786,7 +8786,7 @@
     "demand": 0.179,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1785,
     "unit": "ratio"
    },
@@ -8846,7 +8846,7 @@
     "demand": 0.173,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1727,
     "unit": "ratio"
    },
@@ -9206,7 +9206,7 @@
     "demand": 1303.712,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 2607 lb on the pair (1566 lb sideways, 2084 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 2607 lb on the pair (1566 lb sideways, 2084 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5543,
     "unit": "lb"
    },
@@ -9218,7 +9218,7 @@
     "demand": 1642.65,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 3285 lb on the pair (2055 lb sideways, 2564 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 3285 lb on the pair (2055 lb sideways, 2564 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6984,
     "unit": "lb"
    },
@@ -9230,7 +9230,7 @@
     "demand": 303.759,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 217 lb direct, up to 126 lb more from a rotation of 0.0015 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.98); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 217 lb direct, up to 126 lb more from a rotation of 0.0015 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.98); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7749,
     "unit": "lb"
    },
@@ -9386,7 +9386,7 @@
     "demand": 1576.113,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5802,
     "unit": "lb"
    },
@@ -9398,7 +9398,7 @@
     "demand": 1231.466,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2488,
     "unit": "lb"
    },
@@ -9470,7 +9470,7 @@
     "demand": 454.171,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2328,
     "unit": "lb"
    },
@@ -9506,7 +9506,7 @@
     "demand": 1524.559,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5612,
     "unit": "lb"
    },
@@ -9518,7 +9518,7 @@
     "demand": 1141.086,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2305,
     "unit": "lb"
    },
@@ -9566,7 +9566,7 @@
     "demand": 101.314,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.0773,
     "unit": "lb"
    },
@@ -9590,7 +9590,7 @@
     "demand": 659.627,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4318,
     "unit": "lb"
    },
@@ -9794,7 +9794,7 @@
     "demand": 3.986,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "773 lb and 2140 lb-ft at grade, pier PS1",
+    "note": "773 lb and 2140 lb-ft at grade, pier PS2",
     "ratio": 0.797,
     "unit": "ft"
    },
@@ -9921,7 +9921,7 @@
   "max_ratio": 1.1635,
   "piers": {
    "download": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3844.197,
     "ratio_bearing_and_friction": 0.429,
@@ -9929,7 +9929,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS1_0",
+    "base": "PS2_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 5.0,
     "doubled_ft": 4.311,
@@ -9955,7 +9955,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 265.457,
     "concurrent_shear_lb": 530.914,
@@ -10068,7 +10068,7 @@
     "demand": 0.258,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF3",
+    "note": "member RF2",
     "ratio": 0.2583,
     "unit": "ratio"
    },
@@ -10092,7 +10092,7 @@
     "demand": 0.263,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2626,
     "unit": "ratio"
    },
@@ -10260,7 +10260,7 @@
     "demand": 0.209,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2091,
     "unit": "ratio"
    },
@@ -10320,7 +10320,7 @@
     "demand": 0.197,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1973,
     "unit": "ratio"
    },
@@ -10680,7 +10680,7 @@
     "demand": 1485.901,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 2972 lb on the pair (1835 lb sideways, 2338 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 2972 lb on the pair (1835 lb sideways, 2338 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6318,
     "unit": "lb"
    },
@@ -10692,7 +10692,7 @@
     "demand": 1616.519,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 3233 lb on the pair (2032 lb sideways, 2515 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 3233 lb on the pair (2032 lb sideways, 2515 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6873,
     "unit": "lb"
    },
@@ -10704,7 +10704,7 @@
     "demand": 351.659,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 248 lb direct, up to 151 lb more from a rotation of 0.0018 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.97); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 248 lb direct, up to 151 lb more from a rotation of 0.0018 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.97); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.8971,
     "unit": "lb"
    },
@@ -10764,7 +10764,7 @@
     "demand": 194.926,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E",
+    "note": "beam end S2W",
     "ratio": 0.0306,
     "unit": "lb"
    },
@@ -10860,7 +10860,7 @@
     "demand": 1845.661,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6794,
     "unit": "lb"
    },
@@ -10872,7 +10872,7 @@
     "demand": 1450.476,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.293,
     "unit": "lb"
    },
@@ -10944,7 +10944,7 @@
     "demand": 517.867,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2655,
     "unit": "lb"
    },
@@ -10980,7 +10980,7 @@
     "demand": 1741.391,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.641,
     "unit": "lb"
    },
@@ -10992,7 +10992,7 @@
     "demand": 1294.641,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2615,
     "unit": "lb"
    },
@@ -11052,7 +11052,7 @@
     "demand": 56.717,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB3; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB0; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0673,
     "unit": "lb"
    },
@@ -11064,7 +11064,7 @@
     "demand": 744.386,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4872,
     "unit": "lb"
    },
@@ -11268,7 +11268,7 @@
     "demand": 4.311,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "944 lb and 2550 lb-ft at grade, pier PS1",
+    "note": "944 lb and 2550 lb-ft at grade, pier PS2",
     "ratio": 0.862,
     "unit": "ft"
    },
@@ -11569,7 +11569,7 @@
     "demand": 0.232,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2321,
     "unit": "ratio"
    },
@@ -11785,7 +11785,7 @@
     "demand": 0.801,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
+    "note": "member PN1, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
     "ratio": 0.8011,
     "unit": "ratio"
    },
@@ -11797,7 +11797,7 @@
     "demand": 0.182,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 225 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1817,
     "unit": "ratio"
    },
@@ -12241,7 +12241,7 @@
     "demand": 193.191,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S2W",
+    "note": "beam end S1E",
     "ratio": 0.0304,
     "unit": "lb"
    },
@@ -12301,7 +12301,7 @@
     "demand": 194.284,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S3W",
+    "note": "beam end S0E",
     "ratio": 0.0305,
     "unit": "lb"
    },
@@ -12457,7 +12457,7 @@
     "demand": 1603.681,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5903,
     "unit": "lb"
    },
@@ -12469,7 +12469,7 @@
     "demand": 1159.25,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2342,
     "unit": "lb"
    },
@@ -12541,7 +12541,7 @@
     "demand": 657.947,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4307,
     "unit": "lb"
    },
@@ -12938,7 +12938,7 @@
   "base_post_only": {
    "axial_lb": 2902.8,
    "axial_share": 0.2742,
-   "base": "PN1_0",
+   "base": "PN2_0",
    "combo": "D+0.45W180CA+0.75S",
    "moment_lbft": 78.0,
    "moment_share": 0.0268,
@@ -13128,7 +13128,7 @@
   "loads": "filed",
   "piers": {
    "download": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3891.79,
     "ratio_bearing_and_friction": 0.543,
@@ -13558,7 +13558,7 @@
   "max_ratio": 0.9428,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 3822.367,
     "ratio_bearing_and_friction": 0.536,
@@ -13592,7 +13592,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 194.729,
     "concurrent_shear_lb": 389.458,
@@ -13693,7 +13693,7 @@
     "demand": 0.699,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6991,
     "unit": "ratio"
    },
@@ -13705,7 +13705,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF4",
+    "note": "member RF1",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -13729,7 +13729,7 @@
     "demand": 0.232,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.232,
     "unit": "ratio"
    },
@@ -13849,7 +13849,7 @@
     "demand": 0.814,
     "group": "Beams",
     "item": "Beam 3-2x12",
-    "note": "member BS2; includes the east-west brace forces; plies not composite sideways; Cr = 1.15 for three plies; posts at 0.35 of their solid torsional stiffness",
+    "note": "member BS0; includes the east-west brace forces; plies not composite sideways; Cr = 1.15 for three plies; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.8138,
     "unit": "ratio"
    },
@@ -13897,7 +13897,7 @@
     "demand": 0.178,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1778,
     "unit": "ratio"
    },
@@ -14341,7 +14341,7 @@
     "demand": 273.976,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 201 lb direct, up to 106 lb more from a rotation of 0.0013 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 201 lb direct, up to 106 lb more from a rotation of 0.0013 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6989,
     "unit": "lb"
    },
@@ -14401,7 +14401,7 @@
     "demand": 198.219,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S2W; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0312,
     "unit": "lb"
    },
@@ -14461,7 +14461,7 @@
     "demand": 198.094,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S0E; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S3W; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0311,
     "unit": "lb"
    },
@@ -14497,7 +14497,7 @@
     "demand": 1569.751,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5778,
     "unit": "lb"
    },
@@ -14509,7 +14509,7 @@
     "demand": 1217.572,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.246,
     "unit": "lb"
    },
@@ -14629,7 +14629,7 @@
     "demand": 1058.564,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2139,
     "unit": "lb"
    },
@@ -14677,7 +14677,7 @@
     "demand": 205.667,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.1129,
     "unit": "lb"
    },
@@ -14689,7 +14689,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -14701,7 +14701,7 @@
     "demand": 657.701,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4305,
     "unit": "lb"
    },
@@ -15471,7 +15471,7 @@
   "base_tight": {
    "axial_lb": 4179.2,
    "axial_share": 0.3948,
-   "base": "PN2_0",
+   "base": "PN1_0",
    "combo": "D+0.6W180CA",
    "moment_lbft": 2476.3,
    "moment_share": 0.8509,
@@ -15539,7 +15539,7 @@
   "middle_bay_south_width_at_rops_in": 0.0,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 4836.816,
     "ratio_bearing_and_friction": 0.643,
@@ -15547,7 +15547,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 5.0,
     "doubled_ft": 5.563,
@@ -15573,7 +15573,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 394.47,
     "concurrent_shear_lb": 788.94,
@@ -15674,7 +15674,7 @@
     "demand": 0.699,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6991,
     "unit": "ratio"
    },
@@ -15686,7 +15686,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF4",
+    "note": "member RF1",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -15710,7 +15710,7 @@
     "demand": 0.401,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4012,
     "unit": "ratio"
    },
@@ -15866,7 +15866,7 @@
     "demand": 1.255,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
     "ratio": 1.2554,
     "unit": "ratio"
    },
@@ -15878,7 +15878,7 @@
     "demand": 0.346,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3459,
     "unit": "ratio"
    },
@@ -15938,7 +15938,7 @@
     "demand": 0.281,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.281,
     "unit": "ratio"
    },
@@ -15950,7 +15950,7 @@
     "demand": 0.338,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2; NDS gives no torsion value, the shear value is used",
+    "note": "member PN1; NDS gives no torsion value, the shear value is used",
     "ratio": 0.3381,
     "unit": "ratio"
    },
@@ -16298,7 +16298,7 @@
     "demand": 2147.027,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 4294 lb on the pair (3053 lb sideways, 3020 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 4294 lb on the pair (3053 lb sideways, 3020 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.9129,
     "unit": "lb"
    },
@@ -16322,7 +16322,7 @@
     "demand": 495.357,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 358 lb direct, up to 195 lb more from a rotation of 0.0024 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 358 lb direct, up to 195 lb more from a rotation of 0.0024 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.2637,
     "unit": "lb"
    },
@@ -16358,7 +16358,7 @@
     "demand": 47.085,
     "group": "Post connections",
     "item": "Beam on seat block, interior post (2 beam ends)",
-    "note": "post PS2; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1244,
     "unit": "psi"
    },
@@ -16370,7 +16370,7 @@
     "demand": 1536.137,
     "group": "Post connections",
     "item": "Seat block to interior post (2 beam ends)",
-    "note": "post PS2; all of the beam reaction on these bolts, parallel to grain in block and post; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1; all of the beam reaction on these bolts, parallel to grain in block and post; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4072,
     "unit": "lb"
    },
@@ -16478,7 +16478,7 @@
     "demand": 3053.338,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.124,
     "unit": "lb"
    },
@@ -16490,7 +16490,7 @@
     "demand": 2335.758,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4719,
     "unit": "lb"
    },
@@ -16562,7 +16562,7 @@
     "demand": 1128.389,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5785,
     "unit": "lb"
    },
@@ -16598,7 +16598,7 @@
     "demand": 2480.218,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.913,
     "unit": "lb"
    },
@@ -16610,7 +16610,7 @@
     "demand": 1721.439,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3478,
     "unit": "lb"
    },
@@ -16670,7 +16670,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -16682,7 +16682,7 @@
     "demand": 1137.264,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7444,
     "unit": "lb"
    },
@@ -16886,7 +16886,7 @@
     "demand": 5.563,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "1474 lb and 3728 lb-ft at grade, pier PS2",
+    "note": "1474 lb and 3728 lb-ft at grade, pier PS1",
     "ratio": 1.113,
     "unit": "ft"
    },
@@ -17455,7 +17455,7 @@
   "base_tight": {
    "axial_lb": 2326.0,
    "axial_share": 0.2197,
-   "base": "PS2_0",
+   "base": "PS1_0",
    "combo": "D+0.6W0OB",
    "moment_lbft": 3861.7,
    "moment_share": 1.327,
@@ -17523,7 +17523,7 @@
   "middle_bay_south_width_at_rops_in": 0.0,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 5705.289,
     "ratio_bearing_and_friction": 0.736,
@@ -17557,7 +17557,7 @@
     "torsion_run": "spring_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 517.649,
     "concurrent_shear_lb": 1035.299,
@@ -17658,7 +17658,7 @@
     "demand": 0.699,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6991,
     "unit": "ratio"
    },
@@ -17670,7 +17670,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF4",
+    "note": "member RF1",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -17694,7 +17694,7 @@
     "demand": 0.54,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5396,
     "unit": "ratio"
    },
@@ -17850,7 +17850,7 @@
     "demand": 1.765,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
     "ratio": 1.7649,
     "unit": "ratio"
    },
@@ -17862,7 +17862,7 @@
     "demand": 0.477,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4766,
     "unit": "ratio"
    },
@@ -17922,7 +17922,7 @@
     "demand": 0.375,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3747,
     "unit": "ratio"
    },
@@ -17934,7 +17934,7 @@
     "demand": 0.438,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2; NDS gives no torsion value, the shear value is used",
+    "note": "member PN1; NDS gives no torsion value, the shear value is used",
     "ratio": 0.4377,
     "unit": "ratio"
    },
@@ -18282,7 +18282,7 @@
     "demand": 2882.642,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 5765 lb on the pair (4204 lb sideways, 3946 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 5765 lb on the pair (4204 lb sideways, 3946 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.2256,
     "unit": "lb"
    },
@@ -18306,7 +18306,7 @@
     "demand": 665.484,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 480 lb direct, up to 261 lb more from a rotation of 0.0032 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 480 lb direct, up to 261 lb more from a rotation of 0.0032 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.6977,
     "unit": "lb"
    },
@@ -18378,7 +18378,7 @@
     "demand": 672.25,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S3W; end distance in the beam 7.50 in, geometry factor 1.00",
+    "note": "beam end S0E; end distance in the beam 7.50 in, geometry factor 1.00",
     "ratio": 0.2756,
     "unit": "lb"
    },
@@ -18462,7 +18462,7 @@
     "demand": 4206.961,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.5486,
     "unit": "lb"
    },
@@ -18474,7 +18474,7 @@
     "demand": 3177.394,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6419,
     "unit": "lb"
    },
@@ -18546,7 +18546,7 @@
     "demand": 1520.689,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7796,
     "unit": "lb"
    },
@@ -18582,7 +18582,7 @@
     "demand": 3307.695,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.2176,
     "unit": "lb"
    },
@@ -18594,7 +18594,7 @@
     "demand": 2236.781,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4519,
     "unit": "lb"
    },
@@ -18666,7 +18666,7 @@
     "demand": 1529.563,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.0012,
     "unit": "lb"
    },
@@ -18702,7 +18702,7 @@
     "demand": 672.25,
     "group": "Splitting at bolted joints",
     "item": "Beam end at its bolts",
-    "note": "member beam end S3W; effective depth 8.00 in, within five depths of the member end",
+    "note": "member beam end S0E; effective depth 8.00 in, within five depths of the member end",
     "ratio": 0.2039,
     "unit": "lb"
    },
@@ -19651,7 +19651,7 @@
     "demand": 0.953,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.9525,
     "unit": "ratio"
    },
@@ -19663,7 +19663,7 @@
     "demand": 0.27,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2702,
     "unit": "ratio"
    },
@@ -19687,7 +19687,7 @@
     "demand": 0.418,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4179,
     "unit": "ratio"
    },
@@ -19843,7 +19843,7 @@
     "demand": 1.431,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.4312,
     "unit": "ratio"
    },
@@ -19855,7 +19855,7 @@
     "demand": 0.375,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3751,
     "unit": "ratio"
    },
@@ -19867,7 +19867,7 @@
     "demand": 0.415,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS1; NDS gives no torsion value, the shear value is used",
+    "note": "member PS2; NDS gives no torsion value, the shear value is used",
     "ratio": 0.4153,
     "unit": "ratio"
    },
@@ -19915,7 +19915,7 @@
     "demand": 0.31,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3099,
     "unit": "ratio"
    },
@@ -20275,7 +20275,7 @@
     "demand": 2462.862,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 4926 lb on the pair (3310 lb sideways, 3648 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 4926 lb on the pair (3310 lb sideways, 3648 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.0471,
     "unit": "lb"
    },
@@ -20287,7 +20287,7 @@
     "demand": 1706.059,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 3412 lb on the pair (2193 lb sideways, 2614 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 3412 lb on the pair (2193 lb sideways, 2614 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7254,
     "unit": "lb"
    },
@@ -20299,7 +20299,7 @@
     "demand": 585.046,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 410 lb direct, up to 250 lb more from a rotation of 0.0030 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.03); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 410 lb direct, up to 250 lb more from a rotation of 0.0030 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.03); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.4925,
     "unit": "lb"
    },
@@ -20419,7 +20419,7 @@
     "demand": 354.779,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S3W; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S0E; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0558,
     "unit": "lb"
    },
@@ -20455,7 +20455,7 @@
     "demand": 3311.121,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.2189,
     "unit": "lb"
    },
@@ -20467,7 +20467,7 @@
     "demand": 2591.418,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5235,
     "unit": "lb"
    },
@@ -20515,7 +20515,7 @@
     "demand": 1063.966,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.5838,
     "unit": "lb"
    },
@@ -20527,7 +20527,7 @@
     "demand": 972.854,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.1542,
     "unit": "lb"
    },
@@ -20539,7 +20539,7 @@
     "demand": 890.32,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4564,
     "unit": "lb"
    },
@@ -20575,7 +20575,7 @@
     "demand": 2735.456,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.007,
     "unit": "lb"
    },
@@ -20587,7 +20587,7 @@
     "demand": 1974.927,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.399,
     "unit": "lb"
    },
@@ -20659,7 +20659,7 @@
     "demand": 1184.597,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7754,
     "unit": "lb"
    },
@@ -20667,7 +20667,7 @@
     "applies": true,
     "capacity": 5805.45,
     "check": "shear in the beam",
-    "combo": "D+0.6WE+",
+    "combo": "D+0.6WW+",
     "demand": 1031.095,
     "group": "Splitting at bolted joints",
     "item": "North beam at the E-W brace bolts (interior posts)",
@@ -21518,7 +21518,7 @@
   "middle_bay_south_width_at_rops_in": 77.67,
   "piers": {
    "download": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 4773.233,
     "ratio_bearing_and_friction": 0.5,
@@ -21552,7 +21552,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN1_0",
+    "base": "PN2_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 397.828,
     "concurrent_shear_lb": 795.657,
@@ -21653,7 +21653,7 @@
     "demand": 0.953,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.9532,
     "unit": "ratio"
    },
@@ -21665,7 +21665,7 @@
     "demand": 0.27,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF4; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2702,
     "unit": "ratio"
    },
@@ -21689,7 +21689,7 @@
     "demand": 0.42,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB1",
+    "note": "member RB2",
     "ratio": 0.4204,
     "unit": "ratio"
    },
@@ -21845,7 +21845,7 @@
     "demand": 1.432,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS1, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
+    "note": "member PS2, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
     "ratio": 1.4321,
     "unit": "ratio"
    },
@@ -21905,7 +21905,7 @@
     "demand": 1.461,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
+    "note": "member PN2, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
     "ratio": 1.4606,
     "unit": "ratio"
    },
@@ -21917,7 +21917,7 @@
     "demand": 0.313,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
+    "note": "member PN2, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch)",
     "ratio": 0.313,
     "unit": "ratio"
    },
@@ -22361,7 +22361,7 @@
     "demand": 373.31,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E",
+    "note": "beam end S2W",
     "ratio": 0.0587,
     "unit": "lb"
    },
@@ -22421,7 +22421,7 @@
     "demand": 364.74,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S0E",
+    "note": "beam end S3W",
     "ratio": 0.0573,
     "unit": "lb"
    },
@@ -22469,7 +22469,7 @@
     "demand": 2605.94,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top",
+    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top",
     "ratio": 0.5265,
     "unit": "lb"
    },
@@ -22517,7 +22517,7 @@
     "demand": 1063.281,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.5835,
     "unit": "lb"
    },
@@ -22529,7 +22529,7 @@
     "demand": 975.473,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
     "ratio": 1.1573,
     "unit": "lb"
    },
@@ -22541,7 +22541,7 @@
     "demand": 890.874,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end",
+    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end",
     "ratio": 0.4567,
     "unit": "lb"
    },
@@ -22577,7 +22577,7 @@
     "demand": 2763.031,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well)",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well)",
     "ratio": 1.0171,
     "unit": "lb"
    },
@@ -22589,7 +22589,7 @@
     "demand": 1994.699,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
+    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
     "ratio": 0.403,
     "unit": "lb"
    },
@@ -22637,7 +22637,7 @@
     "demand": 175.281,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.0962,
     "unit": "lb"
    },
@@ -22649,7 +22649,7 @@
     "demand": 146.545,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.1739,
     "unit": "lb"
    },
@@ -22661,7 +22661,7 @@
     "demand": 1191.843,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
+    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
     "ratio": 0.7801,
     "unit": "lb"
    },
@@ -23408,7 +23408,7 @@
   "base_post_only": {
    "axial_lb": 4396.9,
    "axial_share": 0.4154,
-   "base": "PN2_0",
+   "base": "PN1_0",
    "combo": "D+0.6W180CA",
    "moment_lbft": 3368.5,
    "moment_share": 1.1576,
@@ -23420,7 +23420,7 @@
   "base_tight": {
    "axial_lb": 4396.9,
    "axial_share": 0.4154,
-   "base": "PN2_0",
+   "base": "PN1_0",
    "combo": "D+0.6W180CA",
    "moment_lbft": 3368.5,
    "moment_share": 1.1576,
@@ -23458,7 +23458,7 @@
     "torsion_run": "soft"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 5.0,
     "doubled_ft": 5.407,
@@ -24270,7 +24270,7 @@
     "demand": 0.953,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.9525,
     "unit": "ratio"
    },
@@ -24282,7 +24282,7 @@
     "demand": 0.27,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2702,
     "unit": "ratio"
    },
@@ -24306,7 +24306,7 @@
     "demand": 0.418,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4179,
     "unit": "ratio"
    },
@@ -24462,7 +24462,7 @@
     "demand": 1.431,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.4312,
     "unit": "ratio"
    },
@@ -24474,7 +24474,7 @@
     "demand": 0.375,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3751,
     "unit": "ratio"
    },
@@ -24486,7 +24486,7 @@
     "demand": 0.415,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS1; NDS gives no torsion value, the shear value is used",
+    "note": "member PS2; NDS gives no torsion value, the shear value is used",
     "ratio": 0.4153,
     "unit": "ratio"
    },
@@ -24534,7 +24534,7 @@
     "demand": 0.31,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3099,
     "unit": "ratio"
    },
@@ -24894,7 +24894,7 @@
     "demand": 2462.862,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 4926 lb on the pair (3310 lb sideways, 3648 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 4926 lb on the pair (3310 lb sideways, 3648 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.0471,
     "unit": "lb"
    },
@@ -24906,7 +24906,7 @@
     "demand": 1706.059,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 3412 lb on the pair (2193 lb sideways, 2614 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 3412 lb on the pair (2193 lb sideways, 2614 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7254,
     "unit": "lb"
    },
@@ -24918,7 +24918,7 @@
     "demand": 585.046,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 410 lb direct, up to 250 lb more from a rotation of 0.0030 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.03); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 410 lb direct, up to 250 lb more from a rotation of 0.0030 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.03); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.4925,
     "unit": "lb"
    },
@@ -25038,7 +25038,7 @@
     "demand": 354.779,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S3W; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S0E; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0558,
     "unit": "lb"
    },
@@ -25074,7 +25074,7 @@
     "demand": 3311.121,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.2189,
     "unit": "lb"
    },
@@ -25086,7 +25086,7 @@
     "demand": 2591.418,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5235,
     "unit": "lb"
    },
@@ -25134,7 +25134,7 @@
     "demand": 1063.966,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.5838,
     "unit": "lb"
    },
@@ -25146,7 +25146,7 @@
     "demand": 972.854,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.1542,
     "unit": "lb"
    },
@@ -25158,7 +25158,7 @@
     "demand": 890.32,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4564,
     "unit": "lb"
    },
@@ -25194,7 +25194,7 @@
     "demand": 2735.456,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.007,
     "unit": "lb"
    },
@@ -25206,7 +25206,7 @@
     "demand": 1974.927,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.399,
     "unit": "lb"
    },
@@ -25278,7 +25278,7 @@
     "demand": 1184.597,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7754,
     "unit": "lb"
    },
@@ -25286,7 +25286,7 @@
     "applies": true,
     "capacity": 5805.45,
     "check": "shear in the beam",
-    "combo": "D+0.6WE+",
+    "combo": "D+0.6WW+",
     "demand": 1031.095,
     "group": "Splitting at bolted joints",
     "item": "North beam at the E-W brace bolts (interior posts)",
@@ -26269,7 +26269,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -26461,7 +26461,7 @@
     "demand": 0.288,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS1, le = 121 in east-west, 109 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS2, le = 121 in east-west, 109 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2876,
     "unit": "ratio"
    },
@@ -26965,7 +26965,7 @@
     "demand": 362.023,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S2W; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S1E; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0569,
     "unit": "lb"
    },
@@ -27025,7 +27025,7 @@
     "demand": 351.953,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S3W; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S0E; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0553,
     "unit": "lb"
    },
@@ -27241,7 +27241,7 @@
     "demand": 219.546,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.1205,
     "unit": "lb"
    },
@@ -27265,7 +27265,7 @@
     "demand": 59.844,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
     "ratio": 0.0392,
     "unit": "lb"
    },
@@ -28189,7 +28189,7 @@
   "middle_bay_south_width_at_rops_in": 77.67,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 5184.433,
     "ratio_bearing_and_friction": 0.503,
@@ -28197,7 +28197,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "D+0.6W180CA",
     "depth_ft": 6.0,
     "doubled_ft": 5.6,
@@ -28223,7 +28223,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 75.419,
     "concurrent_shear_lb": 150.838,
@@ -28324,7 +28324,7 @@
     "demand": 0.699,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF4; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.699,
     "unit": "ratio"
    },
@@ -28336,7 +28336,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -28348,7 +28348,7 @@
     "demand": 0.285,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2851,
     "unit": "ratio"
    },
@@ -28588,7 +28588,7 @@
     "demand": 0.211,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2114,
     "unit": "ratio"
    },
@@ -28948,7 +28948,7 @@
     "demand": 633.956,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 1268 lb on the pair (634 lb sideways, 1098 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 1268 lb on the pair (634 lb sideways, 1098 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2695,
     "unit": "lb"
    },
@@ -28972,7 +28972,7 @@
     "demand": 533.674,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PN2: 99 lb direct, up to 436 lb more from a rotation of 0.0053 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.36); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PN1: 99 lb direct, up to 436 lb more from a rotation of 0.0053 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.36); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.3614,
     "unit": "lb"
    },
@@ -29032,7 +29032,7 @@
     "demand": 361.424,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S2W; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S1E; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0568,
     "unit": "lb"
    },
@@ -29260,7 +29260,7 @@
     "demand": 310.278,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
     "ratio": 0.0627,
     "unit": "lb"
    },
@@ -29536,7 +29536,7 @@
     "demand": 5.6,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "2516 lb and 842 lb-ft at grade, pier PS2",
+    "note": "2516 lb and 842 lb-ft at grade, pier PS1",
     "ratio": 0.933,
     "unit": "ft"
    },
@@ -30291,7 +30291,7 @@
     "ratio": 0.009,
     "shaft_friction_torque_lbft": 5513.495,
     "torque_lbft": 51.327,
-    "torsion_run": "spring_solid"
+    "torsion_run": "pinned_solid"
    },
    "uplift": {
     "base": "PN2_0",
@@ -30419,7 +30419,7 @@
     "demand": 0.288,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB1",
+    "note": "member RB2",
     "ratio": 0.288,
     "unit": "ratio"
    },
@@ -30659,7 +30659,7 @@
     "demand": 0.215,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2145,
     "unit": "ratio"
    },
@@ -31019,7 +31019,7 @@
     "demand": 636.709,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 1273 lb on the pair (641 lb sideways, 1100 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 1273 lb on the pair (641 lb sideways, 1100 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2707,
     "unit": "lb"
    },
@@ -31031,7 +31031,7 @@
     "demand": 584.718,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS1: 1169 lb on the pair (260 lb sideways, 1140 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS2: 1169 lb on the pair (260 lb sideways, 1140 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2486,
     "unit": "lb"
    },
@@ -31079,7 +31079,7 @@
     "demand": 51.897,
     "group": "Post connections",
     "item": "Beam on seat block, interior post (2 beam ends)",
-    "note": "post PN1",
+    "note": "post PN2",
     "ratio": 0.1371,
     "unit": "psi"
    },
@@ -31091,7 +31091,7 @@
     "demand": 1693.149,
     "group": "Post connections",
     "item": "Seat block to interior post (2 beam ends)",
-    "note": "post PN1; all of the beam reaction on these bolts, parallel to grain in block and post",
+    "note": "post PN2; all of the beam reaction on these bolts, parallel to grain in block and post",
     "ratio": 0.4488,
     "unit": "lb"
    },
@@ -31103,7 +31103,7 @@
     "demand": 375.362,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S2W",
+    "note": "beam end S1E",
     "ratio": 0.059,
     "unit": "lb"
    },
@@ -31319,7 +31319,7 @@
     "demand": 1169.354,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4305,
     "unit": "lb"
    },
@@ -31403,7 +31403,7 @@
     "demand": 59.844,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
+    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
     "ratio": 0.0392,
     "unit": "lb"
    },
@@ -31411,7 +31411,7 @@
     "applies": true,
     "capacity": 5805.45,
     "check": "shear in the beam",
-    "combo": "D+0.6WW-",
+    "combo": "D+0.6WE-",
     "demand": 825.676,
     "group": "Splitting at bolted joints",
     "item": "North beam at the E-W brace bolts (interior posts)",
@@ -32332,7 +32332,7 @@
   "middle_bay_south_width_at_rops_in": 77.67,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 5184.433,
     "ratio_bearing_and_friction": 0.503,
@@ -32340,7 +32340,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "D+0.6W180CA",
     "depth_ft": 6.0,
     "doubled_ft": 5.6,
@@ -32366,7 +32366,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 75.419,
     "concurrent_shear_lb": 150.838,
@@ -32467,7 +32467,7 @@
     "demand": 0.699,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF4; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.699,
     "unit": "ratio"
    },
@@ -32479,7 +32479,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -32491,7 +32491,7 @@
     "demand": 0.285,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2851,
     "unit": "ratio"
    },
@@ -32731,7 +32731,7 @@
     "demand": 0.211,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2114,
     "unit": "ratio"
    },
@@ -33091,7 +33091,7 @@
     "demand": 633.956,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 1268 lb on the pair (634 lb sideways, 1098 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 1268 lb on the pair (634 lb sideways, 1098 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2695,
     "unit": "lb"
    },
@@ -33115,7 +33115,7 @@
     "demand": 533.674,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PN2: 99 lb direct, up to 436 lb more from a rotation of 0.0053 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.36); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PN1: 99 lb direct, up to 436 lb more from a rotation of 0.0053 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.36); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.3614,
     "unit": "lb"
    },
@@ -33175,7 +33175,7 @@
     "demand": 361.424,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S2W; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S1E; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0568,
     "unit": "lb"
    },
@@ -33403,7 +33403,7 @@
     "demand": 310.278,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
     "ratio": 0.0627,
     "unit": "lb"
    },
@@ -33679,7 +33679,7 @@
     "demand": 5.6,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "2516 lb and 842 lb-ft at grade, pier PS2",
+    "note": "2516 lb and 842 lb-ft at grade, pier PS1",
     "ratio": 0.933,
     "unit": "ft"
    },
@@ -34404,7 +34404,7 @@
   "middle_bay_south_width_at_rops_in": 77.67,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 6171.928,
     "ratio_bearing_and_friction": 0.572,
@@ -34412,7 +34412,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "D+0.6W180CA",
     "depth_ft": 6.0,
     "doubled_ft": 6.43,
@@ -34438,7 +34438,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 109.683,
     "concurrent_shear_lb": 219.365,
@@ -34539,7 +34539,7 @@
     "demand": 0.699,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF4; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.699,
     "unit": "ratio"
    },
@@ -34551,7 +34551,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -34575,7 +34575,7 @@
     "demand": 0.083,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB1",
+    "note": "member RB2",
     "ratio": 0.0831,
     "unit": "ratio"
    },
@@ -34803,7 +34803,7 @@
     "demand": 0.295,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2946,
     "unit": "ratio"
    },
@@ -35163,7 +35163,7 @@
     "demand": 794.159,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PN2: 1588 lb on the pair (1587 lb sideways, 70 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PN1: 1588 lb on the pair (1587 lb sideways, 70 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3377,
     "unit": "lb"
    },
@@ -35187,7 +35187,7 @@
     "demand": 692.458,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PN2: 132 lb direct, up to 566 lb more from a rotation of 0.0069 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.36); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PN1: 132 lb direct, up to 566 lb more from a rotation of 0.0069 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.36); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.7665,
     "unit": "lb"
    },
@@ -35199,7 +35199,7 @@
     "demand": 827.094,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S2W; end distance in the beam 1.88 in, geometry factor 0.62",
+    "note": "beam end S1E; end distance in the beam 1.88 in, geometry factor 0.62",
     "ratio": 0.5426,
     "unit": "lb"
    },
@@ -35223,7 +35223,7 @@
     "demand": 56.011,
     "group": "Post connections",
     "item": "Beam on seat block, interior post (2 beam ends)",
-    "note": "post PS2",
+    "note": "post PS1",
     "ratio": 0.148,
     "unit": "psi"
    },
@@ -35235,7 +35235,7 @@
     "demand": 1827.369,
     "group": "Post connections",
     "item": "Seat block to interior post (2 beam ends)",
-    "note": "post PS2; all of the beam reaction on these bolts, parallel to grain in block and post",
+    "note": "post PS1; all of the beam reaction on these bolts, parallel to grain in block and post",
     "ratio": 0.4844,
     "unit": "lb"
    },
@@ -35259,7 +35259,7 @@
     "demand": 763.139,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S0E; end distance in the beam 7.50 in, geometry factor 1.00",
+    "note": "beam end S3W; end distance in the beam 7.50 in, geometry factor 1.00",
     "ratio": 0.3129,
     "unit": "lb"
    },
@@ -35283,7 +35283,7 @@
     "demand": 29.978,
     "group": "Post connections",
     "item": "Beam on seat block, end post (1 beam end)",
-    "note": "post PS3",
+    "note": "post PS0",
     "ratio": 0.0792,
     "unit": "psi"
    },
@@ -35295,7 +35295,7 @@
     "demand": 978.046,
     "group": "Post connections",
     "item": "Seat block to end post (1 beam end)",
-    "note": "post PS3; all of the beam reaction on these bolts, parallel to grain in block and post",
+    "note": "post PS0; all of the beam reaction on these bolts, parallel to grain in block and post",
     "ratio": 0.2593,
     "unit": "lb"
    },
@@ -35403,7 +35403,7 @@
     "demand": 235.638,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.1293,
     "unit": "lb"
    },
@@ -35415,7 +35415,7 @@
     "demand": 130.557,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.1549,
     "unit": "lb"
    },
@@ -35463,7 +35463,7 @@
     "demand": 1586.755,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5841,
     "unit": "lb"
    },
@@ -35475,7 +35475,7 @@
     "demand": 379.741,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
+    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top",
     "ratio": 0.0767,
     "unit": "lb"
    },
@@ -35523,7 +35523,7 @@
     "demand": 224.484,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.1232,
     "unit": "lb"
    },
@@ -35583,7 +35583,7 @@
     "demand": 827.094,
     "group": "Splitting at bolted joints",
     "item": "Beam end at its bolts",
-    "note": "member beam end S2W; effective depth 8.00 in, within five depths of the member end",
+    "note": "member beam end S1E; effective depth 8.00 in, within five depths of the member end",
     "ratio": 0.2509,
     "unit": "lb"
    },
@@ -35751,7 +35751,7 @@
     "demand": 6.43,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "3331 lb and 1192 lb-ft at grade, pier PS2",
+    "note": "3331 lb and 1192 lb-ft at grade, pier PS1",
     "ratio": 1.072,
     "unit": "ft"
    },
@@ -37599,7 +37599,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -39590,7 +39590,7 @@
     "demand": 129.272,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.1534,
     "unit": "lb"
    },
@@ -39602,7 +39602,7 @@
     "demand": 52.573,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end",
     "ratio": 0.027,
     "unit": "lb"
    },
@@ -39698,7 +39698,7 @@
     "demand": 219.546,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.1205,
     "unit": "lb"
    },
@@ -39710,7 +39710,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -39722,7 +39722,7 @@
     "demand": 59.844,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
     "ratio": 0.0392,
     "unit": "lb"
    },
@@ -41383,7 +41383,7 @@
   "base_tight": {
    "axial_lb": 3883.5,
    "axial_share": 0.3669,
-   "base": "PN2_0",
+   "base": "PN1_0",
    "combo": "D+0.6W180CA",
    "moment_lbft": 2165.9,
    "moment_share": 0.7443,
@@ -41451,7 +41451,7 @@
   "middle_bay_south_width_at_rops_in": 0.0,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 4459.523,
     "ratio_bearing_and_friction": 0.603,
@@ -41459,7 +41459,7 @@
     "torsion_run": "pinned_soft"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 5.0,
     "doubled_ft": 5.26,
@@ -41485,7 +41485,7 @@
     "torsion_run": "pinned_solid"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 351.151,
     "concurrent_shear_lb": 702.302,
@@ -41586,7 +41586,7 @@
     "demand": 0.699,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6991,
     "unit": "ratio"
    },
@@ -41598,7 +41598,7 @@
     "demand": 0.269,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF4",
+    "note": "member RF1",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -41610,7 +41610,7 @@
     "demand": 1.017,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.0167,
     "unit": "ratio"
    },
@@ -41622,7 +41622,7 @@
     "demand": 0.351,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3512,
     "unit": "ratio"
    },
@@ -41790,7 +41790,7 @@
     "demand": 0.299,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 137 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2995,
     "unit": "ratio"
    },
@@ -41850,7 +41850,7 @@
     "demand": 0.242,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN1, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2, le = 205 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2422,
     "unit": "ratio"
    },
@@ -42210,7 +42210,7 @@
     "demand": 1881.86,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 3764 lb on the pair (2643 lb sideways, 2679 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 3764 lb on the pair (2643 lb sideways, 2679 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.8001,
     "unit": "lb"
    },
@@ -42234,7 +42234,7 @@
     "demand": 433.365,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 314 lb direct, up to 170 lb more from a rotation of 0.0021 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 314 lb direct, up to 170 lb more from a rotation of 0.0021 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 0.88); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.1055,
     "unit": "lb"
    },
@@ -42354,7 +42354,7 @@
     "demand": 312.184,
     "group": "Post connections",
     "item": "Beam to end post (1 beam end)",
-    "note": "beam end S3W; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S0E; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.0491,
     "unit": "lb"
    },
@@ -42390,7 +42390,7 @@
     "demand": 2643.465,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.9731,
     "unit": "lb"
    },
@@ -42402,7 +42402,7 @@
     "demand": 2030.622,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4102,
     "unit": "lb"
    },
@@ -42474,7 +42474,7 @@
     "demand": 986.735,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.5059,
     "unit": "lb"
    },
@@ -42510,7 +42510,7 @@
     "demand": 2138.083,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7871,
     "unit": "lb"
    },
@@ -42522,7 +42522,7 @@
     "demand": 1515.591,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3062,
     "unit": "lb"
    },
@@ -42582,7 +42582,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -42594,7 +42594,7 @@
     "demand": 995.61,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6517,
     "unit": "lb"
    },
@@ -42798,7 +42798,7 @@
     "demand": 5.26,
     "group": "Post bases and piers",
     "item": "Concrete pier",
-    "note": "1295 lb and 3263 lb-ft at grade, pier PS2",
+    "note": "1295 lb and 3263 lb-ft at grade, pier PS1",
     "ratio": 1.052,
     "unit": "ft"
    },
@@ -43580,7 +43580,7 @@
     "demand": 0.953,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.9525,
     "unit": "ratio"
    },
@@ -43592,7 +43592,7 @@
     "demand": 0.27,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2702,
     "unit": "ratio"
    },
@@ -43616,7 +43616,7 @@
     "demand": 0.374,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3736,
     "unit": "ratio"
    },
@@ -43784,7 +43784,7 @@
     "demand": 0.324,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 150 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3243,
     "unit": "ratio"
    },
@@ -43844,7 +43844,7 @@
     "demand": 0.269,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2686,
     "unit": "ratio"
    },
@@ -44204,7 +44204,7 @@
     "demand": 2153.332,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 4307 lb on the pair (2863 lb sideways, 3217 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 4307 lb on the pair (2863 lb sideways, 3217 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.9155,
     "unit": "lb"
    },
@@ -44216,7 +44216,7 @@
     "demand": 1706.059,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 3412 lb on the pair (2193 lb sideways, 2614 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 3412 lb on the pair (2193 lb sideways, 2614 lb vertical); the true force lies between this row and the one above; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.7254,
     "unit": "lb"
    },
@@ -44228,7 +44228,7 @@
     "demand": 511.921,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 359 lb direct, up to 219 lb more from a rotation of 0.0027 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.03); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 359 lb direct, up to 219 lb more from a rotation of 0.0027 rad; group polar second moment 52 in2, farthest screw 3.92 in; main-frame wind (with component pressure on the whole roof the same estimate gives 1.03); bolt-hole slip in the braces would add to the rotation: see assumptions.md; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.3059,
     "unit": "lb"
    },
@@ -44384,7 +44384,7 @@
     "demand": 2863.05,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.0539,
     "unit": "lb"
    },
@@ -44396,7 +44396,7 @@
     "demand": 2249.675,
     "group": "Splitting at bolted joints",
     "item": "South post at the N-S brace bolts",
-    "note": "member PS2; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 3.75 in, more than five depths of the member end; 43 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4545,
     "unit": "lb"
    },
@@ -44444,7 +44444,7 @@
     "demand": 950.845,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.5218,
     "unit": "lb"
    },
@@ -44456,7 +44456,7 @@
     "demand": 873.277,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.036,
     "unit": "lb"
    },
@@ -44468,7 +44468,7 @@
     "demand": 776.982,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south N-S brace bolts",
-    "note": "member RB1; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end",
+    "note": "member RB2; effective depth 7.18 in, more than five depths of the member end; nearest bolt 57.2 in from the rafter end",
     "ratio": 0.3983,
     "unit": "lb"
    },
@@ -44504,7 +44504,7 @@
     "demand": 2371.442,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.873,
     "unit": "lb"
    },
@@ -44516,7 +44516,7 @@
     "demand": 1747.442,
     "group": "Splitting at bolted joints",
     "item": "North post at the N-S brace bolts",
-    "note": "member PN2; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 3.75 in, more than five depths of the member end; 53 in below the post top; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.353,
     "unit": "lb"
    },
@@ -44576,7 +44576,7 @@
     "demand": 113.893,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.1351,
     "unit": "lb"
    },
@@ -44588,7 +44588,7 @@
     "demand": 1059.132,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.6933,
     "unit": "lb"
    },
@@ -44596,7 +44596,7 @@
     "applies": true,
     "capacity": 5805.45,
     "check": "shear in the beam",
-    "combo": "D+0.6WE+",
+    "combo": "D+0.6WW+",
     "demand": 1031.095,
     "group": "Splitting at bolted joints",
     "item": "North beam at the E-W brace bolts (interior posts)",
@@ -45583,7 +45583,7 @@
     "demand": 0.953,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF3; posts at 0.35 of their solid torsional stiffness",
+    "note": "member RF2; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.9525,
     "unit": "ratio"
    },
@@ -45595,7 +45595,7 @@
     "demand": 0.27,
     "group": "Rafters",
     "item": "Field rafter 2x12",
-    "note": "member RF1",
+    "note": "member RF4",
     "ratio": 0.2702,
     "unit": "ratio"
    },
@@ -45847,7 +45847,7 @@
     "demand": 0.31,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 237 in; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.3103,
     "unit": "ratio"
    },
@@ -46291,7 +46291,7 @@
     "demand": 368.995,
     "group": "Post connections",
     "item": "Beam to interior post (2 beam ends)",
-    "note": "beam end S1E; posts at 0.35 of their solid torsional stiffness",
+    "note": "beam end S2W; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.058,
     "unit": "lb"
    },
@@ -46507,7 +46507,7 @@
     "demand": 2739.119,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 1.0083,
     "unit": "lb"
    },
@@ -46599,7 +46599,7 @@
     "applies": true,
     "capacity": 5805.45,
     "check": "shear in the beam",
-    "combo": "D+0.6WW+",
+    "combo": "D+0.6WE+",
     "demand": 973.948,
     "group": "Splitting at bolted joints",
     "item": "North beam at the E-W brace bolts (interior posts)",
@@ -47476,11 +47476,11 @@
    },
    "twist": {
     "base": "PS0_0",
-    "combo": "D+0.6WE-",
+    "combo": "D+0.6WE+",
     "ratio": 0.009,
     "shaft_friction_torque_lbft": 5513.495,
     "torque_lbft": 51.327,
-    "torsion_run": "spring_solid"
+    "torsion_run": "pinned_solid"
    },
    "uplift": {
     "base": "PN1_0",
@@ -47620,7 +47620,7 @@
     "demand": 0.081,
     "group": "Rafters",
     "item": "Bent rafter (each of pair) 2x12",
-    "note": "member RB2",
+    "note": "member RB1",
     "ratio": 0.0814,
     "unit": "ratio"
    },
@@ -47788,7 +47788,7 @@
     "demand": 0.084,
     "group": "Posts",
     "item": "South post 8x8",
-    "note": "member PS2, le = 121 in east-west, 109 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1, le = 121 in east-west, 109 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.084,
     "unit": "ratio"
    },
@@ -47848,7 +47848,7 @@
     "demand": 0.214,
     "group": "Posts",
     "item": "North post 8x8",
-    "note": "member PN2, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1, le = 168 in east-west, 152 in north-south; concurrent forces at each joint level; full section less one bolt hole (no notch); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2144,
     "unit": "ratio"
    },
@@ -48208,7 +48208,7 @@
     "demand": 636.564,
     "group": "Post connections",
     "item": "Bent rafter to post",
-    "note": "post PS2: 1273 lb on the pair (640 lb sideways, 1100 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
+    "note": "post PS1: 1273 lb on the pair (640 lb sideways, 1100 lb vertical); 350 lb reference value per screw; bearing of these rafters on the beam is not counted; posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.2706,
     "unit": "lb"
    },
@@ -48388,7 +48388,7 @@
     "demand": 741.636,
     "group": "Splitting at bolted joints",
     "item": "South post at the rafter screws",
-    "note": "member PS2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PS1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.273,
     "unit": "lb"
    },
@@ -48448,7 +48448,7 @@
     "demand": 230.613,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, pushed up by the post",
-    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.1265,
     "unit": "lb"
    },
@@ -48508,7 +48508,7 @@
     "demand": 1169.057,
     "group": "Splitting at bolted joints",
     "item": "North post at the rafter screws",
-    "note": "member PN2; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
+    "note": "member PN1; effective depth 5.25 in, within five depths of the member end; screw lines 1.5 in either side of the post centreline; width counted 6 in, the depth the screws reach from the two faces (the rule is written for bolts and lag screws; applied here as well); posts at 0.35 of their solid torsional stiffness",
     "ratio": 0.4303,
     "unit": "lb"
    },
@@ -48568,7 +48568,7 @@
     "demand": 219.546,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, pushed up by the post",
-    "note": "member RB1; effective depth 9.47 in, within five depths of the member end",
+    "note": "member RB2; effective depth 9.47 in, within five depths of the member end",
     "ratio": 0.1205,
     "unit": "lb"
    },
@@ -48580,7 +48580,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -48592,7 +48592,7 @@
     "demand": 59.844,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north N-S brace bolts",
-    "note": "member RB2; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
+    "note": "member RB1; effective depth 5.62 in, more than five depths of the member end; nearest bolt 58.3 in from the rafter end",
     "ratio": 0.0392,
     "unit": "lb"
    },
@@ -48600,7 +48600,7 @@
     "applies": true,
     "capacity": 5805.45,
     "check": "shear in the beam",
-    "combo": "D+0.6WE-",
+    "combo": "D+0.6WW-",
     "demand": 917.367,
     "group": "Splitting at bolted joints",
     "item": "North beam at the E-W brace bolts (interior posts)",
@@ -51308,7 +51308,7 @@
     "demand": 129.272,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.1534,
     "unit": "lb"
    },
@@ -53367,7 +53367,7 @@
     "demand": 129.272,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the south post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.1534,
     "unit": "lb"
    },
@@ -53487,7 +53487,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -55583,7 +55583,7 @@
     "demand": 187.479,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2224,
     "unit": "lb"
    },
@@ -57680,7 +57680,7 @@
     "demand": 194.179,
     "group": "Splitting at bolted joints",
     "item": "Bent rafter at the north post screws, held down by the post (uplift)",
-    "note": "member RB2; effective depth 7.32 in, within five depths of the member end",
+    "note": "member RB1; effective depth 7.32 in, within five depths of the member end",
     "ratio": 0.2304,
     "unit": "lb"
    },
@@ -58669,7 +58669,7 @@
   "middle_bay_south_width_at_rops_in": 103.62,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 4858.709,
     "ratio_bearing_and_friction": 0.48,
@@ -58677,7 +58677,7 @@
     "torsion_run": "hinge, checked posts"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 6.0,
     "doubled_ft": 4.457,
@@ -58703,7 +58703,7 @@
     "torsion_run": "hinge, solid posts"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 359.484,
     "concurrent_shear_lb": 718.968,
@@ -59105,7 +59105,7 @@
     "ref": "NDS 3.9",
     "run": "base fixed east-west",
     "unit": "ratio",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -59150,7 +59150,7 @@
     "ref": "NDS 3.4; Roark",
     "run": "hinge, checked posts, rafters grip the posts sideways",
     "unit": "psi",
-    "where": "PS3"
+    "where": "PS0"
    },
    {
     "applies": true,
@@ -59165,7 +59165,7 @@
     "ref": "NDS 3.9",
     "run": "base fixed east-west",
     "unit": "ratio",
-    "where": "PN2"
+    "where": "PN1"
    },
    {
     "applies": true,
@@ -59240,7 +59240,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RB2"
+    "where": "RB1"
    },
    {
     "applies": true,
@@ -59270,7 +59270,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RF1"
+    "where": "RF4"
    },
    {
     "applies": true,
@@ -59300,7 +59300,7 @@
     "ref": "NDS 3.9, Cr 4.3.9",
     "run": "hinge, checked posts, rafters grip the posts sideways",
     "unit": "ratio",
-    "where": "BS2"
+    "where": "BS0"
    },
    {
     "applies": true,
@@ -59330,7 +59330,7 @@
     "ref": "NDS 12.3.1",
     "run": "hinge, checked posts",
     "unit": "lb",
-    "where": "PN2_0"
+    "where": "PN1_0"
    },
    {
     "applies": true,
@@ -59345,7 +59345,7 @@
     "ref": "NDS 3.10.1",
     "run": "hinge, checked posts",
     "unit": "psi",
-    "where": "PN2_0"
+    "where": "PN1_0"
    },
    {
     "applies": true,
@@ -59450,7 +59450,7 @@
     "ref": "NDS 12.3.1",
     "run": "base fixed east-west",
     "unit": "lb",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -59465,7 +59465,7 @@
     "ref": "NDS 3.4.3.3",
     "run": "hinge, checked posts",
     "unit": "lb",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -59480,7 +59480,7 @@
     "ref": "NDS 3.10.2",
     "run": "base fixed east-west",
     "unit": "psi",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -59495,7 +59495,7 @@
     "ref": "AISC 360 F11",
     "run": "base fixed east-west",
     "unit": "lb-in",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -61452,7 +61452,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "PN2"
+    "where": "PN1"
    },
    {
     "applies": true,
@@ -61557,7 +61557,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RF1"
+    "where": "RF4"
    },
    {
     "applies": true,
@@ -63213,7 +63213,7 @@
   "middle_bay_south_width_at_rops_in": 103.62,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.6W180CA",
     "demand_lb": 5594.338,
     "ratio_bearing_and_friction": 0.532,
@@ -63221,7 +63221,7 @@
     "torsion_run": "hinge, checked posts"
    },
    "embed": {
-    "base": "PS2_0",
+    "base": "PS1_0",
     "combo": "0.6D+0.6W180CA",
     "depth_ft": 6.0,
     "doubled_ft": 5.175,
@@ -63247,7 +63247,7 @@
     "torsion_run": "hinge, solid posts"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 473.463,
     "concurrent_shear_lb": 946.925,
@@ -63634,7 +63634,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -63649,7 +63649,7 @@
     "ref": "NDS 3.9",
     "run": "base fixed east-west",
     "unit": "ratio",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -63724,7 +63724,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "PN2"
+    "where": "PN1"
    },
    {
     "applies": true,
@@ -63769,7 +63769,7 @@
     "ref": "NDS 3.4; Roark",
     "run": "base fixed east-west",
     "unit": "psi",
-    "where": "PN3"
+    "where": "PN0"
    },
    {
     "applies": true,
@@ -63784,7 +63784,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RB2"
+    "where": "RB1"
    },
    {
     "applies": true,
@@ -63814,7 +63814,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RF1"
+    "where": "RF4"
    },
    {
     "applies": true,
@@ -63844,7 +63844,7 @@
     "ref": "NDS 3.9, Cr 4.3.9",
     "run": "hinge, checked posts, rafters grip the posts sideways",
     "unit": "ratio",
-    "where": "BS2"
+    "where": "BS0"
    },
    {
     "applies": true,
@@ -63874,7 +63874,7 @@
     "ref": "NDS 12.3.1",
     "run": "hinge, checked posts",
     "unit": "lb",
-    "where": "PN2_0"
+    "where": "PN1_0"
    },
    {
     "applies": true,
@@ -63889,7 +63889,7 @@
     "ref": "NDS 3.10.1",
     "run": "hinge, checked posts",
     "unit": "psi",
-    "where": "PN2_0"
+    "where": "PN1_0"
    },
    {
     "applies": true,
@@ -64009,7 +64009,7 @@
     "ref": "NDS 3.4.3.3",
     "run": "hinge, checked posts",
     "unit": "lb",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -64024,7 +64024,7 @@
     "ref": "NDS 3.10.2",
     "run": "base fixed east-west",
     "unit": "psi",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -64039,7 +64039,7 @@
     "ref": "AISC 360 F11",
     "run": "base fixed east-west",
     "unit": "lb-in",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -65996,7 +65996,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "PN2"
+    "where": "PN1"
    },
    {
     "applies": true,
@@ -66056,7 +66056,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts, rafters grip the posts sideways",
     "unit": "ratio",
-    "where": "RB0"
+    "where": "RB3"
    },
    {
     "applies": true,
@@ -66101,7 +66101,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RF1"
+    "where": "RF4"
    },
    {
     "applies": true,
@@ -67757,7 +67757,7 @@
   "middle_bay_south_width_at_rops_in": 103.62,
   "piers": {
    "download": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "D+0.45W180CA+0.75S",
     "demand_lb": 4858.709,
     "ratio_bearing_and_friction": 0.48,
@@ -67791,7 +67791,7 @@
     "torsion_run": "hinge, solid posts"
    },
    "uplift": {
-    "base": "PN2_0",
+    "base": "PN1_0",
     "combo": "0.6D+0.6W0OB",
     "concurrent_moment_at_grade_lbft": 359.484,
     "concurrent_shear_lb": 718.968,
@@ -68328,7 +68328,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RB2"
+    "where": "RB1"
    },
    {
     "applies": true,
@@ -68358,7 +68358,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RF1"
+    "where": "RF4"
    },
    {
     "applies": true,
@@ -68418,7 +68418,7 @@
     "ref": "NDS 12.3.1",
     "run": "hinge, checked posts",
     "unit": "lb",
-    "where": "PN2_0"
+    "where": "PN1_0"
    },
    {
     "applies": true,
@@ -68433,7 +68433,7 @@
     "ref": "NDS 3.10.1",
     "run": "hinge, checked posts",
     "unit": "psi",
-    "where": "PN2_0"
+    "where": "PN1_0"
    },
    {
     "applies": true,
@@ -68538,7 +68538,7 @@
     "ref": "NDS 12.3.1",
     "run": "base fixed east-west",
     "unit": "lb",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -68553,7 +68553,7 @@
     "ref": "NDS 3.4.3.3",
     "run": "hinge, checked posts",
     "unit": "lb",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -68568,7 +68568,7 @@
     "ref": "NDS 3.10.2",
     "run": "base fixed east-west",
     "unit": "psi",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -68583,7 +68583,7 @@
     "ref": "AISC 360 F11",
     "run": "base fixed east-west",
     "unit": "lb-in",
-    "where": "PS2"
+    "where": "PS1"
    },
    {
     "applies": true,
@@ -70511,7 +70511,7 @@
     "ref": "NDS 3.4; Roark",
     "run": "hinge, checked posts, rafters grip the posts sideways",
     "unit": "psi",
-    "where": "PS3"
+    "where": "PS0"
    },
    {
     "applies": true,
@@ -70586,7 +70586,7 @@
     "ref": "NDS 3.4; Roark",
     "run": "base fixed east-west",
     "unit": "psi",
-    "where": "PN0"
+    "where": "PN3"
    },
    {
     "applies": true,
@@ -70601,7 +70601,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RB1"
+    "where": "RB2"
    },
    {
     "applies": true,
@@ -70646,7 +70646,7 @@
     "ref": "NDS 3.9",
     "run": "hinge, checked posts",
     "unit": "ratio",
-    "where": "RF4"
+    "where": "RF1"
    },
    {
     "applies": true,
@@ -70661,7 +70661,7 @@
     "ref": "NDS 3.9, Cr 4.3.9",
     "run": "hinge, checked posts, rafters grip the posts sideways",
     "unit": "ratio",
-    "where": "BS2"
+    "where": "BS0"
    },
    {
     "applies": true,
@@ -70886,7 +70886,7 @@
     "ref": "",
     "run": "hinge, checked posts",
     "unit": "rad",
-    "where": "PS1"
+    "where": "PS2"
    },
    {
     "applies": true,

@@ -146,7 +146,7 @@ def run(with_cad: bool = True, out_root: Path = ROOT, with_guide: bool = True) -
     bom_dir.mkdir(parents=True, exist_ok=True)
     (bom_dir / "HOLD.txt").unlink(missing_ok=True)
     if hold:  # beside the tables, which stay plain CSV
-        (bom_dir / "HOLD.txt").write_text(hold + "\nThe tables in this folder describe the first design, kept as the baseline. Do not order from them.\n")
+        (bom_dir / "HOLD.txt").write_text(hold + "\nThe tables in this folder describe the first, all-timber design, superseded on 2026-12-31. The current lists are in docs/plan/. Do not order from these.\n")
     _csv(bom_dir / "bom.csv", b["items"])
     _csv(bom_dir / "cut_list.csv", b.cut_list)
     _csv(bom_dir / "hardware.csv", b.hardware)
