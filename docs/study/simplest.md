@@ -37,10 +37,17 @@ Cost of S6: tubes $10,800 to $12,600 (online prices of $743 to $893 for 20 ft, p
 
 1. Drill 12 holes. 2. Stand the posts with the backhoe, brace, set to the laser, pour. 3. Drop the beams into the saddles and bolt. 4. Rafters and ties. 5. Rails and panels.
 
+## Two canopies or one
+
+Still two alike, 20 panels each; the picture shows one. One 75 ft canopy might do with 10 posts instead of 12 at 15 ft spacing (not calculated), saving perhaps $3,000. Two keep the lane, one inverter each, and let the family learn on the first.
+
 ## What still has to be worked out
 
 - **Hole depth.** 6.0 to 6.4 ft if the code's doubled soil pressure applies, 8.0 to 8.5 ft if not (E-7). A simple soil test pays here; the auger may need an extension.
-- **The saddle.** It must carry about 3,000 lb up and 4,400 lb down. It is the one custom part: 12 alike, welded and drilled before galvanizing.
+- **The saddle.** It must carry about 3,200 lb up and 4,400 lb down. A stock cap exists: Simpson CCOQ, a CCQ column cap without legs, made to be welded to a steel post ([catalog pages](../../references/datasheets/Simpson_CCQ_CCOQ_column_caps_C-C-2021_p88-89.pdf)).
+  Listed uplift 5,370 to 6,785 lb, about 3,760 to 4,750 with the 0.7 wet factor; download far more than needed. Open: Simpson wants the post as wide as the beam (6 in tube against a 4-1/2 in beam: widen the beam or use a 5 in tube), gives no sideways rating on
+  that page, allows no beam joint in the cap for uplift, and leaves the weld to the designer. The cap comes bare, so it is welded on first and the whole post is then galvanized.
+- **Steel.** Common A500 tube. Order it cut, capped and hot-dip galvanized after welding from one fabricator; not pre-galvanized tube, whose zinc is thin. There are galvanizers in Columbus and Cincinnati.
 - **Rust at the concrete line** decides the life of the posts. Concrete finished above grade and sloped away, tar tape or epoxy on the tube from 10 in below to 4 in above, sealant around it, a yearly look.
 - Rafters, their ties and the panel feet at the wider spacing; beam splices (37 ft beams); posts must be set right the first time, since a welded top cannot be trimmed.
 - Independent review, then the engineers. This is steel posts under a timber roof: it changes the owner's earlier choice of all-timber post-frame (O-21).
