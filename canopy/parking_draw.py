@@ -1,4 +1,4 @@
-"""Drawings of the parking study: plan with the parked tractor, section through a stall, front and rear elevations, roof bracing."""
+"""Drawings of the parking study: 3D views, plan with the parked tractor, section through a stall, front and rear elevations, roof bracing."""
 
 from __future__ import annotations
 
@@ -8,7 +8,8 @@ from pathlib import Path
 
 import numpy as np
 
-from . import parking
+from . import guide_pic, parking
+from . import render3d as r3
 from .drawings import FILL, Sheet, _hull, ftin
 from .geometry import SECTIONS
 from .params import P
@@ -255,6 +256,53 @@ def roof_plan(p: P, c: P, g: P) -> Sheet:
     return s
 
 
+TONE = {"post": "new", "diag_ns": "temp", "diag_ew": "temp", "roof_diag": "steel_new", "packing": "stone", "spacer": "stone"}
+
+
+def iso(p: P, c: P, g: P, out: Path) -> str:
+    """Two views in three dimensions: as it would stand, from the south-east, and the timber from the open side. Parallel projection, so sizes can be compared."""
+    k = c.common
+    slope, up = np.array([0, math.cos(g.theta), math.sin(g.theta)]), np.array([0, -math.sin(g.theta), math.cos(g.theta)])
+
+    def on_roof(x, u, off):
+        return np.array([x, 0, g.zc(0)]) + u * slope + off * up
+
+    frame, roof = [], []
+    for m in g.members:
+        t, d = SECTIONS[m.section]
+        faces = r3.box((m.a + m.b) / 2, m.b - m.a, m.depth_dir, (float(np.linalg.norm(m.b - m.a)), t, d))
+        if m.role == "post":  # the box runs to its high corner; the top is cut to the roof's slope
+            z = max(m.a[2], m.b[2])
+            y = float(m.a[1])
+            faces = r3.box((m.a[0], y, (min(m.a[2], m.b[2]) + z) / 2), (0, 0, 1), (0, 1, 0), (abs(m.b[2] - m.a[2]) + 2 * g.post_w, t, d))
+            faces = r3.clip(faces, on_roof(m.a[0], 0, g.rafter_d / 2), up)
+            faces = r3.clip(faces, (0, 0, g.z_post_bot), (0, 0, -1))
+        frame.append(r3.Solid(m.id, faces, TONE.get(m.role, "built")))
+    for ln in "SN":
+        for i, x in enumerate(g.post_x):
+            q, top = k.pedestal_square_in, g.z_pier_top
+            frame.append(r3.Solid(f"pier{ln}{i}", r3.box((x, g.y_post[ln], top / 2), (1, 0, 0), (0, 0, 1), (q, q, top)), "concrete"))
+            s = p.connectors.mpb_sleeve_height_in + g.z_post_bot - top
+            frame.append(r3.Solid(f"base{ln}{i}", r3.box((x, g.y_post[ln], top + s / 2), (1, 0, 0), (0, 0, 1), (g.post_w + 0.3, g.post_w + 0.3, s)), "steel"))
+    lift = g.rafter_d / 2 + p.frame.stack_rafter_to_panel_in + g.panel_t / 2
+    for i, (x, u, w, h) in enumerate(g.panels):
+        roof.append(r3.Solid(f"panel{i}", r3.box(on_roof(x + w / 2, u + h / 2, lift), (1, 0, 0), up, (w, h, g.panel_t)), "panel"))
+    focus = [v for q in [*frame, *roof] for f in q.faces for v in f]
+    pic = guide_pic.Pic()
+    south, north = r3.Camera(150, 28), r3.Camera(35, 20)
+    pic.view([*frame, *roof], south, focus, (20, 100, 780, 800), margin=8)
+    pic.view(frame, north, focus, (800, 100, 780, 800), margin=8)
+    pic.text((20, 24), STAMP, 14, color=guide_pic.RED, weight="bold")
+    pic.text((20, 62), f"{g.con.id}: one canopy in three dimensions, {g.con.tilt_deg:g} degrees", 17, weight="bold")
+    pic.text((410, 880), f"from the south-east, with its {len(g.panels)} panels", 15, ha="center")
+    pic.text((1190, 880), "from the north-east (open side in front), without the panels", 15, ha="center")
+    pic.text((20, 940), "Yellow: posts. Green: diagonals. Red: flat diagonals under the rafters. Dark grey: spacers and packing. Light: beams, rafters, blocking.", 13)
+    pic.text((20, 970), "Screws, bolts, rails and the concrete below the ground are not drawn. The second canopy is the same.", 13)
+    name = f"{g.con.id}_iso"
+    pic.save(out / f"{name}.png")
+    return name
+
+
 def draw(p: P, c: P, g: P, out: Path, full: bool = False) -> list[str]:
     room = parking.parking(c, g)
     sheets = [plan(p, c, g, room), section(p, c, g, room)]
@@ -262,7 +310,7 @@ def draw(p: P, c: P, g: P, out: Path, full: bool = False) -> list[str]:
         sheets += [elevation(p, c, g, room, "N"), elevation(p, c, g, room, "S"), roof_plan(p, c, g), joint(p, c, g)]
     for q in sheets:
         q.save(out)
-    return [q.name for q in sheets]
+    return [q.name for q in sheets] + ([iso(p, c, g, out)] if full else [])
 
 
 __all__ = ["FILL", "draw"]

@@ -65,7 +65,8 @@ def current(res: dict, c: P) -> list[str]:
              "Where the pairs cross, both are screwed to a spacer; without that the outer planks are too slender. The packing is fixed to the post with screws of its own; their places are not detailed yet.\n"
              "- The two pairs are not spares for each other: with an inner diagonal, an outer one or a roof diagonal missing the frame fails at full design wind. They must be inspected, and none may be taken out for access.\n"
              "- Not dry storage: rain comes through between the panels.\n"),
-            f"![Plan of {cid}]({cid}_plan.png)\n", f"![Section of {cid}]({cid}_section.png)\n"]
+            f"![{cid} in three dimensions]({cid}_iso.png)\n", f"![Plan of {cid}]({cid}_plan.png)\n", f"![Section of {cid}]({cid}_section.png)\n",
+            f"More sheets: [front]({cid}_front.png), [rear line]({cid}_rear.png), [roof framing]({cid}_roof.png), [joint]({cid}_joint.png).\n"]
 
 
 def markdown(res: dict, c: P) -> str:

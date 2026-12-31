@@ -38,9 +38,13 @@ What moves K22X:
 - The two pairs are not spares for each other: with an inner diagonal, an outer one or a roof diagonal missing the frame fails at full design wind. They must be inspected, and none may be taken out for access.
 - Not dry storage: rain comes through between the panels.
 
+![K22X in three dimensions](K22X_iso.png)
+
 ![Plan of K22X](K22X_plan.png)
 
 ![Section of K22X](K22X_section.png)
+
+More sheets: [front](K22X_front.png), [rear line](K22X_rear.png), [roof framing](K22X_roof.png), [joint](K22X_joint.png).
 
 ## 1. Result of the parking study of 2026-12-30: F15
 
