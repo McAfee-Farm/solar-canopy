@@ -1,5 +1,5 @@
 {
- "inputs_sha256": "7eea8de18a5639126339a3155b4bc20f30697250df7105e586012479eabd87ee",
+ "inputs_sha256": "028e0c1f959a8c5f44d77f68f4a543904d3892b8c0ee6933519c977e219019bd",
  "selected": "F15",
  "concepts": {
   "E22": {
@@ -30215,7 +30215,7 @@
   "d_rows_over": 0,
   "d_usd": 73530.0,
   "d_same_auger_usd": 72280.0,
-  "ground_mount_usd": 18242.0,
+  "ground_mount_usd": 22208.0,
   "electrical_usd": 7940.9
  },
  "play": {

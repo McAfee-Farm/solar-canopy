@@ -46,7 +46,9 @@ Resuming work in progress: read [RESUME.md](RESUME.md) for the state and the nex
    and any required approvals separately.
    **Changed again 2026-12-31:** a barn will take the heavy equipment later. Large-equipment parking and drive-through no longer drive the design;
    narrower stalls and more cross-bracing are accepted. The steeper roof (22.5 degrees) is preferred, for energy. It is a farm structure: it need not be as
-   strong as a dwelling, but must stand 20 years of Ohio weather with confidence. The layout followed now is K22X (`[current]` in `design/parking.toml`).
+   strong as a dwelling, but must stand 20 years of Ohio weather with confidence. Later the same day: leave the tractor out entirely; what counts is a simple, durable design, easy for a
+   small crew with the farm's equipment, modest storage for supplies and small vehicles, and close to ideal production, with the space under the panels usable: do not separate
+   panels and storage (O-21 is open). Until it is answered the layout is K22X (`[current]` in `design/parking.toml`).
 
 ## Working conventions
 

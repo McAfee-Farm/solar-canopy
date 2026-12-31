@@ -239,7 +239,7 @@ Estimates, not quotes: unit prices of the project's bill of materials, quantitie
 - **Stalls:** three stalls (F15) cost $278 more than two (G15), and G15 fails at the base (1.40) because its front diagonal has to start higher on the post.
 - **Posts:** going from eight posts to six saves $5,312 and 71 hours. With one stall instead of two (H15) the saving hardly grows ($407).
 - **Depth:** turning the panels sideways costs $1,484 against E15 and gives 33 in more depth, the difference between a tractor inside and one sticking out.
-- **A plain ground mount** (no shade, no parking) would be about $18,242 with the same wiring, without its site works or labour, from one seller's kit price (sunwatts.com, IronRidge ground mount kit for 40 panels, page read 2026-12-30 (order-by date without a year)). The canopy's extra is the price of the covered space.
+- **A plain ground mount** (no shade, no parking) would be about $22,208 with the same wiring, without its site works or labour, an estimate for an IronRidge XR1000 mount on 3 in pipe, unit prices seen 2026-12-31. The kit priced on 2026-12-30 (sunwatts.com) is withdrawn: its panels may be 40 in wide, ours are 44.6. The canopy's extra is the price of the covered space.
 
 | Concept | Tilt | kWh a year | Against now | December to February | Against now |
 |---|---|---|---|---|---|

@@ -47,6 +47,7 @@ nav:
       - Solar production: docs/calcs/solar.md
       - Electrical: docs/calcs/electrical.md
   - Comparison study: docs/study/comparison.md
+  - Simplest option: docs/study/simplest.md
   - Parking study: docs/study/parking/comparison.md
   - Parking field sheet: docs/study/parking/field_sheet.md
   - Assumptions: docs/assumptions.md

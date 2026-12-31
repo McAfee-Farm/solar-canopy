@@ -318,11 +318,11 @@ waste = 1.05                        # hardware spares
 extra_lug_usd = 9.0
 missing = ["wheel stops and gravel floor of the stalls", "guards for the diagonals and posts", "spoil removal", "a deeper reach for the auger if the farm's will not go to depth", "sales tax and delivery", "permit and engineer's fees"]
 
-[ground_mount]                      # benchmark only: no cover, no parking
-source = "sunwatts.com, IronRidge ground mount kit for 40 panels, page read 2026-12-30 (order-by date without a year)"
-kit_usd = 8200.0
+[ground_mount]                      # benchmark only: no cover, no parking. Middle of an estimated 10,000 to 18,000 USD without electrical (docs/study/simplest.md)
+source = "estimate for an IronRidge XR1000 mount on 3 in pipe, unit prices seen 2026-12-31. The kit priced on 2026-12-30 (sunwatts.com) is withdrawn: its panels may be 40 in wide, ours are 44.6"
+kit_usd = 12000.0
 shipping_usd = 1000.0
-concrete_yd3 = 4.6
+concrete_yd3 = 5.5
 
 [hours]                             # family labour, person-hours per piece. ASSUMED, for comparing options with each other only
 pier = 6.0

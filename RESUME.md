@@ -21,6 +21,7 @@ Date: 2026-12-30. Written by hand for whoever continues, person or agent. Update
 
 ## What to do next
 
+0. **First:** the owner's answer to O-21, steel posts without diagonals (S6) or K22X ([docs/study/simplest.md](docs/study/simplest.md)). Do not detail K22X before it.
 1. Have the owner read the site's wind speed from the ASCE Hazard Tool (E-23).
 2. Detail K22X (W-15, W-14), then have it reviewed again.
 3. Write the package for the family's civil engineers (E-2, E-7, E-9, E-18, E-22, E-23) and the questions to the makers.
