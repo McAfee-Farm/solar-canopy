@@ -27,6 +27,10 @@ screw_ns_length_in = 3.5            # Simpson SDS 1/4 x 3-1/2 north-south: short
 screw_ns_lb = 340.0                 # ESR-2236 Table 3, 1-1/2 in side member, reference value
 screw_ew_length_in = 4.5            # SDS 1/4 x 4-1/2 east-west: these joints lie below the seat blocks and their bolts
 screw_ew_lb = 350.0
+foot_cross_in = 33.0                # crossed partitions: foot of the second pair on the south post, above the east-west diagonals' feet
+top_cross_in = 86.0                 # and its top on the north post
+screw_cross_length_in = 6.0         # SDS 1/4 x 6: the second pair stands on 2x packing outside the first, so that the two pass each other
+screw_cross_lb = 264.0              # NDS yield mode IV through 3 in (root 0.188 in, Fyb 172,000 psi, G 0.55): ESR-2236 Table 3 stops at 1-3/4 in side members (4.1.6 allows the NDS value)
 screw_columns_in = [-2.0, 2.0]      # across the post: at least 1-1/2 in to each edge of the post and 1 in to the plank's (ESR-2236 Table 4A)
 screw_rows_in = [-3.0, 0.0, 3.0]    # up the post
 diagonal_end_past_screw_in = 3.0    # along the grain, load along the grain (ESR-2236 Table 4A)
@@ -92,6 +96,23 @@ roof = [0, 1, 2]
 blocking_lines = 2
 edge_plies = 1
 pier_depth_in = 78.0
+
+[[concept]]
+id = "K22"
+group = "K"
+title = "Panels as now, ten posts, rear braced in all four bays"
+like = "E22"
+posts_x = [-205.0, -102.5, 0.0, 102.5, 205.0]
+beam_end_x = 224.0
+rear = [0, 1, 2, 3]
+roof = [0, 1, 2, 3]
+
+[[concept]]
+id = "K22X"
+group = "K"
+title = "K22 with crossed diagonals in the partitions"
+like = "K22"
+crossed = true
 
 [[concept]]
 id = "E20"
@@ -188,9 +209,12 @@ like = "J22"
 tilt_deg = 15.0
 
 # --------------------------------------------------------------------------- what is run on the concept carried forward
-[selected]
+[current]
+id = "K22X"                         # the direction since 2026-12-31: the owner keeps 22.5 degrees and gives up parking large equipment (O-19, O-20)
+
+[selected]                          # of the parking study of 2026-12-30
 id = "F15"
-draw = ["F15", "J15", "E22"]        # plan and section; all sheets for the selected one
+draw = ["F15", "J15", "E22", "K22X"]        # plan and section; all sheets for the selected one
 
 [[sensitivity]]
 key = "ribs"
@@ -243,7 +267,51 @@ key = "low_beam"
 name = "82 in under the south beam instead of 90 (the tractor still fits; needs the owner's word)"
 common = { clear_height_in = 82.0 }
 
+[[sensitivity]]
+key = "k_107"
+concept = "K22X"
+name = "Design wind 107 mph instead of 115 (reported for this part of Ohio under ASCE 7-16; to be confirmed, E-23)"
+extra = { "design_criteria.wind_speed_mph" = 107 }
+
+[[sensitivity]]
+key = "k_wind_harsh"
+concept = "K22X"
+name = "115 mph, wind on the ribs inside the roof (E-18) and rafters sheltering each other to 0.50 (E-9), together"
+opts = { ribs = true, shelter = 0.5 }
+
+[[sensitivity]]
+key = "k_107_harsh"
+concept = "K22X"
+name = "107 mph with both harsh readings together: the author's best estimate, on the high side"
+extra = { "design_criteria.wind_speed_mph" = 107 }
+opts = { ribs = true, shelter = 0.5 }
+
+[[sensitivity]]
+key = "k_stiff_base"
+concept = "K22X"
+name = "Post base half as stiff again as published"
+extra = { "connectors.mpb_rot_stiffness_lbin_per_rad" = 8272500 }
+
+[[sensitivity]]
+key = "k_lost_ew"
+concept = "K22X"
+name = "An end rear diagonal missing"
+opts = { drop = ["DES3"] }
+
+[[sensitivity]]
+key = "k_lost_ns"
+concept = "K22X"
+name = "The inner diagonal of the middle partition missing (its outer one still there)"
+opts = { drop = ["DN2"] }
+
+[[sensitivity]]
+key = "k_lost_outer"
+concept = "K22X"
+name = "The outer diagonal of the middle partition missing"
+opts = { drop = ["DM2"] }
+
 [cost]                              # USD, budget guesses like the bill of materials (W-4); quantities from the geometry, unit prices from canopy/bom.py
+sds_six_usd = 1.60                  # SDS 1/4 x 6, ASSUMED
 sds_short_usd = 0.95                # SDS 1/4 x 3-1/2, ASSUMED just under the 4-1/2 in screw of the bill
 pedestal_form_usd = 30.0            # ASSUMED: plywood box form for each square pier top, reused
 waste = 1.05                        # hardware spares

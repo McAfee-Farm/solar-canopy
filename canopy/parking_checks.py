@@ -99,8 +99,9 @@ def member_rows(p: P, c: P, g: P, r: P, tag: str, rows: Rows, posts_only: bool =
         dt, dd = SECTIONS[q.sec]
         apart = pw + dt
         e = timber.adjusted(q.sec, 1.0).emin
-        a = q.length / (k.diagonal_spacers + 1)
-        label = f"{'North-south' if q.role == 'diag_ns' else 'East-west'} diagonal, pair of {q.sec}"
+        part = max(b - a_ for a_, b in itertools.pairwise([0.0, *q.spacers, 1.0]))  # longest part between spacers
+        a = part * q.length
+        label = f"{'North-south' if q.role == 'diag_ns' else 'East-west'} diagonal, pair of {q.sec}{', outer' if q.pack else ''}"
         i1 = dd * dt**3 / 12
         pe = math.pi**2 * e * 2 * dd * dt * (apart / 2) ** 2 / q.length**2  # both planks acting together through the spacers
         pv = 2 * math.pi**2 * e * i1 / a**2 / 2  # what the planks' bending between spacers lets through, halved for slip of the spacer screws
@@ -110,7 +111,7 @@ def member_rows(p: P, c: P, g: P, r: P, tag: str, rows: Rows, posts_only: bool =
                 continue
             for n, mz, my, v, _ in parking.stations(r, q.name, cb.name):
                 for sg in (-1, 1):
-                    chk = timber.member_check(q.sec, 1, cb.cd, axial=n / 2 + sg * abs(my) / apart, mx=mz / 2, my=abs(my) / (k.diagonal_spacers + 1) ** 2, v=v / 2, lu_x=a, le_x=q.length, le_y=a)
+                    chk = timber.member_check(q.sec, 1, cb.cd, axial=n / 2 + sg * abs(my) / apart, mx=mz / 2, my=abs(my) * part**2, v=v / 2, lu_x=a, le_x=q.length, le_y=a)
                     rows.put("Members", label, "one plank between spacers, bending and axial", chk.ratio, 1.0, "ratio", cb.name, q.name, tag, "NDS 3.9", f"spacers {a:.0f} in apart")
                 rows.put("Members", label, "buckling of the pair as a ladder", max(n, 0), pcr, "lb", cb.name, q.name, tag, "Engesser, NDS Emin", "spacer slip taken as halving the shear stiffness")
     xs = sorted([*g.post_x, *g.field_x])
@@ -169,10 +170,10 @@ def joint_rows(p: P, c: P, g: P, r: P, tag: str, rows: Rows) -> None:
         for q in diag.values():
             mem = r.model.members[q.name]
             force = max(abs(float(mem.max_axial(cb.name))), abs(float(mem.min_axial(cb.name))))
-            j = f"{'North-south' if q.role == 'diag_ns' else 'East-west'} diagonal to the post"
+            j = f"{'North-south' if q.role == 'diag_ns' else 'East-west'} diagonal to the post{', outer pair' if q.pack else ''}"
             n_sc, sdd = q.screws, q.screw_lb * wet.screw
-            engaged = 2 * (q.screw_len - SECTIONS[q.sec][0]) / pw  # share of the post's breadth that the screws reach
-            rows.put("Diagonals", j, f"{n_sc} SDS 1/4 x {'3-1/2' if q.screw_len < 4 else '4-1/2'}, {n_sc // 2} a side", force, n_sc * sdd * cb.cd, "lb", cb.name, q.name, tag, "ICC-ES ESR-2236 Table 3 x 0.7", f"{force / (n_sc * sdd * cb.cd) * 0.7 / 0.4:.2f} if the wet factor were 0.4")
+            engaged = 2 * (q.screw_len - SECTIONS[q.sec][0] - q.pack) / pw  # share of the post's breadth that the screws reach
+            rows.put("Diagonals", j, f"{n_sc} SDS 1/4 x {'6' if q.pack else '3-1/2' if q.screw_len < 4 else '4-1/2'}, {n_sc // 2} a side", force, n_sc * sdd * cb.cd, "lb", cb.name, q.name, tag, "ESR-2236 4.1.6, NDS yield mode IV x 0.7" if q.pack else "ICC-ES ESR-2236 Table 3 x 0.7", f"{force / (n_sc * sdd * cb.cd) * 0.7 / 0.4:.2f} if the wet factor were 0.4")
             for nm in (r.model.members[q.name].i_node.name, r.model.members[q.name].j_node.name):
                 post = nm.split("_")[0]
                 v = 0.0

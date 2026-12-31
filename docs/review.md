@@ -36,7 +36,7 @@ state. Keep it current: when a finding is resolved, or a new review is run, chan
   missing from the brace steps). See [Round 6](#round-6-narrow-structural-check-and-first-review-of-the-build-guide).
 - Rounds 8 to 10 and 12 are the independent reviewer's own reviews of the design and of the study. Rounds 11 and 13 (2026-12-29 and 30) are the author's answers, each
   with two reviewers for the changed work. **Round 13 withdraws round 11's preference for option A.** See [Round 13](#round-13-2026-12-30-corrections-after-round-12-and-an-open-frame-on-hinged-bases).
-- Round 14 is the independent reviewer's. Round 15 (2026-12-30) is the [parking study](study/parking/comparison.md) and its reviews.
+- Round 14 is the independent reviewer's. Round 15 (2026-12-30) is the [parking study](study/parking/comparison.md) and its reviews. Round 16 (2026-12-31) is the layout followed since, K22X.
 - Where a later round replaced an earlier fix, the earlier row says so and points to the later one.
 
 Status words used below:
@@ -67,6 +67,7 @@ Status words used below:
 | Round 11, frame, loads and study | 6 major, 6 minor, wording | **The filed design fails with wind on its framing; no alternative is ready.** The study's first conclusions were wrong in three places and were corrected: option A has the most reserve, one-sided diagonals do not work, and the reliance on base twist is a range. See round 11 below and the [study](study/comparison.md) |
 | Round 11, access study | 2 major, 3 moderate, 2 minor | Every opening reproduced. The drawing no longer calls a bay passable without driving room |
 | Round 15, parking study: frame (twice), and parking, cost and field sheet | 7 confirmed, then 6 on the corrections; 10 on parking and documents | The first version of F15 failed a check that had not been run (post splitting at the beam bolts). Joint redesigned. **All rows of F15 are at or under 1.00 again, but the post base is estimated at about 1.1 while the cleats have play. Open before building** |
+| Round 16, K22X: 22.5 degrees with crossed bracing | 6 confirmed | Strength result stands (highest 0.90). Outer diagonals were too slender without a tie; tie added. **Not looked at again since** |
 
 What the first round changed, in one list: the posts are no longer notched (the beam sits on a bolted seat block on the outer
 post face); threaded rod became full-shank bolts; the bent rafters got a third bolt and a joint check for the real force; the
@@ -356,7 +357,7 @@ prices; the STEP model.
 | S5-1 | Major | **The post-base row (0.89) assumes the east-west brace joints have no play.** The sway rows allow 1/16 in at each of three joints. If the braces are idle until that play is taken up, the reviewer's estimate of the same straight-line sum is 1.12 (1.04 with play at the brace ends only; 1.00 with 1/32 in holes). This is S4-4 on the owner's standard reading. | The estimate is now computed by the package (`design._base_with_play`: linear models mixed, braces idle for the share of the load that takes up the slack) and gives the reviewer's figures: 1.12, 1.04, 1.00. It is printed beside the row in the proposal ("How hard the post bases work") and in assumptions.md, the row's note states the assumption, and a test checks the sentences (tightened after S6-11). **Round 6 found the estimate one-sided: with the north-south braces it is 1.27, and 1.30 for both (S6-1).** It is not a pass/fail row: it is an estimate with every joint slack in the worst direction at once. The documents no longer call the 0.89 margin, and carry an "open before building" notice. Ways to close it: the engineer rules the bending taken up while the braces bed in is secondary; or every knee-brace joint is made tight (drilled together in place, holes 1/32 in over), which brings the estimates to about 1.03 and no lower; or the base detail is changed. | **Open: engineer and owner** (see S6-1, S6-2 and the open items) |
 | S5-2 | Minor | The post-base row rises as the posts soften in torsion; the half-stiffness figure was given for sway and not for the base. | Computed and printed in assumptions.md: 0.96 at half the assumed factor. | Closed (the factor itself stays Open: engineer) |
 | S5-3 | Minor | Download was left out of the post-base sum; with it the worst sum is 0.892, level with the uplift case. | The axial term is now uplift or download, whichever uses more of its rating. The spring-base row is unchanged (0.894); the pinned-base row went from 0.40 to 0.44. Test added. | Closed |
-| S5-4 | Minor | "The maker's standard three-term sum" has no source in `references/`: ESR-3050 has no combination rule. | Documents and AGENTS.md now call it this design's reading of the usual straight-line rule, and list the question for Simpson. | Open: maker (Simpson's written rule for combined loads on an MPBZ) |
+| S5-4 | Minor | "The maker's standard three-term sum" has no source in `references/`: ESR-3050 has no combination rule. | Documents and AGENTS.md now call it this design's reading of the usual straight-line rule, and list the question for Simpson. | **Closed 2026-12-31:** the rule is in Simpson C-C-2021 p. 81, footnote 9. Before: open, maker (Simpson's written rule for combined loads on an MPBZ) |
 | S5-5 | Minor | The beam row (0.80) rests on two favourable readings: the plies as one piece for lateral stability, and the 1.15 repetitive-member factor on both axes. Reviewer: 0.92, 0.91 and 1.03 without one, the other, both. | The three figures are computed and printed in assumptions.md (0.93, 0.92, 1.04 as the worse of the two torsion runs; first printed from one run only, S6-3). Reproducing them showed the member check left out the NDS 3.9.2 magnifier on weak-axis bending when there is no axial load; it is in now (the beam row moves in the third decimal; a hand-calculation test covers it). | Open: engineer (whether the screwed plies act as one piece for stability) |
 | S5-6 | Minor | Timber missing from the model is about 1,260 lb, not "about 600 lb"; 10 % of dead plus snow. | The sentence is now computed from the member list (1,256 lb, 10 %) and names the gravity rows that have room for it. The model was not changed: leaving the weight out is the safe side for uplift, which governs. | Closed |
 | S5-7 | Minor | The top corner of each south east-west brace is 1.5 in from the first field rafter, where a hurricane tie is nailed to the same beam face; the tie's flange (about 1.75 in, scaled from a figure) would overlap it. | South brace drop reduced from 39 to 38 in: 2.5 in to the rafter, 0.75 in beyond the assumed flange. The flange width is a parameter marked ASSUMED, a fit test holds the clearance, and the build guide and assumptions.md say to measure a tie before cutting. South-line rows rose by 0.003 to 0.028 (beam bolts at an interior post 0.85 to 0.87). | Closed in the model; **Open: owner** (measure a tie) |
@@ -1081,6 +1082,23 @@ against 6.5 ft (E-7); turning held by the screws at the diagonals' ends; the MPB
 | P15-8 | Wrong question numbers; missing round 15 | Corrected |
 | P15-9 | Drawings: wrong diagonal size, unclear boxes, crossed lettering | Corrected; joint sheet and J15 elevations added |
 | P15-10 | L-feet over-counted, about $336 | Corrected |
+
+## Round 16 (2026-12-31) — K22X: present tilt, ten posts, crossed diagonals
+
+The owner prefers the steeper roof and gives up parking large equipment. A separate AI reviewer, not a licensed engineer, was given the code and results of K22X.
+**The hold remains.** The corrections below have not been looked at by a second person.
+
+| Finding | What was wrong | Status |
+|---|---|---|
+| K16-1 | The outer diagonals had no spacers but were checked as if they had three. Free over 115 in they are more slender than NDS 3.7.1.4 allows (77 against 50) | Corrected: both pairs are screwed to a spacer where they cross; own rows; a placement row for the limit |
+| K16-2 | "Each foot takes half the push" is false. The south feet take about 16 %. The outer pair works by propping the tall north post, whose base then bends less | Text corrected |
+| K16-3 | Losing an outer or a roof diagonal also takes the frame over 1.00 (1.15; 1.09 to 1.18) | Case added, text corrected: no diagonal is a spare |
+| K16-4 | Outer pair's screw row carried the wrong screw and source | Corrected |
+| K16-5 | Bays are 3 in wider than stated | Corrected: 89 in |
+| K16-6 | 6 in screws priced as 3-1/2 in, packing screws left out | Corrected |
+
+Concerns kept open: with the drying gap and slip of the screws the base is at 1.01 to 1.03 at 115 mph (E-22); the outer planks' screws at 264 lb might be 225 lb by an NDS footnote (row 0.35 to 0.41, no effect on the result); W-15.
+The reviewer's hand sums of base shear and overturning agree with the model.
 
 ## Open items
 

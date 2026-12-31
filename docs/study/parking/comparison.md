@@ -8,7 +8,41 @@
 Inputs: [design/parking.toml](../../../design/parking.toml). Results: [results.json](results.json) (everything), [concepts.csv](concepts.csv), [checks.csv](checks.csv), [stalls.csv](stalls.csv), [cost.csv](cost.csv), [solar.csv](solar.csv), [sensitivity.csv](sensitivity.csv). To measure and stake the site: [field_sheet.md](field_sheet.md).
 Reviews: [review.md](../../review.md), round 15. Open points: [open_questions.md](../../open_questions.md).
 
-## 1. Result
+## The direction now: K22X, 22.5 degrees with crossed bracing
+
+On 2026-12-31 the owner put energy before parking: heavy equipment will go into a barn later, narrower stalls are acceptable, and the steeper roof is preferred. **K22X answers that:** the panels as in the design as filed, on ten posts per canopy, with two diagonal pairs crossing in every partition and a diagonal in every bay of the rear line. The north side stays open. The second pair props the tall north post, so that its base bends less; with one pair per partition (K22) the post base is at 1.15. No row is above 1.00: 55 rows, highest 0.90. **The hold stays.**
+
+|  | K22X | F15: the parking study's choice | Design as filed |
+|---|---|---|---|
+| Rows above 1.00 | 0 | 0 | 10 (adopted loading) |
+| Highest row | 0.90 | 0.98 | - |
+| Materials and rentals, both canopies, auger on the farm | $51,208 | $44,847 | $41,795 |
+| Family labour, person-hours (guess) | 661 | 557 | 514 |
+| Energy, kWh a year | 27,205 | 26,429 | 27,205 |
+| Clear width of a bay, above and at the piers, in | 89 / 82 | 103 / 94 | - |
+
+What moves K22X:
+
+| Change | Rows above 1.00 | Highest | Part |
+|---|---|---|---|
+| Design wind 107 mph instead of 115 (reported for this part of Ohio under ASCE 7-16; to be confirmed, E-23) | 0 | 0.79 | Concrete pier |
+| 115 mph, wind on the ribs inside the roof (E-18) and rafters sheltering each other to 0.50 (E-9), together | 3 | 1.07 | Simpson MPB88Z |
+| 107 mph with both harsh readings together: the author's best estimate, on the high side | 0 | 0.94 | Simpson MPB88Z |
+| Post base half as stiff again as published | 0 | 0.98 | Simpson MPB88Z |
+| An end rear diagonal missing | 0 | 0.89 | Simpson MPB88Z |
+| The inner diagonal of the middle partition missing (its outer one still there) | 9 | 3.40 | Bent rafters to the north posts |
+| The outer diagonal of the middle partition missing | 1 | 1.15 | Simpson MPB88Z |
+
+- **Green posts shrink.** With a gap of 0.15 in at the cleats the post base is estimated at 1.00 at 115 mph, before any slip of the screws, which adds a little (E-22). Do not call that a pass.
+- The second pair stands on 2x packing outside the first. Its screws are counted at 264 lb (NDS yield value through 3 in of side member), because the code report's tested values stop at 1-3/4 in. Where the pairs cross, both are screwed to a spacer; without that the outer planks are too slender. The packing is fixed to the post with screws of its own; their places are not detailed yet.
+- The two pairs are not spares for each other: with an inner diagonal, an outer one or a roof diagonal missing the frame fails at full design wind. They must be inspected, and none may be taken out for access.
+- Not dry storage: rain comes through between the panels.
+
+![Plan of K22X](K22X_plan.png)
+
+![Section of K22X](K22X_section.png)
+
+## 1. Result of the parking study of 2026-12-30: F15
 
 **Take F15 forward for engineering review: four rows of five panels laid sideways at 15 degrees, eight posts per canopy, three stalls entered from the north.** It is the only arrangement tried in which the tractor stands wholly inside the drip line and no row of the check list is above 1.00 (52 rows, highest 0.98). It stands on post bases taken as plain hinges that are free to twist, which the open frames of the earlier study could not do without purpose-made steel.
 
@@ -57,6 +91,8 @@ The tractor is taken as a box 137.3 in long, 71.6 in wide and 91.4 in high from 
 | Concept | Roof on the ground, E-W x N-S | Clear depth, rear brace to front drip line | Clear width: above / at the piers | Tractor stalls | Side room left after allowances | Room to get off, parked to one side |
 |---|---|---|---|---|---|---|
 | E22 | 37.6 ft x 11.6 ft | 116 in | 130 / 121 in | none: tail 23 in outside | 35 in | 51 in |
+| K22 | 37.6 ft x 11.6 ft | 116 in | 92 / 82 in | none: tail 23 in outside | -3 in | 13 in |
+| K22X | 37.6 ft x 11.6 ft | 116 in | 89 / 82 in | none: tail 23 in outside | -3 in | 11 in |
 | E20 | 37.6 ft x 11.8 ft | 118 in | 130 / 121 in | none: tail 21 in outside | 35 in | 51 in |
 | E15 | 37.6 ft x 12.2 ft | 122 in | 130 / 121 in | none: tail 18 in outside | 35 in | 51 in |
 | F22 | 31.6 ft x 13.9 ft | 148 in | 103 / 94 in | 3 | 8 in | 24 in |
@@ -84,6 +120,8 @@ Loads are those adopted for design development (review round 11): Risk Category 
 | Concept | Tilt | Rows above 1.00 | Highest | What governs | Next | Largest pier uplift |
 |---|---|---|---|---|---|---|
 | E22 | 22.5 | 3 of 52 | 1.47 | Simpson MPB88Z: axial, shear and moment added | North-south diagonal to the post 1.14 | 3,664 lb |
+| K22 | 22.5 | 1 of 52 | 1.15 | Simpson MPB88Z: axial, shear and moment added | Post at a north-south diagonal's screws 0.89 | 2,690 lb |
+| K22X | 22.5 | 0 of 55 | 0.90 | Simpson MPB88Z: axial, shear and moment added | L-foot and lag 0.88 | 2,691 lb |
 | E20 | 20 | 3 of 52 | 1.33 | Simpson MPB88Z: axial, shear and moment added | North-south diagonal to the post 1.03 | 3,331 lb |
 | E15 | 15 | 1 of 52 | 1.08 | Simpson MPB88Z: axial, shear and moment added | L-foot and lag 0.87 | 2,753 lb |
 | F22 | 22.5 | 3 of 52 | 1.35 | Simpson MPB88Z: axial, shear and moment added | Post at a north-south diagonal's screws 1.05 | 2,884 lb |
@@ -159,6 +197,13 @@ The other 28 rows are lower and are in [checks.csv](checks.csv).
 | One interior north-south diagonal missing | F15 | 7 | 2.78 | Bent rafters to the south posts |
 | J15 (six posts), post base half as stiff as published | J15 | 1 | 1.02 | Simpson MPB88Z |
 | 82 in under the south beam instead of 90 (the tractor still fits; needs the owner's word) | F15 | 0 | 0.97 | Simpson MPB88Z |
+| Design wind 107 mph instead of 115 (reported for this part of Ohio under ASCE 7-16; to be confirmed, E-23) | K22X | 0 | 0.79 | Concrete pier |
+| 115 mph, wind on the ribs inside the roof (E-18) and rafters sheltering each other to 0.50 (E-9), together | K22X | 3 | 1.07 | Simpson MPB88Z |
+| 107 mph with both harsh readings together: the author's best estimate, on the high side | K22X | 0 | 0.94 | Simpson MPB88Z |
+| Post base half as stiff again as published | K22X | 0 | 0.98 | Simpson MPB88Z |
+| An end rear diagonal missing | K22X | 0 | 0.89 | Simpson MPB88Z |
+| The inner diagonal of the middle partition missing (its outer one still there) | K22X | 9 | 3.40 | Bent rafters to the north posts |
+| The outer diagonal of the middle partition missing | K22X | 1 | 1.15 | Simpson MPB88Z |
 
 - The question that matters most is E-18: whether wind also counts on the panel edge and the blocking inside the roof's depth. If so the base goes to 1.22.
 - The bent rafters have to hold the post heads against twist, through screws that are in the check list. With next to no hold the frame still stands, but 5 rows fail, the worst at 2.36, and the roof moves 9.5 in.
@@ -171,6 +216,8 @@ Estimates, not quotes: unit prices of the project's bill of materials, quantitie
 | Concept | Timber | Hardware | Foundations | Racking | Common | Total | Labour, h |
 |---|---|---|---|---|---|---|---|
 | E22 | $7,709 | $11,150 | $8,151 | $3,254 | $13,209 | **$43,471** | 520 |
+| K22 | $9,349 | $13,806 | $10,188 | $3,522 | $13,209 | **$50,074** | 621 |
+| K22X | $9,920 | $14,369 | $10,188 | $3,522 | $13,209 | **$51,208** | 661 |
 | E20 | $7,709 | $11,150 | $8,151 | $3,254 | $13,209 | **$43,471** | 520 |
 | E15 | $7,601 | $11,150 | $8,151 | $3,254 | $13,209 | **$43,363** | 520 |
 | F22 | $8,426 | $11,408 | $8,151 | $3,870 | $13,209 | **$45,063** | 557 |

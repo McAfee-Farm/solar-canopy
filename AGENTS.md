@@ -21,8 +21,8 @@ Resuming work in progress: read [RESUME.md](RESUME.md) for the state and the nex
    one 40-panel canopy, if the analysis supports it (it does: proposal section 3). No wood in the ground: posts stay above
    the concrete (rot at the ground line cannot be inspected). The post-base check is the standard straight-line three-term sum
    (axial, shear and moment as shares of their ratings); stricter combinations of our own making are reported for the
-   engineer, not used as limits (2026-12-27). No Simpson document for that sum is in `references/` yet: call it this
-   design's reading until one is (review S5-4). The owner wants
+   engineer, not used as limits (2026-12-27). The sum is the maker's own: Simpson
+   catalog C-C-2021 p. 81, footnote 9, in `references/` (S5-4, 2026-12-31). The owner wants
    more than a bare pass on the standard checks, by changes that add no risk or undue complexity elsewhere. (A target of
    about 0.85 for strength rows is the author's proposal; the owner has not set a number.)
 5. **Deliverables:** bill of materials, assembly steps, load and wind calculations, production calculations, and independent
@@ -44,6 +44,9 @@ Resuming work in progress: read [RESUME.md](RESUME.md) for the state and the nex
    for review by the family's civil engineers before the family builds it with a backhoe and skid steer with a 36 in auger.
    The New Holland tractor is the minimum for access. Housing the Cat 420F is optional (O-18). Confirm equipment reach
    and any required approvals separately.
+   **Changed again 2026-12-31:** a barn will take the heavy equipment later. Large-equipment parking and drive-through no longer drive the design;
+   narrower stalls and more cross-bracing are accepted. The steeper roof (22.5 degrees) is preferred, for energy. It is a farm structure: it need not be as
+   strong as a dwelling, but must stand 20 years of Ohio weather with confidence. The layout followed now is K22X (`[current]` in `design/parking.toml`).
 
 ## Working conventions
 

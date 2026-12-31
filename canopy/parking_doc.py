@@ -41,6 +41,33 @@ def stall_words(v: dict) -> str:
     return f"none: tail {out:.0f} in outside"
 
 
+def current(res: dict, c: P) -> list[str]:
+    """The direction taken after the parking study: the present tilt with more bracing."""
+    cid = c.current.id
+    v, s, one, b = res["concepts"][cid], res["concepts"][res["selected"]], res["concepts"]["K22"], res["benchmarks"]
+    sens = [q for q in res["sensitivity"] if q["concept"] == cid]
+    st = v["stalls"][0]
+    k = c.common
+    return [f"## The direction now: {cid}, {v['tilt_deg']:g} degrees with crossed bracing\n",
+            ("On 2026-12-31 the owner put energy before parking: heavy equipment will go into a barn later, narrower stalls are acceptable, and the steeper roof is preferred. "
+             f"**{cid} answers that:** the panels as in the design as filed, on ten posts per canopy, with two diagonal pairs crossing in every partition and a diagonal in every bay of the rear line. The north side stays open. "
+             f"The second pair props the tall north post, so that its base bends less; with one pair per partition (K22) the post base is at {find(one, 'MPB88Z')['ratio']:.2f}. No row is above 1.00: {len(v['rows'])} rows, highest {v['max_ratio']:.2f}. **The hold stays.**\n"),
+            table(["", cid, f"{s_id}: the parking study's choice" if (s_id := res["selected"]) else "", "Design as filed"],
+                  [["Rows above 1.00", v["rows_over_1"], s["rows_over_1"], f"{b['filed_rows_over']} (adopted loading)"], ["Highest row", f"{v['max_ratio']:.2f}", f"{s['max_ratio']:.2f}", "-"],
+                   ["Materials and rentals, both canopies, auger on the farm", usd(v["cost"]["total_usd"]), usd(s["cost"]["total_usd"]), usd(b["filed_same_auger_usd"])],
+                   ["Family labour, person-hours (guess)", f"{v['cost']['hours']:.0f}", f"{s['cost']['hours']:.0f}", f"{b['filed_hours']:.0f}"],
+                   ["Energy, kWh a year", f"{v['energy']['annual_kwh']:,.0f}", f"{s['energy']['annual_kwh']:,.0f}", f"{res['filed_energy']['annual_kwh']:,.0f}"],
+                   ["Clear width of a bay, above and at the piers, in", f"{st['width_above']:.0f} / {st['width_ground']:.0f}", f"{s['stalls'][0]['width_above']:.0f} / {s['stalls'][0]['width_ground']:.0f}", "-"]]),
+            f"What moves {cid}:\n",
+            table(["Change", "Rows above 1.00", "Highest", "Part"], [[q["name"], q["rows_over_1"], f"{q['max_ratio']:.2f}", q["worst"][0]["item"]] for q in sens]),
+            (f"- **Green posts shrink.** With a gap of {res['play'][cid]['gap_in']:.2f} in at the cleats the post base is estimated at {res['play'][cid]['ratio']:.2f} at 115 mph, before any slip of the screws, which adds a little (E-22). Do not call that a pass.\n"
+             f"- The second pair stands on 2x packing outside the first. Its screws are counted at {k.screw_cross_lb:g} lb (NDS yield value through 3 in of side member), because the code report's tested values stop at 1-3/4 in. "
+             "Where the pairs cross, both are screwed to a spacer; without that the outer planks are too slender. The packing is fixed to the post with screws of its own; their places are not detailed yet.\n"
+             "- The two pairs are not spares for each other: with an inner diagonal, an outer one or a roof diagonal missing the frame fails at full design wind. They must be inspected, and none may be taken out for access.\n"
+             "- Not dry storage: rain comes through between the panels.\n"),
+            f"![Plan of {cid}]({cid}_plan.png)\n", f"![Section of {cid}]({cid}_section.png)\n"]
+
+
 def markdown(res: dict, c: P) -> str:
     con, sel = res["concepts"], res["selected"]
     s, j, b = con[sel], con["J15"], res["benchmarks"]
@@ -57,7 +84,8 @@ def markdown(res: dict, c: P) -> str:
          ("Inputs: [design/parking.toml](../../../design/parking.toml). Results: [results.json](results.json) (everything), [concepts.csv](concepts.csv), [checks.csv](checks.csv), [stalls.csv](stalls.csv), "
          "[cost.csv](cost.csv), [solar.csv](solar.csv), [sensitivity.csv](sensitivity.csv). To measure and stake the site: [field_sheet.md](field_sheet.md).\n"
          "Reviews: [review.md](../../review.md), round 15. Open points: [open_questions.md](../../open_questions.md).\n"),
-         "## 1. Result\n",
+         *current(res, c),
+         f"## 1. Result of the parking study of 2026-12-30: {sel}\n",
          (f"**Take {sel} forward for engineering review: four rows of five panels laid sideways at {s['tilt_deg']:g} degrees, eight posts per canopy, three stalls entered from the north.** "
          f"It is the only arrangement tried in which the tractor stands wholly inside the drip line and no row of the check list is above 1.00 ({len(s['rows'])} rows, highest {s['max_ratio']:.2f}). "
          "It stands on post bases taken as plain hinges that are free to twist, which the open frames of the earlier study could not do without purpose-made steel.\n"),

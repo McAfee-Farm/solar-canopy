@@ -8,6 +8,30 @@ E22,2,Compact crossover (2024 Honda CR-V),False,130.5,121.0,117.39,25.5,45.076,2
 E22,3,"New Holland T2410, ROPS upright, full width to the top",False,130.5,121.0,115.89,35.4,23.407,11.197,51.15,46.4
 E22,3,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,130.5,121.0,115.89,23.4,118.11,25.497,39.15,34.4
 E22,3,Compact crossover (2024 Honda CR-V),False,130.5,121.0,115.89,25.5,70.907,36.097,41.25,36.5
+K22,1,"New Holland T2410, ROPS upright, full width to the top",False,92.0,82.5,115.89,-3.1,23.407,11.197,12.65,7.9
+K22,1,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,92.0,82.5,115.89,-15.1,118.11,25.497,0.65,-4.1
+K22,1,Compact crossover (2024 Honda CR-V),False,92.0,82.5,115.89,-13.0,70.907,36.097,2.75,-2.0
+K22,2,"New Holland T2410, ROPS upright, full width to the top",False,92.0,82.5,115.89,-3.1,23.407,11.197,12.65,7.9
+K22,2,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,92.0,82.5,115.89,-15.1,118.11,25.497,0.65,-4.1
+K22,2,Compact crossover (2024 Honda CR-V),False,92.0,82.5,115.89,-13.0,70.907,36.097,2.75,-2.0
+K22,3,"New Holland T2410, ROPS upright, full width to the top",False,92.0,82.5,115.89,-3.1,23.407,11.197,12.65,7.9
+K22,3,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,92.0,82.5,115.89,-15.1,118.11,25.497,0.65,-4.1
+K22,3,Compact crossover (2024 Honda CR-V),False,92.0,82.5,115.89,-13.0,70.907,36.097,2.75,-2.0
+K22,4,"New Holland T2410, ROPS upright, full width to the top",False,92.0,82.5,115.89,-3.1,23.407,11.197,12.65,7.9
+K22,4,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,92.0,82.5,115.89,-15.1,118.11,25.497,0.65,-4.1
+K22,4,Compact crossover (2024 Honda CR-V),False,92.0,82.5,115.89,-13.0,70.907,36.097,2.75,-2.0
+K22X,1,"New Holland T2410, ROPS upright, full width to the top",False,89.0,82.5,115.89,-3.1,23.407,11.197,11.15,7.9
+K22X,1,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,89.0,82.5,115.89,-15.1,118.11,25.497,-0.85,-4.1
+K22X,1,Compact crossover (2024 Honda CR-V),False,89.0,82.5,115.89,-13.0,70.907,36.097,1.25,-2.0
+K22X,2,"New Holland T2410, ROPS upright, full width to the top",False,89.0,82.5,115.89,-3.1,23.407,11.197,11.15,7.9
+K22X,2,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,89.0,82.5,115.89,-15.1,118.11,25.497,-0.85,-4.1
+K22X,2,Compact crossover (2024 Honda CR-V),False,89.0,82.5,115.89,-13.0,70.907,36.097,1.25,-2.0
+K22X,3,"New Holland T2410, ROPS upright, full width to the top",False,89.0,82.5,115.89,-3.1,23.407,11.197,11.15,7.9
+K22X,3,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,89.0,82.5,115.89,-15.1,118.11,25.497,-0.85,-4.1
+K22X,3,Compact crossover (2024 Honda CR-V),False,89.0,82.5,115.89,-13.0,70.907,36.097,1.25,-2.0
+K22X,4,"New Holland T2410, ROPS upright, full width to the top",False,89.0,82.5,115.89,-3.1,23.407,11.197,11.15,7.9
+K22X,4,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,89.0,82.5,115.89,-15.1,118.11,25.497,-0.85,-4.1
+K22X,4,Compact crossover (2024 Honda CR-V),False,89.0,82.5,115.89,-13.0,70.907,36.097,1.25,-2.0
 E20,1,"New Holland T2410, ROPS upright, full width to the top",False,130.5,121.0,118.07,35.4,21.231,10.621,51.15,46.4
 E20,1,"Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",False,130.5,121.0,118.07,23.4,115.93,24.921,39.15,34.4
 E20,1,Compact crossover (2024 Honda CR-V),False,130.5,121.0,118.07,25.5,68.731,35.521,41.25,36.5

@@ -1,5 +1,5 @@
 {
- "inputs_sha256": "fbdfc2d24773aebdb6a8b3841d997877bf18008a7b5d6c0a3e06d109c4eaf085",
+ "inputs_sha256": "7eea8de18a5639126339a3155b4bc20f30697250df7105e586012479eabd87ee",
  "selected": "F15",
  "concepts": {
   "E22": {
@@ -1934,6 +1934,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1386.0
       ],
@@ -2016,6 +2020,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 600,
+     "sds_six": 0,
      "rail_lines": 4,
      "rails": 12,
      "splices": 8,
@@ -2026,6 +2031,5452 @@
      "pier_ft3": 45.189,
      "concrete_yd3": 13.389,
      "excavation_yd3": 14.661,
+     "ties": 9
+    },
+    "canopies": 2
+   },
+   "energy": {
+    "annual_kwh": 27205.0,
+    "winter_kwh": 4617.4,
+    "monthly_kwh": [
+     1621.7,
+     1701.8,
+     2092.8,
+     2578.8,
+     2984.6,
+     3019.2,
+     2891.7,
+     2836.3,
+     2531.5,
+     2103.1,
+     1549.7,
+     1294.0
+    ],
+    "open_sky_kwh": 27260.0,
+    "rear_gain": 0.0689
+   }
+  },
+  "K22": {
+   "title": "Panels as now, ten posts, rear braced in all four bays",
+   "group": "K",
+   "layout": "portrait",
+   "tilt_deg": 22.5,
+   "con": {
+    "id": "K22",
+    "group": "K",
+    "title": "Panels as now, ten posts, rear braced in all four bays",
+    "layout": "portrait",
+    "tilt_deg": 22.5,
+    "rafter_length_in": 144.0,
+    "posts_x": [
+     -205.0,
+     -102.5,
+     0.0,
+     102.5,
+     205.0
+    ],
+    "beam_end_x": 224.0,
+    "rear": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "front": [],
+    "roof": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "blocking_lines": 2,
+    "edge_plies": 1,
+    "pier_depth_in": 78.0,
+    "like": "E22"
+   },
+   "shape": {
+    "projection_ew_in": 450.96,
+    "projection_ns_in": 139.72,
+    "slope_len_in": 151.24,
+    "rafter_in": 144.0,
+    "post_x": [
+     -205.0,
+     -102.5,
+     0.0,
+     102.5,
+     205.0
+    ],
+    "y_post": {
+     "S": 15.239,
+     "N": 117.8
+    },
+    "y_beam": {
+     "S": 9.2388,
+     "N": 123.8
+    },
+    "rear_drip_y": -3.3427,
+    "front_drip_y": 136.38,
+    "z_beam_top": {
+     "S": 101.25,
+     "N": 148.7
+    },
+    "z_post_top": {
+     "S": 115.39,
+     "N": 157.88
+    },
+    "z_front_rafter_low": 152.01,
+    "rafter_gap_in": 34.167,
+    "rail_x": null,
+    "rail_u": [
+     15.161,
+     52.72,
+     91.28,
+     128.84
+    ],
+    "timbers": 209,
+    "mean_roof_height_in": 136.64,
+    "diagonals": {
+     "DN0": {
+      "foot": [
+       -205.0,
+       117.8,
+       18.5
+      ],
+      "top": [
+       -205.0,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DN1": {
+      "foot": [
+       -102.5,
+       117.8,
+       18.5
+      ],
+      "top": [
+       -102.5,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DN2": {
+      "foot": [
+       0.0,
+       117.8,
+       18.5
+      ],
+      "top": [
+       0.0,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DN3": {
+      "foot": [
+       102.5,
+       117.8,
+       18.5
+      ],
+      "top": [
+       102.5,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DN4": {
+      "foot": [
+       205.0,
+       117.8,
+       18.5
+      ],
+      "top": [
+       205.0,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DES0": {
+      "foot": [
+       -205.0,
+       15.239,
+       20.0
+      ],
+      "top": [
+       -102.5,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     },
+     "DES1": {
+      "foot": [
+       -102.5,
+       15.239,
+       20.0
+      ],
+      "top": [
+       0.0,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     },
+     "DES2": {
+      "foot": [
+       0.0,
+       15.239,
+       20.0
+      ],
+      "top": [
+       102.5,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     },
+     "DES3": {
+      "foot": [
+       102.5,
+       15.239,
+       20.0
+      ],
+      "top": [
+       205.0,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     }
+    }
+   },
+   "stalls": [
+    {
+     "bay": 0,
+     "x": -153.75,
+     "a": -205.0,
+     "b": -102.5,
+     "width_above": 92.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 0,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 12.65,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 12.65
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 0,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": 0.65,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 0,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 2.75,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    },
+    {
+     "bay": 1,
+     "x": -51.25,
+     "a": -102.5,
+     "b": 0.0,
+     "width_above": 92.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 1,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 12.65,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 12.65
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 1,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": 0.65,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 1,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 2.75,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    },
+    {
+     "bay": 2,
+     "x": 51.25,
+     "a": 0.0,
+     "b": 102.5,
+     "width_above": 92.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 2,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 12.65,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 12.65
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 2,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": 0.65,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 2,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 2.75,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    },
+    {
+     "bay": 3,
+     "x": 153.75,
+     "a": 102.5,
+     "b": 205.0,
+     "width_above": 92.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 3,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 12.65,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 12.65
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 3,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": 0.65,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 3,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 2.75,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    }
+   ],
+   "tractor_stalls": 0,
+   "rows": [
+    {
+     "group": "Bases and piers",
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "demand": 1.1521,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 1.1521,
+     "combo": "D+0.6W180CA",
+     "where": "PN2_0",
+     "run": "bases hold, bent rafters give",
+     "ref": "ICC-ES ESR-3050, wet service",
+     "note": "a hinge carries no moment; the moment is that of the run with the published stiffness"
+    },
+    {
+     "group": "Diagonals",
+     "item": "Post at a north-south diagonal's screws",
+     "check": "splitting: shear beside the joint",
+     "demand": 2111.7,
+     "capacity": 2379.3,
+     "unit": "lb",
+     "ratio": 0.88754,
+     "combo": "0.6D+0.6W180CA",
+     "where": "PN2_DN2",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4.3.3",
+     "note": "screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+    },
+    {
+     "group": "Diagonals",
+     "item": "North-south diagonal to the post",
+     "check": "8 SDS 1/4 x 3-1/2, 4 a side",
+     "demand": 2702.2,
+     "capacity": 3046.4,
+     "unit": "lb",
+     "ratio": 0.88701,
+     "combo": "D+0.6W180CA",
+     "where": "DN2",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "1.55 if the wet factor were 0.4"
+    },
+    {
+     "group": "Racking",
+     "item": "L-foot and lag",
+     "check": "lift, corner pressure",
+     "demand": 551.69,
+     "capacity": 628.6,
+     "unit": "lb",
+     "ratio": 0.87765,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "IronRidge GF-1 letter x 0.7",
+     "note": ""
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "depth for the side load, soil pressure doubled for a post that may move 1/2 in",
+     "demand": 5.4756,
+     "capacity": 6.5,
+     "unit": "ft",
+     "ratio": 0.8424,
+     "combo": "0.6D+0.6W180CA",
+     "where": "PN2_0",
+     "run": "bases hold, bent rafters give",
+     "ref": "IBC 1807.3.2.1, ASSUMED soil",
+     "note": ""
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "demand": 288.86,
+     "capacity": 392.0,
+     "unit": "lb",
+     "ratio": 0.73688,
+     "combo": "0.6D+0.6WW-",
+     "where": "PN4",
+     "run": "post tops hold, bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "added in a straight line; the group as a spring of its load-slip stiffness"
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the north posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "demand": 1725.6,
+     "capacity": 2352.0,
+     "unit": "lb",
+     "ratio": 0.73367,
+     "combo": "0.6D+0.6WW-",
+     "where": "PN4",
+     "run": "post tops hold, bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "equal shares; bearing of these rafters on the beam is not counted; 1.28 at a wet factor of 0.4"
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the south posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "demand": 278.7,
+     "capacity": 392.0,
+     "unit": "lb",
+     "ratio": 0.71097,
+     "combo": "D+0.6W0OB",
+     "where": "PS2",
+     "run": "post tops hold, bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "added in a straight line; the group as a spring of its load-slip stiffness"
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "uplift against 0.6 of its own weight, no soil friction",
+     "demand": 2689.9,
+     "capacity": 3931.5,
+     "unit": "lb",
+     "ratio": 0.68421,
+     "combo": "0.6D+0.6W0OB",
+     "where": "PN2_0",
+     "run": "bent rafters give",
+     "ref": "ASCE 7 2.4.1",
+     "note": "pier 6552 lb; 0.31 with the assumed skin friction"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Cleat beside the post",
+     "check": "its end bearing on the side of the post",
+     "demand": 245.47,
+     "capacity": 375.0,
+     "unit": "psi",
+     "ratio": 0.65457,
+     "combo": "D+0.6WW-",
+     "where": "LKN0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.10",
+     "note": "even pressure on 5.25 in of its height, the push 2 in off the middle"
+    },
+    {
+     "group": "Rafter seats",
+     "item": "Field rafter on the beam",
+     "check": "push along the slope and sideways, 4 x 16d toe-nails",
+     "demand": 368.86,
+     "capacity": 571.1,
+     "unit": "lb",
+     "ratio": 0.64588,
+     "combo": "D+0.6WW-",
+     "where": "RF7N",
+     "run": "bent rafters give",
+     "ref": "NDS 12.1.6, 12.5.4.1",
+     "note": "a push to the north with the rafter bearing goes through the birdsmouth heel"
+    },
+    {
+     "group": "Members",
+     "item": "South post 8x8 No.2",
+     "check": "bending and axial together",
+     "demand": 0.62653,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.62653,
+     "combo": "D+0.6WE-",
+     "where": "PS1",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "buckling length the full height, 103 in"
+    },
+    {
+     "group": "Roof bracing",
+     "item": "Block to the bent rafters",
+     "check": "6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",
+     "demand": 1465.2,
+     "capacity": 2352.0,
+     "unit": "lb",
+     "ratio": 0.62297,
+     "combo": "0.6D+0.6WW+",
+     "where": "RB4",
+     "run": "bent rafters grip",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+    },
+    {
+     "group": "Members",
+     "item": "Beam 3-2x12",
+     "check": "bending and axial together",
+     "demand": 0.6111,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.6111,
+     "combo": "D+0.6WW+",
+     "where": "BMS3",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9, Cr 4.3.9",
+     "note": ""
+    },
+    {
+     "group": "Racking",
+     "item": "Panel",
+     "check": "press, corner pressure",
+     "demand": 44.897,
+     "capacity": 75.187,
+     "unit": "psf",
+     "ratio": 0.59713,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "Aptos test load / 1.5",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Cleat beside the post",
+     "check": "east-west push, worst of 12 SDS 1/4 x 4-1/2",
+     "demand": 232.82,
+     "capacity": 392.0,
+     "unit": "lb",
+     "ratio": 0.59392,
+     "combo": "D+0.6WW-",
+     "where": "LKN0",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "push taken 2 in off the middle"
+    },
+    {
+     "group": "Diagonals",
+     "item": "East-west diagonal to the post",
+     "check": "12 SDS 1/4 x 4-1/2, 6 a side",
+     "demand": 2690.1,
+     "capacity": 4704.0,
+     "unit": "lb",
+     "ratio": 0.57188,
+     "combo": "0.6D+0.6WE+",
+     "where": "DES0",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "1.00 if the wet factor were 0.4"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam bolts, 3/4 in",
+     "check": "lift",
+     "demand": 1820.6,
+     "capacity": 3195.8,
+     "unit": "lb",
+     "ratio": 0.56968,
+     "combo": "0.6D+0.6W0OA",
+     "where": "LKS0",
+     "run": "post tops hold",
+     "ref": "NDS 12.3, 12.5.1",
+     "note": "slots are level, so the bolts carry no east-west push; the seat block takes the download"
+    },
+    {
+     "group": "Sway",
+     "item": "North posts, east-west",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 1.3801,
+     "capacity": 2.4298,
+     "unit": "in",
+     "ratio": 0.56797,
+     "combo": "0.6D+0.6WW+",
+     "where": "N",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    },
+    {
+     "group": "Diagonals",
+     "item": "Post at an east-west diagonal's screws",
+     "check": "splitting: shear beside the joint",
+     "demand": 2025.1,
+     "capacity": 3569.0,
+     "unit": "lb",
+     "ratio": 0.56742,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0_DES0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4.3.3",
+     "note": "screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+    },
+    {
+     "group": "Members",
+     "item": "Bent rafter 2x12",
+     "check": "bending and axial together",
+     "demand": 0.55571,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.55571,
+     "combo": "D+0.6WE-",
+     "where": "RB4",
+     "run": "bent rafters grip",
+     "ref": "NDS 3.9",
+     "note": "equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks"
+    },
+    {
+     "group": "Racking",
+     "item": "Panel",
+     "check": "lift, corner pressure, clamps at the quarter points of the long edges",
+     "demand": 40.395,
+     "capacity": 75.187,
+     "unit": "psf",
+     "ratio": 0.53725,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "Aptos test load / 1.5",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Field rafter 2x12",
+     "check": "bending and axial together",
+     "demand": 0.52619,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.52619,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "RF1",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": ""
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the south posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "demand": 1220.9,
+     "capacity": 2352.0,
+     "unit": "lb",
+     "ratio": 0.51911,
+     "combo": "D+0.6W0OB",
+     "where": "PS0",
+     "run": "post tops hold",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "equal shares; bearing of these rafters on the beam is not counted; 0.91 at a wet factor of 0.4"
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "end bearing, friction not counted",
+     "demand": 774.82,
+     "capacity": 1500.0,
+     "unit": "psf",
+     "ratio": 0.51655,
+     "combo": "D+0.6W180CA",
+     "where": "PN2_0",
+     "run": "bent rafters give",
+     "ref": "IBC Table 1806.2, ASSUMED soil",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam end at its bolts",
+     "check": "splitting when lifted",
+     "demand": 1820.6,
+     "capacity": 3615.0,
+     "unit": "lb",
+     "ratio": 0.50362,
+     "combo": "0.6D+0.6W0OA",
+     "where": "LKS0",
+     "run": "post tops hold",
+     "ref": "NDS 3.4.3.3",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Strap across a beam butt joint (MSTA36Z)",
+     "check": "the whole pull of one beam end",
+     "demand": 733.49,
+     "capacity": 1579.2,
+     "unit": "lb",
+     "ratio": 0.46447,
+     "combo": "0.6D+0.6WW-",
+     "where": "S1",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2105 Table 3",
+     "note": ""
+    },
+    {
+     "group": "Sway",
+     "item": "Second-order effect, east-west",
+     "check": "load x sway / (shear x height), against 0.10",
+     "demand": 0.044312,
+     "capacity": 0.1,
+     "unit": "ratio",
+     "ratio": 0.44312,
+     "combo": "D+0.45WW++0.75S",
+     "where": "N",
+     "run": "bent rafters give",
+     "ref": "",
+     "note": "all the load at the worst line's sway"
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",
+     "demand": 2689.9,
+     "capacity": 6988.3,
+     "unit": "lb",
+     "ratio": 0.38492,
+     "combo": "0.6D+0.6W0OB",
+     "where": "PN2_0",
+     "run": "bent rafters give",
+     "ref": "ASCE 7 2.4.1, ASSUMED soil",
+     "note": "1.17 without the friction"
+    },
+    {
+     "group": "Roof bracing",
+     "item": "Roof diagonal to its block",
+     "check": "4 SDS 1/4 x 4-1/2",
+     "demand": 601.39,
+     "capacity": 1568.0,
+     "unit": "lb",
+     "ratio": 0.38354,
+     "combo": "D+0.6WE-",
+     "where": "DR3",
+     "run": "bent rafters grip",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Seat block bolts, 3/4 in",
+     "check": "download",
+     "demand": 2031.3,
+     "capacity": 5666.3,
+     "unit": "lb",
+     "ratio": 0.35849,
+     "combo": "D+0.6W180CA",
+     "where": "PS0",
+     "run": "post tops hold",
+     "ref": "NDS 12.3",
+     "note": ""
+    },
+    {
+     "group": "Racking",
+     "item": "Rail XR100",
+     "check": "bending over 34 in, corner pressure",
+     "demand": 2186.0,
+     "capacity": 6120.0,
+     "unit": "lb-in",
+     "ratio": 0.35718,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "Aluminum Design Manual",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "North post 8x8 No.2",
+     "check": "bending and axial together",
+     "demand": 0.35631,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.35631,
+     "combo": "0.6D+0.6W0OB",
+     "where": "PN2",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "buckling length the full height, 146 in"
+    },
+    {
+     "group": "Rafter seats",
+     "item": "Field rafter on the beam",
+     "check": "bearing across the grain",
+     "demand": 134.85,
+     "capacity": 378.55,
+     "unit": "psi",
+     "ratio": 0.35622,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "RF1S",
+     "run": "bent rafters give",
+     "ref": "NDS 3.10",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Bent rafter 2x12",
+     "check": "shear",
+     "demand": 0.30945,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.30945,
+     "combo": "D+0.6W0OA",
+     "where": "RB0",
+     "run": "post tops hold",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam bolts, 3/4 in",
+     "check": "beam pulled off or prised off the post: worst bolt, bearing under its plate washer",
+     "demand": 955.48,
+     "capacity": 3180.6,
+     "unit": "lb",
+     "ratio": 0.30041,
+     "combo": "D+0.6WE-",
+     "where": "LKS4",
+     "run": "post tops hold",
+     "ref": "NDS 3.10",
+     "note": "pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+    },
+    {
+     "group": "Members",
+     "item": "North-south diagonal, pair of 2x8",
+     "check": "buckling of the pair as a ladder",
+     "demand": 2702.2,
+     "capacity": 9333.1,
+     "unit": "lb",
+     "ratio": 0.28953,
+     "combo": "D+0.6W180CA",
+     "where": "DN2",
+     "run": "bent rafters give",
+     "ref": "Engesser, NDS Emin",
+     "note": "spacer slip taken as halving the shear stiffness"
+    },
+    {
+     "group": "Rafter seats",
+     "item": "Field rafter on the beam",
+     "check": "uplift, two H10AZ",
+     "demand": 415.71,
+     "capacity": 1456.0,
+     "unit": "lb",
+     "ratio": 0.28551,
+     "combo": "0.6D+0.6Wcc-",
+     "where": "RF6N",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2613 x 0.7",
+     "note": "ties carry no other load"
+    },
+    {
+     "group": "Racking",
+     "item": "L-foot and lag",
+     "check": "pull down the slope",
+     "demand": 70.834,
+     "capacity": 257.6,
+     "unit": "lb",
+     "ratio": 0.27498,
+     "combo": "D+S",
+     "where": "corner",
+     "run": "-",
+     "ref": "IronRidge GF-1 letter x 0.7",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Field rafter 2x12",
+     "check": "shear",
+     "demand": 0.22882,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.22882,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "RF1",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "North post 8x8 No.2",
+     "check": "shear",
+     "demand": 0.21495,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.21495,
+     "combo": "0.6D+0.6W180CA",
+     "where": "PN2",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "South post 8x8 No.2",
+     "check": "shear",
+     "demand": 0.20673,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.20673,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "East-west diagonal, pair of 2x10",
+     "check": "buckling of the pair as a ladder",
+     "demand": 2579.1,
+     "capacity": 13830.0,
+     "unit": "lb",
+     "ratio": 0.18648,
+     "combo": "D+0.6WW+",
+     "where": "DES0",
+     "run": "bent rafters give",
+     "ref": "Engesser, NDS Emin",
+     "note": "spacer slip taken as halving the shear stiffness"
+    },
+    {
+     "group": "Members",
+     "item": "Roof diagonal 2x6",
+     "check": "compression or tension",
+     "demand": 0.18502,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.18502,
+     "combo": "D+0.6WE-",
+     "where": "DR3",
+     "run": "bent rafters grip",
+     "ref": "NDS 3.7, 3.8",
+     "note": "held at each rafter it crosses, 45 in free"
+    },
+    {
+     "group": "Members",
+     "item": "North-south diagonal, pair of 2x8",
+     "check": "one plank between spacers, bending and axial",
+     "demand": 0.1647,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.1647,
+     "combo": "D+0.6W0OB",
+     "where": "DN2",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "spacers 30 in apart"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam on its seat block",
+     "check": "bearing across the grain",
+     "demand": 62.262,
+     "capacity": 378.55,
+     "unit": "psi",
+     "ratio": 0.16448,
+     "combo": "D+0.6W180CA",
+     "where": "PS0",
+     "run": "post tops hold",
+     "ref": "NDS 3.10",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "East-west diagonal, pair of 2x10",
+     "check": "one plank between spacers, bending and axial",
+     "demand": 0.14813,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.14813,
+     "combo": "D+0.6WE+",
+     "where": "DES0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "spacers 28 in apart"
+    },
+    {
+     "group": "Sway",
+     "item": "South posts, east-west",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 0.25355,
+     "capacity": 1.7218,
+     "unit": "in",
+     "ratio": 0.14726,
+     "combo": "D+0.6W180CA",
+     "where": "S",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    },
+    {
+     "group": "Sway",
+     "item": "South posts, north-south",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 0.24205,
+     "capacity": 1.7218,
+     "unit": "in",
+     "ratio": 0.14058,
+     "combo": "D+0.6W0OB",
+     "where": "S",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    },
+    {
+     "group": "Sway",
+     "item": "Second-order effect, north-south",
+     "check": "load x sway / (shear x height), against 0.10",
+     "demand": 0.010979,
+     "capacity": 0.1,
+     "unit": "ratio",
+     "ratio": 0.10979,
+     "combo": "D+0.45WE++0.75S",
+     "where": "N",
+     "run": "post tops hold, bent rafters give",
+     "ref": "",
+     "note": "all the load at the worst line's sway"
+    },
+    {
+     "group": "Sway",
+     "item": "North posts, north-south",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 0.24685,
+     "capacity": 2.4298,
+     "unit": "in",
+     "ratio": 0.10159,
+     "combo": "D+0.6W0OB",
+     "where": "N",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Beam 3-2x12",
+     "check": "shear",
+     "demand": 0.086344,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.086344,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "BMS0",
+     "run": "post tops hold",
+     "ref": "NDS 3.4",
+     "note": ""
+    }
+   ],
+   "rows_over_1": 1,
+   "max_ratio": 1.1521,
+   "info": {
+    "runs": {
+     "bent rafters grip": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2670.6,
+      "shear": 2103.4,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.1654,
+      "depth_single": 7.2738,
+      "sway_east-west_S": 0.16046,
+      "sway_east-west_N": 0.5479,
+      "sway_north-south_S": 0.23802,
+      "sway_north-south_N": 0.24278,
+      "ns_drag_lb": 7011.4,
+      "ew_drag_lb": 7189.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 0.72657,
+      "diagonals": {
+       "DN0": [
+        1938.4,
+        -1845.3
+       ],
+       "DN1": [
+        2449.6,
+        -2331.9
+       ],
+       "DN2": [
+        2673.9,
+        -2548.9
+       ],
+       "DN3": [
+        2480.1,
+        -2364.1
+       ],
+       "DN4": [
+        2001.4,
+        -1903.5
+       ],
+       "DES0": [
+        1699.5,
+        -1674.4
+       ],
+       "DES1": [
+        1966.5,
+        -1896.9
+       ],
+       "DES2": [
+        1777.7,
+        -1770.4
+       ],
+       "DES3": [
+        1321.6,
+        -1261.1
+       ],
+       "DR0": [
+        463.84,
+        -470.41
+       ],
+       "DR1": [
+        513.55,
+        -536.76
+       ],
+       "DR2": [
+        547.67,
+        -533.53
+       ],
+       "DR3": [
+        601.39,
+        -546.24
+       ]
+      }
+     },
+     "bent rafters give": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2689.9,
+      "shear": 2128.0,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.1738,
+      "depth_single": 7.3147,
+      "sway_east-west_S": 0.25355,
+      "sway_east-west_N": 1.3801,
+      "sway_north-south_S": 0.24205,
+      "sway_north-south_N": 0.24685,
+      "ns_drag_lb": 7011.4,
+      "ew_drag_lb": 7189.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 1.8265,
+      "diagonals": {
+       "DN0": [
+        1820.2,
+        -1721.5
+       ],
+       "DN1": [
+        2568.2,
+        -2449.3
+       ],
+       "DN2": [
+        2702.2,
+        -2587.8
+       ],
+       "DN3": [
+        2632.0,
+        -2526.1
+       ],
+       "DN4": [
+        1871.9,
+        -1762.5
+       ],
+       "DES0": [
+        2579.1,
+        -2690.1
+       ],
+       "DES1": [
+        2216.8,
+        -2159.9
+       ],
+       "DES2": [
+        1756.5,
+        -1710.3
+       ],
+       "DES3": [
+        420.87,
+        -367.95
+       ],
+       "DR0": [
+        593.63,
+        -559.53
+       ],
+       "DR1": [
+        432.64,
+        -437.23
+       ],
+       "DR2": [
+        413.04,
+        -411.18
+       ],
+       "DR3": [
+        449.16,
+        -408.43
+       ]
+      }
+     },
+     "bases hold": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2561.2,
+      "shear": 2100.7,
+      "moment": 1181.2,
+      "uplift_flooded_no_friction": 1.1177,
+      "depth_single": 7.5248,
+      "ns_drag_lb": 7011.4,
+      "ew_drag_lb": 7189.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 0.68033,
+      "diagonals": {
+       "DN0": [
+        1777.8,
+        -1689.5
+       ],
+       "DN1": [
+        2341.5,
+        -2222.4
+       ],
+       "DN2": [
+        2549.8,
+        -2425.6
+       ],
+       "DN3": [
+        2356.9,
+        -2245.4
+       ],
+       "DN4": [
+        1855.2,
+        -1755.4
+       ],
+       "DES0": [
+        1415.1,
+        -1403.4
+       ],
+       "DES1": [
+        1636.1,
+        -1564.1
+       ],
+       "DES2": [
+        1484.5,
+        -1467.0
+       ],
+       "DES3": [
+        1186.8,
+        -1116.3
+       ],
+       "DR0": [
+        340.02,
+        -333.62
+       ],
+       "DR1": [
+        370.48,
+        -383.8
+       ],
+       "DR2": [
+        397.98,
+        -380.01
+       ],
+       "DR3": [
+        452.85,
+        -395.67
+       ]
+      }
+     },
+     "bases hold, bent rafters give": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2575.3,
+      "shear": 2119.6,
+      "moment": 1699.6,
+      "uplift_flooded_no_friction": 1.1238,
+      "depth_single": 7.5571,
+      "ns_drag_lb": 7011.4,
+      "ew_drag_lb": 7189.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 1.041,
+      "diagonals": {
+       "DN0": [
+        1672.7,
+        -1582.6
+       ],
+       "DN1": [
+        2451.7,
+        -2330.6
+       ],
+       "DN2": [
+        2570.2,
+        -2453.2
+       ],
+       "DN3": [
+        2484.7,
+        -2381.6
+       ],
+       "DN4": [
+        1750.4,
+        -1640.3
+       ],
+       "DES0": [
+        1772.9,
+        -1952.7
+       ],
+       "DES1": [
+        1685.6,
+        -1645.8
+       ],
+       "DES2": [
+        1433.6,
+        -1385.7
+       ],
+       "DES3": [
+        645.87,
+        -542.3
+       ],
+       "DR0": [
+        358.92,
+        -295.26
+       ],
+       "DR1": [
+        261.74,
+        -258.77
+       ],
+       "DR2": [
+        252.54,
+        -244.25
+       ],
+       "DR3": [
+        282.02,
+        -228.13
+       ]
+      }
+     },
+     "post tops hold": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2672.1,
+      "shear": 2019.8,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.166,
+      "depth_single": 7.1327,
+      "sway_east-west_S": 0.15338,
+      "sway_east-west_N": 0.53507,
+      "sway_north-south_S": 0.19715,
+      "sway_north-south_N": 0.20858,
+      "ns_drag_lb": 6968.1,
+      "ew_drag_lb": 7146.3,
+      "dead_psf": 2.4208,
+      "max_move_in": 0.7002,
+      "diagonals": {
+       "DN0": [
+        1911.4,
+        -1814.0
+       ],
+       "DN1": [
+        2360.0,
+        -2239.7
+       ],
+       "DN2": [
+        2568.4,
+        -2439.0
+       ],
+       "DN3": [
+        2391.3,
+        -2272.6
+       ],
+       "DN4": [
+        1974.6,
+        -1873.0
+       ],
+       "DES0": [
+        1682.8,
+        -1653.5
+       ],
+       "DES1": [
+        1950.0,
+        -1880.8
+       ],
+       "DES2": [
+        1760.5,
+        -1747.6
+       ],
+       "DES3": [
+        1319.0,
+        -1249.8
+       ],
+       "DR0": [
+        455.7,
+        -457.88
+       ],
+       "DR1": [
+        508.68,
+        -527.32
+       ],
+       "DR2": [
+        538.58,
+        -527.58
+       ],
+       "DR3": [
+        590.0,
+        -539.13
+       ]
+      }
+     },
+     "post tops hold, bent rafters give": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2686.4,
+      "shear": 2036.5,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.1723,
+      "depth_single": 7.161,
+      "sway_east-west_S": 0.2467,
+      "sway_east-west_N": 1.3437,
+      "sway_north-south_S": 0.19957,
+      "sway_north-south_N": 0.2111,
+      "ns_drag_lb": 6968.1,
+      "ew_drag_lb": 7146.3,
+      "dead_psf": 2.4208,
+      "max_move_in": 1.7968,
+      "diagonals": {
+       "DN0": [
+        1803.7,
+        -1703.3
+       ],
+       "DN1": [
+        2465.9,
+        -2342.8
+       ],
+       "DN2": [
+        2587.2,
+        -2465.1
+       ],
+       "DN3": [
+        2522.9,
+        -2409.9
+       ],
+       "DN4": [
+        1857.8,
+        -1747.6
+       ],
+       "DES0": [
+        2556.6,
+        -2665.5
+       ],
+       "DES1": [
+        2195.0,
+        -2136.9
+       ],
+       "DES2": [
+        1737.5,
+        -1687.1
+       ],
+       "DES3": [
+        416.44,
+        -358.01
+       ],
+       "DR0": [
+        586.5,
+        -550.42
+       ],
+       "DR1": [
+        426.75,
+        -431.63
+       ],
+       "DR2": [
+        406.72,
+        -406.17
+       ],
+       "DR3": [
+        442.95,
+        -403.72
+       ]
+      }
+     }
+    }
+   },
+   "clashes": [],
+   "placements": [
+    {
+     "where": "Diagonal screws",
+     "what": "to the post's edge",
+     "have_in": 1.75,
+     "need_in": 1.5,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS0",
+     "what": "screw groups of DES0 and DN0, nearest rows",
+     "have_in": 59.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS1",
+     "what": "screw groups of DES1 and DES0, nearest rows",
+     "have_in": 40.77,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS1",
+     "what": "screw groups of DES0 and DN1, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS2",
+     "what": "screw groups of DES2 and DES1, nearest rows",
+     "have_in": 40.77,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS2",
+     "what": "screw groups of DES1 and DN2, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS3",
+     "what": "screw groups of DES3 and DES2, nearest rows",
+     "have_in": 40.77,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS3",
+     "what": "screw groups of DES2 and DN3, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS4",
+     "what": "screw groups of DES3 and DN4, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS",
+     "what": "beam bolts below the lowest rafter screws (they cross)",
+     "have_in": 7.43,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "PN",
+     "what": "beam bolts below the lowest rafter screws (they cross)",
+     "have_in": 2.46,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Diagonal screws",
+     "what": "north-south: tips to the seat block bolts' holes, which cross on the post's centreline",
+     "have_in": 1.34,
+     "need_in": 0.5,
+     "ok": true
+    },
+    {
+     "where": "PS",
+     "what": "east-west: top screws below the seat block and its bolts",
+     "have_in": 4.23,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Diagonal screws",
+     "what": "east-west: tips from the two faces apart",
+     "have_in": 1.5,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Beam bolts",
+     "what": "to the beam's lower edge, loaded under uplift",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "Cleat screws",
+     "what": "to the cleat's and the beam's edge",
+     "have_in": 1.5,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Cleat screws",
+     "what": "to the cleat's two ends, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "Cleat screws",
+     "what": "to the end of the beam",
+     "have_in": 3.25,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "Beam slots",
+     "what": "room for a green post to shrink and for the other movements, each side",
+     "have_in": 0.38,
+     "need_in": 0.34,
+     "ok": true
+    },
+    {
+     "where": "Beam slots",
+     "what": "bolt to a butted beam end, less the slot (2 diameters)",
+     "have_in": 1.5,
+     "need_in": 1.5,
+     "ok": true
+    },
+    {
+     "where": "Roof block",
+     "what": "field rafter clear of the bent rafters",
+     "have_in": 28.17,
+     "need_in": 1.0,
+     "ok": true
+    }
+   ],
+   "placements_bad": 0,
+   "cost": {
+    "groups": {
+     "Timber": 9348.6,
+     "Structural hardware": 13806.0,
+     "Foundations": 10188.0,
+     "Racking": 3522.4,
+     "Fabricated steel": 0.0,
+     "Electrical, shutdown, site and rentals (as filed, no auger rental)": 13209.0
+    },
+    "total_usd": 50074.0,
+    "lumber": {
+     "2x10": {
+      "pieces": 24,
+      "feet": 380,
+      "usd": 1083.0,
+      "lengths": {
+       "14 ft": 2,
+       "16 ft": 20
+      }
+     },
+     "2x12": {
+      "pieces": 90,
+      "feet": 1224,
+      "usd": 4406.4,
+      "lengths": {
+       "10 ft": 24,
+       "12 ft": 18,
+       "16 ft": 42
+      }
+     },
+     "2x6": {
+      "pieces": 10,
+      "feet": 120,
+      "usd": 132.0,
+      "lengths": {
+       "12 ft": 8
+      }
+     },
+     "2x8": {
+      "pieces": 22,
+      "feet": 352,
+      "usd": 739.2,
+      "lengths": {
+       "16 ft": 20
+      }
+     },
+     "8x8": {
+      "pieces": 22,
+      "feet": 332,
+      "usd": 2988.0,
+      "lengths": {
+       "10 ft": 2,
+       "12 ft": 2,
+       "16 ft": 16
+      }
+     }
+    },
+    "detail": {
+     "hardware": [
+      [
+       "MPB88Z post bases",
+       6000.0
+      ],
+      [
+       "3/4 in bolts with nuts",
+       2134.3
+      ],
+      [
+       "plate and round washers",
+       1360.8
+      ],
+      [
+       "SDS 1/4 x 3-1/2 screws",
+       159.6
+      ],
+      [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
+       "SDS 1/4 x 4-1/2 screws",
+       1903.4
+      ],
+      [
+       "H10AZ ties and nails",
+       327.94
+      ],
+      [
+       "straps, nails, ply screws, preservative, flashing, pads, sealant",
+       1920.0
+      ]
+     ],
+     "foundations": [
+      [
+       "concrete, 12 % over",
+       6935.7
+      ],
+      [
+       "square top forms",
+       600.0
+      ],
+      [
+       "cage bars",
+       1282.5
+      ],
+      [
+       "cage ties",
+       990.0
+      ],
+      [
+       "gravel, pads, wire, bagged mix",
+       380.0
+      ]
+     ],
+     "racking": [
+      [
+       "rails",
+       1632.0
+      ],
+      [
+       "splices",
+       192.0
+      ],
+      [
+       "L-feet, lags and pads",
+       1209.6
+      ],
+      [
+       "clamps",
+       395.2
+      ],
+      [
+       "lugs and caps",
+       93.6
+      ]
+     ]
+    },
+    "hours": 620.6,
+    "quantities": {
+     "count": {
+      "beam": 24,
+      "blocking": 48,
+      "cleat": 20,
+      "diag_ew": 8,
+      "diag_ns": 10,
+      "post": 10,
+      "rafter_bent": 10,
+      "rafter_field": 8,
+      "roof_block": 10,
+      "roof_diag": 4,
+      "seat_block": 30,
+      "spacer": 27
+     },
+     "posts": 10,
+     "piers": 10,
+     "pairs": 9,
+     "beam_bolts": 48,
+     "block_bolts": 30,
+     "sds_short": 80,
+     "field_seats": 16,
+     "butt": 6,
+     "sds_long": 824,
+     "sds_six": 0,
+     "rail_lines": 4,
+     "rails": 12,
+     "splices": 8,
+     "mid": 36,
+     "end": 8,
+     "lfeet": 72,
+     "rail_lugs": 4,
+     "pier_ft3": 45.189,
+     "concrete_yd3": 16.737,
+     "excavation_yd3": 18.326,
+     "ties": 9
+    },
+    "canopies": 2
+   },
+   "energy": {
+    "annual_kwh": 27205.0,
+    "winter_kwh": 4617.4,
+    "monthly_kwh": [
+     1621.7,
+     1701.8,
+     2092.8,
+     2578.8,
+     2984.6,
+     3019.2,
+     2891.7,
+     2836.3,
+     2531.5,
+     2103.1,
+     1549.7,
+     1294.0
+    ],
+    "open_sky_kwh": 27260.0,
+    "rear_gain": 0.0689
+   }
+  },
+  "K22X": {
+   "title": "K22 with crossed diagonals in the partitions",
+   "group": "K",
+   "layout": "portrait",
+   "tilt_deg": 22.5,
+   "con": {
+    "id": "K22X",
+    "group": "K",
+    "title": "K22 with crossed diagonals in the partitions",
+    "layout": "portrait",
+    "tilt_deg": 22.5,
+    "rafter_length_in": 144.0,
+    "posts_x": [
+     -205.0,
+     -102.5,
+     0.0,
+     102.5,
+     205.0
+    ],
+    "beam_end_x": 224.0,
+    "rear": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "front": [],
+    "roof": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "blocking_lines": 2,
+    "edge_plies": 1,
+    "pier_depth_in": 78.0,
+    "like": "K22",
+    "crossed": true
+   },
+   "shape": {
+    "projection_ew_in": 450.96,
+    "projection_ns_in": 139.72,
+    "slope_len_in": 151.24,
+    "rafter_in": 144.0,
+    "post_x": [
+     -205.0,
+     -102.5,
+     0.0,
+     102.5,
+     205.0
+    ],
+    "y_post": {
+     "S": 15.239,
+     "N": 117.8
+    },
+    "y_beam": {
+     "S": 9.2388,
+     "N": 123.8
+    },
+    "rear_drip_y": -3.3427,
+    "front_drip_y": 136.38,
+    "z_beam_top": {
+     "S": 101.25,
+     "N": 148.7
+    },
+    "z_post_top": {
+     "S": 115.39,
+     "N": 157.88
+    },
+    "z_front_rafter_low": 152.01,
+    "rafter_gap_in": 34.167,
+    "rail_x": null,
+    "rail_u": [
+     15.161,
+     52.72,
+     91.28,
+     128.84
+    ],
+    "timbers": 239,
+    "mean_roof_height_in": 136.64,
+    "diagonals": {
+     "DN0": {
+      "foot": [
+       -205.0,
+       117.8,
+       18.5
+      ],
+      "top": [
+       -205.0,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DM0": {
+      "foot": [
+       -205.0,
+       15.239,
+       33.0
+      ],
+      "top": [
+       -205.0,
+       117.8,
+       86.0
+      ],
+      "angle_deg": 27.328,
+      "cut_length_in": 126.38
+     },
+     "DN1": {
+      "foot": [
+       -102.5,
+       117.8,
+       18.5
+      ],
+      "top": [
+       -102.5,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DM1": {
+      "foot": [
+       -102.5,
+       15.239,
+       33.0
+      ],
+      "top": [
+       -102.5,
+       117.8,
+       86.0
+      ],
+      "angle_deg": 27.328,
+      "cut_length_in": 126.38
+     },
+     "DN2": {
+      "foot": [
+       0.0,
+       117.8,
+       18.5
+      ],
+      "top": [
+       0.0,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DM2": {
+      "foot": [
+       0.0,
+       15.239,
+       33.0
+      ],
+      "top": [
+       0.0,
+       117.8,
+       86.0
+      ],
+      "angle_deg": 27.328,
+      "cut_length_in": 126.38
+     },
+     "DN3": {
+      "foot": [
+       102.5,
+       117.8,
+       18.5
+      ],
+      "top": [
+       102.5,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DM3": {
+      "foot": [
+       102.5,
+       15.239,
+       33.0
+      ],
+      "top": [
+       102.5,
+       117.8,
+       86.0
+      ],
+      "angle_deg": 27.328,
+      "cut_length_in": 126.38
+     },
+     "DN4": {
+      "foot": [
+       205.0,
+       117.8,
+       18.5
+      ],
+      "top": [
+       205.0,
+       15.239,
+       83.498
+      ],
+      "angle_deg": 32.364,
+      "cut_length_in": 132.41
+     },
+     "DM4": {
+      "foot": [
+       205.0,
+       15.239,
+       33.0
+      ],
+      "top": [
+       205.0,
+       117.8,
+       86.0
+      ],
+      "angle_deg": 27.328,
+      "cut_length_in": 126.38
+     },
+     "DES0": {
+      "foot": [
+       -205.0,
+       15.239,
+       20.0
+      ],
+      "top": [
+       -102.5,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     },
+     "DES1": {
+      "foot": [
+       -102.5,
+       15.239,
+       20.0
+      ],
+      "top": [
+       0.0,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     },
+     "DES2": {
+      "foot": [
+       0.0,
+       15.239,
+       20.0
+      ],
+      "top": [
+       102.5,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     },
+     "DES3": {
+      "foot": [
+       102.5,
+       15.239,
+       20.0
+      ],
+      "top": [
+       205.0,
+       15.239,
+       66.775
+      ],
+      "angle_deg": 24.529,
+      "cut_length_in": 124.8
+     }
+    }
+   },
+   "stalls": [
+    {
+     "bay": 0,
+     "x": -153.75,
+     "a": -205.0,
+     "b": -102.5,
+     "width_above": 89.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 0,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 11.15,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 11.15
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 0,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": -0.85,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 0,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 1.25,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    },
+    {
+     "bay": 1,
+     "x": -51.25,
+     "a": -102.5,
+     "b": 0.0,
+     "width_above": 89.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 1,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 11.15,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 11.15
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 1,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": -0.85,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 1,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 1.25,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    },
+    {
+     "bay": 2,
+     "x": 51.25,
+     "a": 0.0,
+     "b": 102.5,
+     "width_above": 89.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 2,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 11.15,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 11.15
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 2,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": -0.85,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 2,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 1.25,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    },
+    {
+     "bay": 3,
+     "x": 153.75,
+     "a": 102.5,
+     "b": 205.0,
+     "width_above": 89.0,
+     "width_ground": 82.5,
+     "rear_y": 20.489,
+     "depth": 115.89,
+     "open_rear": false,
+     "depth_through": null,
+     "tractor": {
+      "vehicle": "New Holland T2410, ROPS upright, full width to the top",
+      "bay": 3,
+      "side_room_after_allowances": -3.1,
+      "side_bare": 10.9,
+      "one_side_bare": 11.15,
+      "one_side_pier": 7.9,
+      "y_nose": 22.489,
+      "y_tail": 159.79,
+      "outside_drip": 23.407,
+      "spare_depth": -23.407,
+      "nose_under_rear_beam": false,
+      "headroom": 11.197,
+      "fits": false,
+      "step_down": 11.15
+     },
+     "extra": {
+      "length": 0.0,
+      "width": -3.1,
+      "height": 11.197
+     },
+     "cars": [
+      {
+       "vehicle": "Full-size pickup (2024 F-150 SuperCrew, 5.5 ft bed)",
+       "bay": 3,
+       "side_room_after_allowances": -15.1,
+       "side_bare": -1.1,
+       "one_side_bare": -0.85,
+       "one_side_pier": -4.1,
+       "y_nose": 22.489,
+       "y_tail": 254.49,
+       "outside_drip": 118.11,
+       "spare_depth": -118.11,
+       "nose_under_rear_beam": false,
+       "headroom": 25.497,
+       "fits": false,
+       "door": false
+      },
+      {
+       "vehicle": "Compact crossover (2024 Honda CR-V)",
+       "bay": 3,
+       "side_room_after_allowances": -13.0,
+       "side_bare": 1.0,
+       "one_side_bare": 1.25,
+       "one_side_pier": -2.0,
+       "y_nose": 22.489,
+       "y_tail": 207.29,
+       "outside_drip": 70.907,
+       "spare_depth": -70.907,
+       "nose_under_rear_beam": false,
+       "headroom": 36.097,
+       "fits": false,
+       "door": false
+      }
+     ]
+    }
+   ],
+   "tractor_stalls": 0,
+   "rows": [
+    {
+     "group": "Bases and piers",
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "demand": 0.90143,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.90143,
+     "combo": "D+0.6WW+",
+     "where": "PN4_0",
+     "run": "bases hold, bent rafters give",
+     "ref": "ICC-ES ESR-3050, wet service",
+     "note": "a hinge carries no moment; the moment is that of the run with the published stiffness"
+    },
+    {
+     "group": "Racking",
+     "item": "L-foot and lag",
+     "check": "lift, corner pressure",
+     "demand": 551.69,
+     "capacity": 628.6,
+     "unit": "lb",
+     "ratio": 0.87765,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "IronRidge GF-1 letter x 0.7",
+     "note": ""
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "demand": 342.46,
+     "capacity": 392.0,
+     "unit": "lb",
+     "ratio": 0.87363,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "run": "post tops hold, bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "added in a straight line; the group as a spring of its load-slip stiffness"
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the north posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "demand": 2040.8,
+     "capacity": 2352.0,
+     "unit": "lb",
+     "ratio": 0.86768,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "run": "post tops hold, bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "equal shares; bearing of these rafters on the beam is not counted; 1.52 at a wet factor of 0.4"
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "depth for the side load, soil pressure doubled for a post that may move 1/2 in",
+     "demand": 5.5008,
+     "capacity": 6.5,
+     "unit": "ft",
+     "ratio": 0.84628,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0_0",
+     "run": "bent rafters give",
+     "ref": "IBC 1807.3.2.1, ASSUMED soil",
+     "note": ""
+    },
+    {
+     "group": "Diagonals",
+     "item": "North-south diagonal to the post",
+     "check": "8 SDS 1/4 x 3-1/2, 4 a side",
+     "demand": 2393.8,
+     "capacity": 3046.4,
+     "unit": "lb",
+     "ratio": 0.78577,
+     "combo": "D+0.6W180CA",
+     "where": "DN2",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "1.38 if the wet factor were 0.4"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Cleat beside the post",
+     "check": "its end bearing on the side of the post",
+     "demand": 273.24,
+     "capacity": 375.0,
+     "unit": "psi",
+     "ratio": 0.72863,
+     "combo": "D+0.6WW-",
+     "where": "LKN0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.10",
+     "note": "even pressure on 5.25 in of its height, the push 2 in off the middle"
+    },
+    {
+     "group": "Roof bracing",
+     "item": "Block to the bent rafters",
+     "check": "6 SDS 1/4 x 4-1/2 through each rafter: pull, its turning effect and the couple",
+     "demand": 1630.1,
+     "capacity": 2352.0,
+     "unit": "lb",
+     "ratio": 0.69308,
+     "combo": "0.6D+0.6WW+",
+     "where": "RB4",
+     "run": "bent rafters grip",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "half the pull a side, the couple of a pull 6.4 in below the rafters' centre, and the sideways bending; added"
+    },
+    {
+     "group": "Rafter seats",
+     "item": "Field rafter on the beam",
+     "check": "push along the slope and sideways, 4 x 16d toe-nails",
+     "demand": 391.14,
+     "capacity": 571.1,
+     "unit": "lb",
+     "ratio": 0.68488,
+     "combo": "D+0.6WW-",
+     "where": "RF7N",
+     "run": "bent rafters give",
+     "ref": "NDS 12.1.6, 12.5.4.1",
+     "note": "a push to the north with the rafter bearing goes through the birdsmouth heel"
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "uplift against 0.6 of its own weight, no soil friction",
+     "demand": 2691.3,
+     "capacity": 3931.5,
+     "unit": "lb",
+     "ratio": 0.68456,
+     "combo": "0.6D+0.6W0OB",
+     "where": "PN2_0",
+     "run": "bent rafters give",
+     "ref": "ASCE 7 2.4.1",
+     "note": "pier 6552 lb; 0.31 with the assumed skin friction"
+    },
+    {
+     "group": "Members",
+     "item": "Beam 3-2x12",
+     "check": "bending and axial together",
+     "demand": 0.67866,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.67866,
+     "combo": "D+0.6WW+",
+     "where": "BMS3",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9, Cr 4.3.9",
+     "note": ""
+    },
+    {
+     "group": "Diagonals",
+     "item": "Post at a north-south diagonal's screws",
+     "check": "splitting: shear beside the joint",
+     "demand": 1576.6,
+     "capacity": 2379.3,
+     "unit": "lb",
+     "ratio": 0.66264,
+     "combo": "D+0.6W180CA",
+     "where": "PN2_DN2",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4.3.3",
+     "note": "screws spread over the post: effective depth 5.8 in, near the end; only the 53 % of the breadth that the screws reach is counted"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Cleat beside the post",
+     "check": "east-west push, worst of 12 SDS 1/4 x 4-1/2",
+     "demand": 259.16,
+     "capacity": 392.0,
+     "unit": "lb",
+     "ratio": 0.66111,
+     "combo": "D+0.6WW-",
+     "where": "LKN0",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "push taken 2 in off the middle"
+    },
+    {
+     "group": "Diagonals",
+     "item": "Post at an east-west diagonal's screws",
+     "check": "splitting: shear beside the joint",
+     "demand": 2329.0,
+     "capacity": 3569.0,
+     "unit": "lb",
+     "ratio": 0.65256,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0_DES0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4.3.3",
+     "note": "screws spread over the post: effective depth 5.8 in, near the end; only the 80 % of the breadth that the screws reach is counted"
+    },
+    {
+     "group": "Diagonals",
+     "item": "East-west diagonal to the post",
+     "check": "12 SDS 1/4 x 4-1/2, 6 a side",
+     "demand": 3029.0,
+     "capacity": 4704.0,
+     "unit": "lb",
+     "ratio": 0.64392,
+     "combo": "0.6D+0.6WE+",
+     "where": "DES0",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "1.13 if the wet factor were 0.4"
+    },
+    {
+     "group": "Sway",
+     "item": "North posts, east-west",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 1.5579,
+     "capacity": 2.4298,
+     "unit": "in",
+     "ratio": 0.64118,
+     "combo": "0.6D+0.6WW+",
+     "where": "N",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "South post 8x8 No.2",
+     "check": "bending and axial together",
+     "demand": 0.62377,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.62377,
+     "combo": "D+0.6WE-",
+     "where": "PS1",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "buckling length the full height, 103 in"
+    },
+    {
+     "group": "Members",
+     "item": "Bent rafter 2x12",
+     "check": "bending and axial together",
+     "demand": 0.61272,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.61272,
+     "combo": "0.6D+0.6WW-",
+     "where": "RB4",
+     "run": "bent rafters grip",
+     "ref": "NDS 3.9",
+     "note": "equal shares: a rail over a post line stands on blocks between the two; between post and block the sideways bending is a couple in the two planks"
+    },
+    {
+     "group": "Racking",
+     "item": "Panel",
+     "check": "press, corner pressure",
+     "demand": 44.897,
+     "capacity": 75.187,
+     "unit": "psf",
+     "ratio": 0.59713,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "Aptos test load / 1.5",
+     "note": ""
+    },
+    {
+     "group": "Racking",
+     "item": "Panel",
+     "check": "lift, corner pressure, clamps at the quarter points of the long edges",
+     "demand": 40.395,
+     "capacity": 75.187,
+     "unit": "psf",
+     "ratio": 0.53725,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "Aptos test load / 1.5",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Field rafter 2x12",
+     "check": "bending and axial together",
+     "demand": 0.52618,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.52618,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "RF1",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": ""
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "end bearing, friction not counted",
+     "demand": 781.74,
+     "capacity": 1500.0,
+     "unit": "psf",
+     "ratio": 0.52116,
+     "combo": "D+0.6W180CA",
+     "where": "PN2_0",
+     "run": "bent rafters give",
+     "ref": "IBC Table 1806.2, ASSUMED soil",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Strap across a beam butt joint (MSTA36Z)",
+     "check": "the whole pull of one beam end",
+     "demand": 807.31,
+     "capacity": 1579.2,
+     "unit": "lb",
+     "ratio": 0.51121,
+     "combo": "0.6D+0.6WW-",
+     "where": "S1",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2105 Table 3",
+     "note": ""
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the south posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "demand": 191.25,
+     "capacity": 392.0,
+     "unit": "lb",
+     "ratio": 0.48788,
+     "combo": "D+0.6WE-",
+     "where": "PS4",
+     "run": "post tops hold",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "added in a straight line; the group as a spring of its load-slip stiffness"
+    },
+    {
+     "group": "Post tops",
+     "item": "Bent rafters to the south posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "demand": 1119.0,
+     "capacity": 2352.0,
+     "unit": "lb",
+     "ratio": 0.47576,
+     "combo": "D+0.6WE-",
+     "where": "PS4",
+     "run": "post tops hold",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": "equal shares; bearing of these rafters on the beam is not counted; 0.83 at a wet factor of 0.4"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam bolts, 3/4 in",
+     "check": "beam pulled off or prised off the post: worst bolt, bearing under its plate washer",
+     "demand": 1478.1,
+     "capacity": 3180.6,
+     "unit": "lb",
+     "ratio": 0.46473,
+     "combo": "D+0.6W180CA",
+     "where": "LKN0",
+     "run": "post tops hold",
+     "ref": "NDS 3.10",
+     "note": "pull, turning about the plumb line on the post's half breadth, and rolling about the beam's lower edge on the top bolt; added"
+    },
+    {
+     "group": "Sway",
+     "item": "Second-order effect, east-west",
+     "check": "load x sway / (shear x height), against 0.10",
+     "demand": 0.044121,
+     "capacity": 0.1,
+     "unit": "ratio",
+     "ratio": 0.44121,
+     "combo": "D+0.45WW++0.75S",
+     "where": "N",
+     "run": "bent rafters give",
+     "ref": "",
+     "note": "all the load at the worst line's sway"
+    },
+    {
+     "group": "Roof bracing",
+     "item": "Roof diagonal to its block",
+     "check": "4 SDS 1/4 x 4-1/2",
+     "demand": 688.14,
+     "capacity": 1568.0,
+     "unit": "lb",
+     "ratio": 0.43886,
+     "combo": "0.6D+0.6WE+",
+     "where": "DR0",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2236 Table 3 x 0.7",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "North-south diagonal, pair of 2x8, outer",
+     "check": "buckling of the pair as a ladder",
+     "demand": 833.21,
+     "capacity": 2088.5,
+     "unit": "lb",
+     "ratio": 0.39896,
+     "combo": "D+0.6W0OB",
+     "where": "DM2",
+     "run": "bent rafters give",
+     "ref": "Engesser, NDS Emin",
+     "note": "spacer slip taken as halving the shear stiffness"
+    },
+    {
+     "group": "Bases and piers",
+     "item": "Concrete pier",
+     "check": "uplift with water up to grade, 0.6 of the buoyant weight and the assumed skin friction",
+     "demand": 2691.3,
+     "capacity": 6988.3,
+     "unit": "lb",
+     "ratio": 0.38512,
+     "combo": "0.6D+0.6W0OB",
+     "where": "PN2_0",
+     "run": "bent rafters give",
+     "ref": "ASCE 7 2.4.1, ASSUMED soil",
+     "note": "1.17 without the friction"
+    },
+    {
+     "group": "Racking",
+     "item": "Rail XR100",
+     "check": "bending over 34 in, corner pressure",
+     "demand": 2186.0,
+     "capacity": 6120.0,
+     "unit": "lb-in",
+     "ratio": 0.35718,
+     "combo": "C&C",
+     "where": "corner",
+     "run": "-",
+     "ref": "Aluminum Design Manual",
+     "note": ""
+    },
+    {
+     "group": "Rafter seats",
+     "item": "Field rafter on the beam",
+     "check": "bearing across the grain",
+     "demand": 134.89,
+     "capacity": 378.55,
+     "unit": "psi",
+     "ratio": 0.35632,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "RF1S",
+     "run": "bent rafters give",
+     "ref": "NDS 3.10",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam bolts, 3/4 in",
+     "check": "lift",
+     "demand": 1128.9,
+     "capacity": 3195.8,
+     "unit": "lb",
+     "ratio": 0.35325,
+     "combo": "0.6D+0.6WE+",
+     "where": "LKN0",
+     "run": "post tops hold, bent rafters give",
+     "ref": "NDS 12.3, 12.5.1",
+     "note": "slots are level, so the bolts carry no east-west push; the seat block takes the download"
+    },
+    {
+     "group": "Diagonals",
+     "item": "North-south diagonal to the post, outer pair",
+     "check": "8 SDS 1/4 x 6, 4 a side",
+     "demand": 833.21,
+     "capacity": 2365.4,
+     "unit": "lb",
+     "ratio": 0.35224,
+     "combo": "D+0.6W0OB",
+     "where": "DM2",
+     "run": "bent rafters give",
+     "ref": "ESR-2236 4.1.6, NDS yield mode IV x 0.7",
+     "note": "0.62 if the wet factor were 0.4"
+    },
+    {
+     "group": "Members",
+     "item": "Bent rafter 2x12",
+     "check": "shear",
+     "demand": 0.33193,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.33193,
+     "combo": "D+0.6WE+",
+     "where": "RB0",
+     "run": "post tops hold, bent rafters give",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "North-south diagonal, pair of 2x8",
+     "check": "buckling of the pair as a ladder",
+     "demand": 2393.8,
+     "capacity": 7248.3,
+     "unit": "lb",
+     "ratio": 0.33025,
+     "combo": "D+0.6W180CA",
+     "where": "DN2",
+     "run": "bent rafters give",
+     "ref": "Engesser, NDS Emin",
+     "note": "spacer slip taken as halving the shear stiffness"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam end at its bolts",
+     "check": "splitting when lifted",
+     "demand": 1128.9,
+     "capacity": 3615.0,
+     "unit": "lb",
+     "ratio": 0.31229,
+     "combo": "0.6D+0.6WE+",
+     "where": "LKN0",
+     "run": "post tops hold, bent rafters give",
+     "ref": "NDS 3.4.3.3",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "North post 8x8 No.2",
+     "check": "bending and axial together",
+     "demand": 0.29155,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.29155,
+     "combo": "0.6D+0.6WW+",
+     "where": "PN4",
+     "run": "bases hold, bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "buckling length the full height, 146 in"
+    },
+    {
+     "group": "Rafter seats",
+     "item": "Field rafter on the beam",
+     "check": "uplift, two H10AZ",
+     "demand": 415.01,
+     "capacity": 1456.0,
+     "unit": "lb",
+     "ratio": 0.28504,
+     "combo": "0.6D+0.6Wcc-",
+     "where": "RF1S",
+     "run": "bent rafters give",
+     "ref": "ICC-ES ESR-2613 x 0.7",
+     "note": "ties carry no other load"
+    },
+    {
+     "group": "Racking",
+     "item": "L-foot and lag",
+     "check": "pull down the slope",
+     "demand": 70.834,
+     "capacity": 257.6,
+     "unit": "lb",
+     "ratio": 0.27498,
+     "combo": "D+S",
+     "where": "corner",
+     "run": "-",
+     "ref": "IronRidge GF-1 letter x 0.7",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "North-south diagonal, pair of 2x8, outer",
+     "check": "one plank between spacers, bending and axial",
+     "demand": 0.25949,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.25949,
+     "combo": "D+0.6WE-",
+     "where": "DM1",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "spacers 66 in apart"
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Seat block bolts, 3/4 in",
+     "check": "download",
+     "demand": 1412.1,
+     "capacity": 5666.3,
+     "unit": "lb",
+     "ratio": 0.2492,
+     "combo": "D+0.45W180CB+0.75S",
+     "where": "PS2",
+     "run": "bent rafters grip",
+     "ref": "NDS 12.3",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "South post 8x8 No.2",
+     "check": "shear",
+     "demand": 0.23769,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.23769,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Field rafter 2x12",
+     "check": "shear",
+     "demand": 0.22882,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.22882,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "RF1",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "North post 8x8 No.2",
+     "check": "shear",
+     "demand": 0.21881,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.21881,
+     "combo": "D+0.6WW-",
+     "where": "PN0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Roof diagonal 2x6",
+     "check": "compression or tension",
+     "demand": 0.21171,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.21171,
+     "combo": "0.6D+0.6WE+",
+     "where": "DR0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.7, 3.8",
+     "note": "held at each rafter it crosses, 45 in free"
+    },
+    {
+     "group": "Members",
+     "item": "East-west diagonal, pair of 2x10",
+     "check": "buckling of the pair as a ladder",
+     "demand": 2909.1,
+     "capacity": 13830.0,
+     "unit": "lb",
+     "ratio": 0.21034,
+     "combo": "D+0.6WW+",
+     "where": "DES0",
+     "run": "bent rafters give",
+     "ref": "Engesser, NDS Emin",
+     "note": "spacer slip taken as halving the shear stiffness"
+    },
+    {
+     "group": "Members",
+     "item": "North-south diagonal, pair of 2x8",
+     "check": "one plank between spacers, bending and axial",
+     "demand": 0.17437,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.17437,
+     "combo": "D+0.6W180CA",
+     "where": "DN2",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "spacers 35 in apart"
+    },
+    {
+     "group": "Members",
+     "item": "East-west diagonal, pair of 2x10",
+     "check": "one plank between spacers, bending and axial",
+     "demand": 0.16437,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.16437,
+     "combo": "D+0.6WE+",
+     "where": "DES0",
+     "run": "bent rafters give",
+     "ref": "NDS 3.9",
+     "note": "spacers 28 in apart"
+    },
+    {
+     "group": "Sway",
+     "item": "South posts, east-west",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 0.2776,
+     "capacity": 1.7218,
+     "unit": "in",
+     "ratio": 0.16123,
+     "combo": "0.6D+0.6WE-",
+     "where": "S",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    },
+    {
+     "group": "Beams to posts",
+     "item": "Beam on its seat block",
+     "check": "bearing across the grain",
+     "demand": 43.282,
+     "capacity": 378.55,
+     "unit": "psi",
+     "ratio": 0.11434,
+     "combo": "D+0.45W180CB+0.75S",
+     "where": "PS2",
+     "run": "bent rafters grip",
+     "ref": "NDS 3.10",
+     "note": ""
+    },
+    {
+     "group": "Members",
+     "item": "Beam 3-2x12",
+     "check": "shear",
+     "demand": 0.086388,
+     "capacity": 1.0,
+     "unit": "ratio",
+     "ratio": 0.086388,
+     "combo": "D+0.45Wcc++0.75S",
+     "where": "BMS0",
+     "run": "post tops hold",
+     "ref": "NDS 3.4",
+     "note": ""
+    },
+    {
+     "group": "Sway",
+     "item": "South posts, north-south",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 0.11881,
+     "capacity": 1.7218,
+     "unit": "in",
+     "ratio": 0.069004,
+     "combo": "D+0.6W0OB",
+     "where": "S",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    },
+    {
+     "group": "Sway",
+     "item": "Second-order effect, north-south",
+     "check": "load x sway / (shear x height), against 0.10",
+     "demand": 0.0055957,
+     "capacity": 0.1,
+     "unit": "ratio",
+     "ratio": 0.055957,
+     "combo": "D+0.45WE++0.75S",
+     "where": "N",
+     "run": "bent rafters give",
+     "ref": "",
+     "note": "all the load at the worst line's sway"
+    },
+    {
+     "group": "Sway",
+     "item": "North posts, north-south",
+     "check": "0.6 W with screw slip, against height/60",
+     "demand": 0.12224,
+     "capacity": 2.4298,
+     "unit": "in",
+     "ratio": 0.050309,
+     "combo": "D+0.6W0OB",
+     "where": "N",
+     "run": "bent rafters give",
+     "ref": "ASSUMED limit",
+     "note": ""
+    }
+   ],
+   "rows_over_1": 0,
+   "max_ratio": 0.90143,
+   "info": {
+    "runs": {
+     "bent rafters grip": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2680.2,
+      "shear": 1592.3,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.1696,
+      "depth_single": 6.3603,
+      "sway_east-west_S": 0.17479,
+      "sway_east-west_N": 0.60886,
+      "sway_north-south_S": 0.11762,
+      "sway_north-south_N": 0.12105,
+      "ns_drag_lb": 7240.6,
+      "ew_drag_lb": 8396.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 0.71074,
+      "diagonals": {
+       "DN0": [
+        1633.1,
+        -1545.9
+       ],
+       "DM0": [
+        756.77,
+        -776.83
+       ],
+       "DN1": [
+        2181.3,
+        -2050.5
+       ],
+       "DM1": [
+        761.11,
+        -691.16
+       ],
+       "DN2": [
+        2380.6,
+        -2237.5
+       ],
+       "DM2": [
+        825.68,
+        -756.3
+       ],
+       "DN3": [
+        2215.1,
+        -2084.9
+       ],
+       "DM3": [
+        771.49,
+        -701.22
+       ],
+       "DN4": [
+        1690.4,
+        -1600.3
+       ],
+       "DM4": [
+        759.26,
+        -781.23
+       ],
+       "DES0": [
+        1886.3,
+        -1875.4
+       ],
+       "DES1": [
+        2161.8,
+        -2091.1
+       ],
+       "DES2": [
+        1947.8,
+        -1925.8
+       ],
+       "DES3": [
+        1449.5,
+        -1371.8
+       ],
+       "DR0": [
+        543.22,
+        -538.57
+       ],
+       "DR1": [
+        584.41,
+        -601.55
+       ],
+       "DR2": [
+        612.56,
+        -605.02
+       ],
+       "DR3": [
+        682.39,
+        -634.44
+       ]
+      }
+     },
+     "bent rafters give": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2691.3,
+      "shear": 2353.1,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.1744,
+      "depth_single": 7.6793,
+      "sway_east-west_S": 0.2776,
+      "sway_east-west_N": 1.5579,
+      "sway_north-south_S": 0.11881,
+      "sway_north-south_N": 0.12224,
+      "ns_drag_lb": 7240.6,
+      "ew_drag_lb": 8396.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 2.0884,
+      "diagonals": {
+       "DN0": [
+        1538.0,
+        -1452.4
+       ],
+       "DM0": [
+        717.77,
+        -738.87
+       ],
+       "DN1": [
+        2283.3,
+        -2147.0
+       ],
+       "DM1": [
+        795.47,
+        -725.62
+       ],
+       "DN2": [
+        2393.8,
+        -2255.5
+       ],
+       "DM2": [
+        833.21,
+        -761.98
+       ],
+       "DN3": [
+        2335.7,
+        -2205.9
+       ],
+       "DM3": [
+        815.87,
+        -743.67
+       ],
+       "DN4": [
+        1589.2,
+        -1495.8
+       ],
+       "DM4": [
+        719.29,
+        -744.75
+       ],
+       "DES0": [
+        2909.1,
+        -3029.0
+       ],
+       "DES1": [
+        2432.3,
+        -2370.6
+       ],
+       "DES2": [
+        1908.7,
+        -1851.6
+       ],
+       "DES3": [
+        406.39,
+        -343.21
+       ],
+       "DR0": [
+        688.14,
+        -648.95
+       ],
+       "DR1": [
+        488.83,
+        -495.11
+       ],
+       "DR2": [
+        463.67,
+        -465.56
+       ],
+       "DR3": [
+        508.2,
+        -470.34
+       ]
+      }
+     },
+     "bases hold": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2631.2,
+      "shear": 1636.0,
+      "moment": 1220.5,
+      "uplift_flooded_no_friction": 1.1482,
+      "depth_single": 6.5614,
+      "ns_drag_lb": 7240.6,
+      "ew_drag_lb": 8396.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 0.62334,
+      "diagonals": {
+       "DN0": [
+        1559.3,
+        -1476.3
+       ],
+       "DM0": [
+        684.1,
+        -700.32
+       ],
+       "DN1": [
+        2160.3,
+        -2028.3
+       ],
+       "DM1": [
+        682.01,
+        -605.67
+       ],
+       "DN2": [
+        2354.1,
+        -2212.9
+       ],
+       "DM2": [
+        739.88,
+        -662.34
+       ],
+       "DN3": [
+        2179.8,
+        -2054.2
+       ],
+       "DM3": [
+        688.72,
+        -610.19
+       ],
+       "DN4": [
+        1630.4,
+        -1537.8
+       ],
+       "DM4": [
+        685.75,
+        -706.15
+       ],
+       "DES0": [
+        1544.3,
+        -1546.2
+       ],
+       "DES1": [
+        1775.8,
+        -1702.2
+       ],
+       "DES2": [
+        1609.4,
+        -1581.7
+       ],
+       "DES3": [
+        1275.4,
+        -1193.9
+       ],
+       "DR0": [
+        395.1,
+        -380.18
+       ],
+       "DR1": [
+        419.28,
+        -429.71
+       ],
+       "DR2": [
+        443.68,
+        -430.21
+       ],
+       "DR3": [
+        507.61,
+        -456.37
+       ]
+      }
+     },
+     "bases hold, bent rafters give": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2641.8,
+      "shear": 1775.0,
+      "moment": 1925.4,
+      "uplift_flooded_no_friction": 1.1528,
+      "depth_single": 6.9236,
+      "ns_drag_lb": 7240.6,
+      "ew_drag_lb": 8396.5,
+      "dead_psf": 2.4208,
+      "max_move_in": 1.1331,
+      "diagonals": {
+       "DN0": [
+        1467.3,
+        -1387.2
+       ],
+       "DM0": [
+        649.42,
+        -666.15
+       ],
+       "DN1": [
+        2261.1,
+        -2124.0
+       ],
+       "DM1": [
+        712.87,
+        -636.22
+       ],
+       "DN2": [
+        2366.8,
+        -2230.4
+       ],
+       "DM2": [
+        746.58,
+        -667.35
+       ],
+       "DN3": [
+        2291.0,
+        -2167.4
+       ],
+       "DM3": [
+        726.51,
+        -645.28
+       ],
+       "DN4": [
+        1541.0,
+        -1444.4
+       ],
+       "DM4": [
+        652.33,
+        -677.31
+       ],
+       "DES0": [
+        1954.0,
+        -2144.6
+       ],
+       "DES1": [
+        1820.0,
+        -1776.6
+       ],
+       "DES2": [
+        1538.4,
+        -1483.2
+       ],
+       "DES3": [
+        652.81,
+        -541.57
+       ],
+       "DR0": [
+        408.28,
+        -340.1
+       ],
+       "DR1": [
+        292.56,
+        -290.83
+       ],
+       "DR2": [
+        280.62,
+        -274.9
+       ],
+       "DR3": [
+        314.16,
+        -262.88
+       ]
+      }
+     },
+     "post tops hold": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2677.9,
+      "shear": 1579.5,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.1686,
+      "depth_single": 6.3355,
+      "sway_east-west_S": 0.16732,
+      "sway_east-west_N": 0.5983,
+      "sway_north-south_S": 0.10049,
+      "sway_north-south_N": 0.10608,
+      "ns_drag_lb": 7197.4,
+      "ew_drag_lb": 8353.2,
+      "dead_psf": 2.4208,
+      "max_move_in": 0.70397,
+      "diagonals": {
+       "DN0": [
+        1617.8,
+        -1530.5
+       ],
+       "DM0": [
+        751.11,
+        -771.95
+       ],
+       "DN1": [
+        2094.5,
+        -1967.2
+       ],
+       "DM1": [
+        749.81,
+        -697.78
+       ],
+       "DN2": [
+        2282.9,
+        -2143.1
+       ],
+       "DM2": [
+        809.86,
+        -758.72
+       ],
+       "DN3": [
+        2127.0,
+        -2000.4
+       ],
+       "DM3": [
+        758.07,
+        -705.84
+       ],
+       "DN4": [
+        1675.1,
+        -1585.3
+       ],
+       "DM4": [
+        754.19,
+        -777.07
+       ],
+       "DES0": [
+        1869.9,
+        -1854.2
+       ],
+       "DES1": [
+        2144.4,
+        -2073.1
+       ],
+       "DES2": [
+        1930.0,
+        -1905.2
+       ],
+       "DES3": [
+        1443.2,
+        -1361.8
+       ],
+       "DR0": [
+        535.01,
+        -529.06
+       ],
+       "DR1": [
+        578.55,
+        -593.88
+       ],
+       "DR2": [
+        605.32,
+        -599.42
+       ],
+       "DR3": [
+        675.63,
+        -628.65
+       ]
+      }
+     },
+     "post tops hold, bent rafters give": {
+      "pier": {
+       "volume_ft3": 45.189,
+       "weight_lb": 6552.4,
+       "friction_lb": 4696.7
+      },
+      "uplift": 2687.0,
+      "shear": 2334.3,
+      "moment": 0.0,
+      "uplift_flooded_no_friction": 1.1725,
+      "depth_single": 7.6496,
+      "sway_east-west_S": 0.26525,
+      "sway_east-west_N": 1.5207,
+      "sway_north-south_S": 0.10105,
+      "sway_north-south_N": 0.10663,
+      "ns_drag_lb": 7197.4,
+      "ew_drag_lb": 8353.2,
+      "dead_psf": 2.4208,
+      "max_move_in": 2.0603,
+      "diagonals": {
+       "DN0": [
+        1526.9,
+        -1441.3
+       ],
+       "DM0": [
+        714.27,
+        -736.1
+       ],
+       "DN1": [
+        2188.7,
+        -2055.7
+       ],
+       "DM1": [
+        781.07,
+        -729.3
+       ],
+       "DN2": [
+        2292.4,
+        -2157.0
+       ],
+       "DM2": [
+        815.74,
+        -762.9
+       ],
+       "DN3": [
+        2237.6,
+        -2110.6
+       ],
+       "DM3": [
+        799.02,
+        -745.15
+       ],
+       "DN4": [
+        1578.8,
+        -1485.6
+       ],
+       "DM4": [
+        716.3,
+        -742.45
+       ],
+       "DES0": [
+        2885.0,
+        -3002.8
+       ],
+       "DES1": [
+        2411.0,
+        -2348.7
+       ],
+       "DES2": [
+        1889.8,
+        -1831.2
+       ],
+       "DES3": [
+        399.51,
+        -333.4
+       ],
+       "DR0": [
+        680.37,
+        -640.48
+       ],
+       "DR1": [
+        483.16,
+        -489.59
+       ],
+       "DR2": [
+        458.28,
+        -460.6
+       ],
+       "DR3": [
+        503.45,
+        -466.11
+       ]
+      }
+     }
+    }
+   },
+   "clashes": [],
+   "placements": [
+    {
+     "where": "Diagonal screws",
+     "what": "to the post's edge",
+     "have_in": 1.75,
+     "need_in": 1.5,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN0",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM0",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM0",
+     "what": "screws to the plank's edge",
+     "have_in": 1.37,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM0",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM0",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM0",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN1",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM1",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM1",
+     "what": "screws to the plank's edge",
+     "have_in": 1.37,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM1",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM1",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM1",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN2",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM2",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM2",
+     "what": "screws to the plank's edge",
+     "have_in": 1.37,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM2",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM2",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM2",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN3",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM3",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM3",
+     "what": "screws to the plank's edge",
+     "have_in": 1.37,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM3",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM3",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM3",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "screws to the plank's edge",
+     "have_in": 1.29,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DN4",
+     "what": "the same along the grain",
+     "have_in": 4.2,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM4",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM4",
+     "what": "screws to the plank's edge",
+     "have_in": 1.37,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM4",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM4",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM4",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DM4",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 16.75,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DM4",
+     "what": "the same along the grain",
+     "have_in": 36.49,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES0",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES1",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES2",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "screws apart, any two",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "screws to the plank's edge",
+     "have_in": 1.07,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "screws to the plank's square end, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "lowest screws to the level cut above the base, square to the cut",
+     "have_in": 2.25,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "DES3",
+     "what": "the same along the grain",
+     "have_in": 5.42,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS0",
+     "what": "screw groups of DES0 and DM0, nearest rows",
+     "have_in": 8.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS0",
+     "what": "screw groups of DM0 and DN0, nearest rows",
+     "have_in": 47.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS1",
+     "what": "screw groups of DES1 and DM1, nearest rows",
+     "have_in": 8.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS1",
+     "what": "screw groups of DM1 and DES0, nearest rows",
+     "have_in": 29.27,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS1",
+     "what": "screw groups of DES0 and DN1, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS2",
+     "what": "screw groups of DES2 and DM2, nearest rows",
+     "have_in": 8.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS2",
+     "what": "screw groups of DM2 and DES1, nearest rows",
+     "have_in": 29.27,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS2",
+     "what": "screw groups of DES1 and DN2, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS3",
+     "what": "screw groups of DES3 and DM3, nearest rows",
+     "have_in": 8.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS3",
+     "what": "screw groups of DM3 and DES2, nearest rows",
+     "have_in": 29.27,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS3",
+     "what": "screw groups of DES2 and DN3, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS4",
+     "what": "screw groups of DM4 and DES3, nearest rows",
+     "have_in": 29.27,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS4",
+     "what": "screw groups of DES3 and DN4, nearest rows",
+     "have_in": 12.22,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PS",
+     "what": "beam bolts below the lowest rafter screws (they cross)",
+     "have_in": 7.43,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "PN0",
+     "what": "screw groups of DN0 and DM0, nearest rows",
+     "have_in": 64.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PN1",
+     "what": "screw groups of DN1 and DM1, nearest rows",
+     "have_in": 64.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PN2",
+     "what": "screw groups of DN2 and DM2, nearest rows",
+     "have_in": 64.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PN3",
+     "what": "screw groups of DN3 and DM3, nearest rows",
+     "have_in": 64.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PN4",
+     "what": "screw groups of DN4 and DM4, nearest rows",
+     "have_in": 64.5,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "PN",
+     "what": "beam bolts below the lowest rafter screws (they cross)",
+     "have_in": 2.46,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Crossed diagonals",
+     "what": "tips of the outer pair's screws from the two faces apart",
+     "have_in": 1.5,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Crossed diagonals",
+     "what": "free part of an outer plank below 50 thicknesses (NDS 3.7.1.4): room left",
+     "have_in": 8.96,
+     "need_in": 0.0,
+     "ok": true
+    },
+    {
+     "where": "Diagonal screws",
+     "what": "north-south: tips to the seat block bolts' holes, which cross on the post's centreline",
+     "have_in": 1.34,
+     "need_in": 0.5,
+     "ok": true
+    },
+    {
+     "where": "PS",
+     "what": "east-west: top screws below the seat block and its bolts",
+     "have_in": 4.23,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Diagonal screws",
+     "what": "east-west: tips from the two faces apart",
+     "have_in": 1.5,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Beam bolts",
+     "what": "to the beam's lower edge, loaded under uplift",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "Cleat screws",
+     "what": "to the cleat's and the beam's edge",
+     "have_in": 1.5,
+     "need_in": 1.0,
+     "ok": true
+    },
+    {
+     "where": "Cleat screws",
+     "what": "to the cleat's two ends, along the grain",
+     "have_in": 3.0,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "Cleat screws",
+     "what": "to the end of the beam",
+     "have_in": 3.25,
+     "need_in": 3.0,
+     "ok": true
+    },
+    {
+     "where": "Beam slots",
+     "what": "room for a green post to shrink and for the other movements, each side",
+     "have_in": 0.38,
+     "need_in": 0.34,
+     "ok": true
+    },
+    {
+     "where": "Beam slots",
+     "what": "bolt to a butted beam end, less the slot (2 diameters)",
+     "have_in": 1.5,
+     "need_in": 1.5,
+     "ok": true
+    },
+    {
+     "where": "Roof block",
+     "what": "field rafter clear of the bent rafters",
+     "have_in": 28.17,
+     "need_in": 1.0,
+     "ok": true
+    }
+   ],
+   "placements_bad": 0,
+   "cost": {
+    "groups": {
+     "Timber": 9919.8,
+     "Structural hardware": 14369.0,
+     "Foundations": 10188.0,
+     "Racking": 3522.4,
+     "Fabricated steel": 0.0,
+     "Electrical, shutdown, site and rentals (as filed, no auger rental)": 13209.0
+    },
+    "total_usd": 51208.0,
+    "lumber": {
+     "2x10": {
+      "pieces": 24,
+      "feet": 380,
+      "usd": 1083.0,
+      "lengths": {
+       "14 ft": 2,
+       "16 ft": 20
+      }
+     },
+     "2x12": {
+      "pieces": 90,
+      "feet": 1224,
+      "usd": 4406.4,
+      "lengths": {
+       "10 ft": 24,
+       "12 ft": 18,
+       "16 ft": 42
+      }
+     },
+     "2x6": {
+      "pieces": 10,
+      "feet": 120,
+      "usd": 132.0,
+      "lengths": {
+       "12 ft": 8
+      }
+     },
+     "2x8": {
+      "pieces": 42,
+      "feet": 624,
+      "usd": 1310.4,
+      "lengths": {
+       "12 ft": 12,
+       "16 ft": 28
+      }
+     },
+     "8x8": {
+      "pieces": 22,
+      "feet": 332,
+      "usd": 2988.0,
+      "lengths": {
+       "10 ft": 2,
+       "12 ft": 2,
+       "16 ft": 16
+      }
+     }
+    },
+    "detail": {
+     "hardware": [
+      [
+       "MPB88Z post bases",
+       6000.0
+      ],
+      [
+       "3/4 in bolts with nuts",
+       2134.3
+      ],
+      [
+       "plate and round washers",
+       1360.8
+      ],
+      [
+       "SDS 1/4 x 3-1/2 screws",
+       319.2
+      ],
+      [
+       "SDS 1/4 x 6 screws",
+       403.2
+      ],
+      [
+       "SDS 1/4 x 4-1/2 screws",
+       1903.4
+      ],
+      [
+       "H10AZ ties and nails",
+       327.94
+      ],
+      [
+       "straps, nails, ply screws, preservative, flashing, pads, sealant",
+       1920.0
+      ]
+     ],
+     "foundations": [
+      [
+       "concrete, 12 % over",
+       6935.7
+      ],
+      [
+       "square top forms",
+       600.0
+      ],
+      [
+       "cage bars",
+       1282.5
+      ],
+      [
+       "cage ties",
+       990.0
+      ],
+      [
+       "gravel, pads, wire, bagged mix",
+       380.0
+      ]
+     ],
+     "racking": [
+      [
+       "rails",
+       1632.0
+      ],
+      [
+       "splices",
+       192.0
+      ],
+      [
+       "L-feet, lags and pads",
+       1209.6
+      ],
+      [
+       "clamps",
+       395.2
+      ],
+      [
+       "lugs and caps",
+       93.6
+      ]
+     ]
+    },
+    "hours": 660.6,
+    "quantities": {
+     "count": {
+      "beam": 24,
+      "blocking": 48,
+      "cleat": 20,
+      "diag_ew": 8,
+      "diag_ns": 20,
+      "packing": 20,
+      "post": 10,
+      "rafter_bent": 10,
+      "rafter_field": 8,
+      "roof_block": 10,
+      "roof_diag": 4,
+      "seat_block": 30,
+      "spacer": 27
+     },
+     "posts": 10,
+     "piers": 10,
+     "pairs": 14,
+     "beam_bolts": 48,
+     "block_bolts": 30,
+     "sds_short": 160,
+     "field_seats": 16,
+     "butt": 6,
+     "sds_long": 824,
+     "sds_six": 120,
+     "rail_lines": 4,
+     "rails": 12,
+     "splices": 8,
+     "mid": 36,
+     "end": 8,
+     "lfeet": 72,
+     "rail_lugs": 4,
+     "pier_ft3": 45.189,
+     "concrete_yd3": 16.737,
+     "excavation_yd3": 18.326,
      "ties": 9
     },
     "canopies": 2
@@ -3984,6 +9435,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1386.0
       ],
@@ -4066,6 +9521,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 600,
+     "sds_six": 0,
      "rail_lines": 4,
      "rails": 12,
      "splices": 8,
@@ -6034,6 +11490,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1386.0
       ],
@@ -6116,6 +11576,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 600,
+     "sds_six": 0,
      "rail_lines": 4,
      "rails": 12,
      "splices": 8,
@@ -8191,6 +13652,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1644.7
       ],
@@ -8274,6 +13739,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 712,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -10349,6 +15815,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1644.7
       ],
@@ -10432,6 +15902,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 712,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -12508,6 +17979,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1644.7
       ],
@@ -12591,6 +18066,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 712,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -14585,6 +20061,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1478.4
       ],
@@ -14666,6 +20146,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 640,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -16661,6 +22142,10 @@
        127.68
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1478.4
       ],
@@ -16742,6 +22227,7 @@
      "field_seats": 12,
      "butt": 4,
      "sds_long": 640,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -18375,6 +23861,10 @@
        95.76
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        960.96
       ],
@@ -18456,6 +23946,7 @@
      "field_seats": 16,
      "butt": 2,
      "sds_long": 416,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -20089,6 +25580,10 @@
        95.76
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        960.96
       ],
@@ -20170,6 +25665,7 @@
      "field_seats": 16,
      "butt": 2,
      "sds_long": 416,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -21962,6 +27458,10 @@
        95.76
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1164.2
       ],
@@ -22045,6 +27545,7 @@
      "field_seats": 16,
      "butt": 2,
      "sds_long": 504,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -23838,6 +29339,10 @@
        95.76
       ],
       [
+       "SDS 1/4 x 6 screws",
+       0.0
+      ],
+      [
        "SDS 1/4 x 4-1/2 screws",
        1164.2
       ],
@@ -23921,6 +29426,7 @@
      "field_seats": 16,
      "butt": 2,
      "sds_long": 504,
+     "sds_six": 0,
      "rail_lines": 10,
      "lfeet": 60,
      "rails": 14,
@@ -24387,6 +29893,307 @@
      "base": 0.93316
     }
    ]
+  },
+  {
+   "key": "k_107",
+   "concept": "K22X",
+   "name": "Design wind 107 mph instead of 115 (reported for this part of Ohio under ASCE 7-16; to be confirmed, E-23)",
+   "rows_over_1": 0,
+   "max_ratio": 0.78948,
+   "uplift_lb": 2275.4,
+   "max_move_in": 1.806,
+   "worst": [
+    {
+     "item": "Concrete pier",
+     "check": "depth for the side load, soil pressure doubled for a post that may move 1/2 in",
+     "ratio": 0.78948,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0_0",
+     "base": 0.84628
+    },
+    {
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "ratio": 0.7864,
+     "combo": "D+0.6WW+",
+     "where": "PN4_0",
+     "base": 0.90143
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "ratio": 0.76353,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.87363
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "ratio": 0.75829,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.86768
+    }
+   ]
+  },
+  {
+   "key": "k_wind_harsh",
+   "concept": "K22X",
+   "name": "115 mph, wind on the ribs inside the roof (E-18) and rafters sheltering each other to 0.50 (E-9), together",
+   "rows_over_1": 3,
+   "max_ratio": 1.0744,
+   "uplift_lb": 3068.0,
+   "max_move_in": 2.6367,
+   "worst": [
+    {
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "ratio": 1.0744,
+     "combo": "D+0.6WW+",
+     "where": "PN4_0",
+     "base": 0.90143
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "ratio": 1.0444,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.87363
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "ratio": 1.0375,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.86768
+    },
+    {
+     "item": "North-south diagonal to the post",
+     "check": "8 SDS 1/4 x 3-1/2, 4 a side",
+     "ratio": 0.94102,
+     "combo": "D+0.6W180CA",
+     "where": "DN2",
+     "base": 0.78577
+    }
+   ]
+  },
+  {
+   "key": "k_107_harsh",
+   "concept": "K22X",
+   "name": "107 mph with both harsh readings together: the author's best estimate, on the high side",
+   "rows_over_1": 0,
+   "max_ratio": 0.93614,
+   "uplift_lb": 2601.6,
+   "max_move_in": 2.2863,
+   "worst": [
+    {
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "ratio": 0.93614,
+     "combo": "D+0.6WW+",
+     "where": "PN4_0",
+     "base": 0.90143
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "ratio": 0.91136,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.87363
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "ratio": 0.90525,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.86768
+    },
+    {
+     "item": "Concrete pier",
+     "check": "depth for the side load, soil pressure doubled for a post that may move 1/2 in",
+     "ratio": 0.8745,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0_0",
+     "base": 0.84628
+    }
+   ]
+  },
+  {
+   "key": "k_stiff_base",
+   "concept": "K22X",
+   "name": "Post base half as stiff again as published",
+   "rows_over_1": 0,
+   "max_ratio": 0.97833,
+   "uplift_lb": 2691.3,
+   "max_move_in": 2.0884,
+   "worst": [
+    {
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "ratio": 0.97833,
+     "combo": "D+0.6WW+",
+     "where": "PN4_0",
+     "base": 0.90143
+    },
+    {
+     "item": "L-foot and lag",
+     "check": "lift, corner pressure",
+     "ratio": 0.87765,
+     "combo": "C&C",
+     "where": "corner",
+     "base": 0.87765
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "ratio": 0.87363,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.87363
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "6 SDS 1/4 x 4-1/2 a side: lift or load, thrust, roll and twist",
+     "ratio": 0.86768,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.86768
+    }
+   ]
+  },
+  {
+   "key": "k_lost_ew",
+   "concept": "K22X",
+   "name": "An end rear diagonal missing",
+   "rows_over_1": 0,
+   "max_ratio": 0.89158,
+   "uplift_lb": 2689.4,
+   "max_move_in": 2.0631,
+   "worst": [
+    {
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "ratio": 0.89158,
+     "combo": "D+0.6WW+",
+     "where": "PN4_0",
+     "base": 0.90143
+    },
+    {
+     "item": "L-foot and lag",
+     "check": "lift, corner pressure",
+     "ratio": 0.87765,
+     "combo": "C&C",
+     "where": "corner",
+     "base": 0.87765
+    },
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "ratio": 0.8694,
+     "combo": "D+0.6WW+",
+     "where": "PN4",
+     "base": 0.87363
+    },
+    {
+     "item": "Concrete pier",
+     "check": "depth for the side load, soil pressure doubled for a post that may move 1/2 in",
+     "ratio": 0.8644,
+     "combo": "0.6D+0.6WE+",
+     "where": "PS0_0",
+     "base": 0.84628
+    }
+   ]
+  },
+  {
+   "key": "k_lost_ns",
+   "concept": "K22X",
+   "name": "The inner diagonal of the middle partition missing (its outer one still there)",
+   "rows_over_1": 9,
+   "max_ratio": 3.4011,
+   "uplift_lb": 2846.4,
+   "max_move_in": 3.4795,
+   "worst": [
+    {
+     "item": "Bent rafters to the north posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "ratio": 3.4011,
+     "combo": "D+0.6W180CA",
+     "where": "PN2",
+     "base": 0.87363
+    },
+    {
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "ratio": 2.5157,
+     "combo": "D+0.6W180CA",
+     "where": "PS2_0",
+     "base": 0.90143
+    },
+    {
+     "item": "Bent rafters to the south posts",
+     "check": "worst screw, with the turning the tight group holds",
+     "ratio": 2.3421,
+     "combo": "0.6D+0.6W180CA",
+     "where": "PS2",
+     "base": 0.48788
+    },
+    {
+     "item": "North-south diagonal, pair of 2x8, outer",
+     "check": "buckling of the pair as a ladder",
+     "ratio": 1.8443,
+     "combo": "D+0.6W0OB",
+     "where": "DM2",
+     "base": 0.39896
+    }
+   ]
+  },
+  {
+   "key": "k_lost_outer",
+   "concept": "K22X",
+   "name": "The outer diagonal of the middle partition missing",
+   "rows_over_1": 1,
+   "max_ratio": 1.1464,
+   "uplift_lb": 2674.8,
+   "max_move_in": 2.0502,
+   "worst": [
+    {
+     "item": "Simpson MPB88Z",
+     "check": "axial, shear and moment added",
+     "ratio": 1.1464,
+     "combo": "D+0.6W180CA",
+     "where": "PN2_0",
+     "base": 0.90143
+    },
+    {
+     "item": "Post at a north-south diagonal's screws",
+     "check": "splitting: shear beside the joint",
+     "ratio": 0.87837,
+     "combo": "0.6D+0.6W180CA",
+     "where": "PN2_DN2",
+     "base": 0.66264
+    },
+    {
+     "item": "North-south diagonal to the post",
+     "check": "8 SDS 1/4 x 3-1/2, 4 a side",
+     "ratio": 0.87802,
+     "combo": "D+0.6W180CA",
+     "where": "DN2",
+     "base": 0.78577
+    },
+    {
+     "item": "L-foot and lag",
+     "check": "lift, corner pressure",
+     "ratio": 0.87765,
+     "combo": "C&C",
+     "where": "corner",
+     "base": 0.87765
+    }
+   ]
   }
  ],
  "benchmarks": {
@@ -24427,6 +30234,14 @@
    "sway_in": 1.9978,
    "combo": "D+0.6WW+",
    "where": "PN2_0"
+  },
+  "K22X": {
+   "gap_in": 0.15,
+   "ratio": 0.99806,
+   "tight_ratio": 0.90143,
+   "sway_in": 1.0158,
+   "combo": "D+0.6WW+",
+   "where": "PN4_0"
   }
  },
  "filed_energy": {

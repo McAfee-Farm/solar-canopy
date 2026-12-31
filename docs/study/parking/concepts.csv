@@ -1,5 +1,7 @@
 id,title,tilt_deg,panels,roof_ew_ft,roof_ns_ft,tractor_stalls,rows,rows_over_1,max_ratio,governing,materials_usd,annual_kwh,winter_kwh
 E22,"Panels as now (2 rows of 10 upright), braced rear with its middle bay open",22.5,portrait,37.6,11.6,0,52,3,1.4748,"Simpson MPB88Z: axial, shear and moment added",43471,27205,4617
+K22,"Panels as now, ten posts, rear braced in all four bays",22.5,portrait,37.6,11.6,0,52,1,1.1521,"Simpson MPB88Z: axial, shear and moment added",50074,27205,4617
+K22X,K22 with crossed diagonals in the partitions,22.5,portrait,37.6,11.6,0,55,0,0.90143,"Simpson MPB88Z: axial, shear and moment added",51208,27205,4617
 E20,"Panels as now, braced rear, 20 degrees",20.0,portrait,37.6,11.8,0,52,3,1.3324,"Simpson MPB88Z: axial, shear and moment added",43471,26992,4496
 E15,"Panels as now, braced rear, 15 degrees",15.0,portrait,37.6,12.2,0,52,1,1.0822,"Simpson MPB88Z: axial, shear and moment added",43363,26448,4232
 F22,"4 rows of 5 laid sideways, eight posts, three stalls",22.5,landscape,31.6,13.9,3,52,3,1.3485,"Simpson MPB88Z: axial, shear and moment added",45063,27185,4610

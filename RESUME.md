@@ -7,8 +7,8 @@ Date: 2026-12-30. Written by hand for whoever continues, person or agent. Update
 - Branch `design-development` holds the design development since commit `1fcd21c` on `main` (review rounds 8 to 15, the parking study included). It is not merged: `main` publishes
   the public site on every push, and that is the owner's decision.
 - **The construction hold stays.** No frame is ready to build. The bill of materials, cut lists, 3D model and build guide still describe the filed design.
-- The owner gave up drive-through access on 2026-12-30 in exchange for tractor parking, simpler construction and lower cost. The parking study answers that. It proposes F15 for review.
-- **The next step is Astra's review** of the parking study. The owner has not been asked to choose, and should not be until it is done.
+- **The layout followed now is K22X** (owner, 2026-12-31): panels and 22.5 degrees as filed, ten posts per canopy, crossed diagonals in the partitions, rear line braced. It opens
+  [docs/study/parking/comparison.md](docs/study/parking/comparison.md). F15 and the parking claims are history. Astra is not available for now: work goes on with the owner and separate AI reviewers.
 
 ## Read in this order
 
@@ -21,9 +21,10 @@ Date: 2026-12-30. Written by hand for whoever continues, person or agent. Update
 
 ## What to do next
 
-1. Take in Astra's findings. Log each in `docs/review.md`; keep Astra's own text.
-2. Most in need of a second look: the beam-to-post joint with slots and cleats, its drying gap (E-22), and corrections F15-8 to F15-13 (W-14).
-3. When the reviewer has borne out a frame: put the tilt (O-19) and the stall width (O-20) to the owner with the measurements of the field sheet. Then ask the makers, get quotes and detail it.
+1. Have the owner read the site's wind speed from the ASCE Hazard Tool (E-23).
+2. Detail K22X (W-15, W-14), then have it reviewed again.
+3. Write the package for the family's civil engineers (E-2, E-7, E-9, E-18, E-22, E-23) and the questions to the makers.
+4. After their word: move K22X into `design/params.toml` and regenerate the bill, drawings and build guide.
 
 ## Setting up
 

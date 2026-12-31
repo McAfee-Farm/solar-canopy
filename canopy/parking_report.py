@@ -67,9 +67,10 @@ def quantities(p: P, c: P, g: P) -> dict:
     npost = len(g.post_x)
     beam_ends = 2 * (2 * (npost - 2) + 2)
     q = P(count=count, posts=2 * npost, piers=2 * npost, pairs=len(g.pairs), beam_bolts=beam_ends * k.beam_bolts_per_end, block_bolts=2 * npost * k.seat_block_bolts,
-          sds_short=2 * sum(q.screws for q in g.pairs if q.role == "diag_ns"), field_seats=2 * len(g.field_x), butt=2 * (npost - 2))
+          sds_short=2 * sum(q.screws for q in g.pairs if q.role == "diag_ns" and not q.pack) + 4 * count.get("packing", 0), field_seats=2 * len(g.field_x), butt=2 * (npost - 2))
     q.sds_long = 2 * npost * 2 * k.post_top_screws_each_side + count.get("spacer", 0) * 8 + count.get("roof_block", 0) * 2 * k.roof_block_screws_each_side \
         + len(g.roof) * 2 * k.roof_diagonal_screws + count.get("pair_block", 0) * 4 + 2 * sum(q.screws for q in g.pairs if q.role == "diag_ew") + count["cleat"] * k.cleat_screw_columns * k.cleat_screw_rows
+    q.sds_six = sum(2 * v.screws + 8 for v in g.pairs if v.pack)  # and four a side where the pairs cross
     if g.rail_u:
         q.rail_lines, rail_ln, feet_per_line = 4, g.array_w, npost + len(g.field_x) + npost  # a foot on every rafter it crosses
         q.rails = 12
@@ -112,7 +113,7 @@ def cost(p: P, c: P, g: P) -> dict:
     bolt = 2.2 + 0.72 * 14 + 0.75
     hw = [("MPB88Z post bases", q.posts * 300.0), ("3/4 in bolts with nuts", (q.beam_bolts + q.block_bolts) * bolt * co.waste),
           ("plate and round washers", (q.beam_bolts * 2 * 6.0 + q.block_bolts * 4 * 0.6) * co.waste), ("SDS 1/4 x 3-1/2 screws", q.sds_short * co.sds_short_usd * co.waste),
-          ("SDS 1/4 x 4-1/2 screws", q.sds_long * 1.10 * co.waste), ("H10AZ ties and nails", q.field_seats * k.ties_per_field_seat * (3.8 + 18 * 0.06) * co.waste),
+          ("SDS 1/4 x 6 screws", q.sds_six * co.sds_six_usd * co.waste), ("SDS 1/4 x 4-1/2 screws", q.sds_long * 1.10 * co.waste), ("H10AZ ties and nails", q.field_seats * k.ties_per_field_seat * (3.8 + 18 * 0.06) * co.waste),
           ("straps, nails, ply screws, preservative, flashing, pads, sealant", 960.0)]
     fnd = [("concrete, 12 % over", q.concrete_yd3 * 1.12 * 185.0), ("square top forms", q.piers * co.pedestal_form_usd),
            ("cage bars", q.piers * 8 * (g.con.pier_depth_in + 3) / 12 * 1.25 * 0.95), ("cage ties", q.piers * q.ties * 5.5), ("gravel, pads, wire, bagged mix", q.piers * 19.0)]
@@ -193,7 +194,7 @@ def run_all(jobs: int | None = None) -> dict:
         runs = {(i, t): ex.submit(parking_checks.run_one, i, t) for i in ids for t in parking.RUNS}
         sens = {(s.key, t): ex.submit(parking_checks.run_one, s.get("concept", sel), t, dict(s.get("extra", {})), {a: tuple(b) if isinstance(b, list) else b for a, b in s.get("opts", {}).items()}, dict(s.get("common", {})))
                 for s in c.sensitivity for t in parking.RUNS}
-        gaps = {i: [ex.submit(parking_checks.play, i, w, j) for w, j in ((1.0, 1.0), (0.1, "sway"))] for i in (sel, "J15")}
+        gaps = {i: [ex.submit(parking_checks.play, i, w, j) for w, j in ((1.0, 1.0), (0.1, "sway"))] for i in (sel, "J15", c.current.id)}
         power = {i: ex.submit(energy, i) for i in [*ids, "filed"]}
         for con in c.concepts:
             p = parking.parameters(c, con)

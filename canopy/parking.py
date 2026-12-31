@@ -142,7 +142,7 @@ def build(p: P, c: P, con: P) -> P:
         q.d, q.reach = SECTIONS[q.sec][1], (max(abs(x) for x in k.screw_columns_in), max(q.rows))
         q.screws = 2 * len(k.screw_columns_in) * len(q.rows)  # at each end, both planks
 
-    def pair(name, role, a, b):
+    def pair(name, role, a, b, pack=0.0):
         """Two planks from post joint a to post joint b (points on the posts' centrelines), one on each opposite face."""
         a, b = np.array(a, float), np.array(b, float)
         ax = (b - a) / np.linalg.norm(b - a)
@@ -151,7 +151,7 @@ def build(p: P, c: P, con: P) -> P:
         past = t.reach[0] * run + t.reach[1] * abs(ax[2]) + k.diagonal_end_past_screw_in
         flat = np.array([ax[0], ax[1], 0]) / run
         side = np.array([-flat[1], flat[0], 0])
-        return P(name=name, role=role, sec=t.sec, d=t.d, rows=t.rows, screws=t.screws, screw_len=t.screw_len, screw_lb=t.screw_lb, a=a, b=b, ax=ax, past=past, side=side, angle=math.degrees(math.asin(abs(ax[2]))), length=float(np.linalg.norm(b - a)),
+        return P(name=name, role=role, sec=t.sec, d=t.d, rows=t.rows, screws=t.screws, screw_len=t.screw_len, screw_lb=t.screw_lb, a=a, b=b, ax=ax, past=past, side=side, pack=pack, spacers=[(m + 1) / (k.diagonal_spacers + 1) for m in range(k.diagonal_spacers)], angle=math.degrees(math.asin(abs(ax[2]))), length=float(np.linalg.norm(b - a)),
                  cut_length=float(np.linalg.norm(b - a)) + 2 * past)
 
     def corner(role, top_limit, run_, up_sign_far):
@@ -170,6 +170,16 @@ def build(p: P, c: P, con: P) -> P:
     g.z_ns_top, g.z_ns_foot = z_ns, k.foot_ns_in
     for i, x in enumerate(g.post_x):
         g.pairs.append(pair(f"DN{i}", "diag_ns", (x, yn, k.foot_ns_in), (x, ys, z_ns)))
+        if con.get("crossed"):  # a second pair the other way, outside the first on 2x packing at the posts: it props the north post's upper half
+            dn = g.pairs[-1]
+            q = pair(f"DM{i}", "diag_ns", (x, ys, k.foot_cross_in), (x, yn, k.top_cross_in), SECTIONS[k.diagonal_ns][0])
+            q.screw_len, q.screw_lb = k.screw_cross_length_in, k.screw_cross_lb
+            # where the two cross (north-south distance, height): both are screwed there to a spacer of the first pair
+            sn_, sq = (dn.b[2] - dn.a[2]) / (dn.b[1] - dn.a[1]), (q.b[2] - q.a[2]) / (q.b[1] - q.a[1])
+            y = (q.a[2] - dn.a[2] + sn_ * dn.a[1] - sq * q.a[1]) / (sn_ - sq)
+            t = (y - dn.a[1]) / (dn.b[1] - dn.a[1])
+            q.spacers, dn.spacers = [(y - q.a[1]) / (q.b[1] - q.a[1])], [t / 2, t, (1 + t) / 2]
+            g.pairs.append(q)
     g.z_ew = {}
     for ln, bays, foot in (("S", con.rear, k.foot_ew_in), ("N", con.front, k.foot_ew_front_in)):
         for j in bays:
@@ -226,12 +236,15 @@ def _timbers(p: P, c: P, con: P, g: P) -> list[P]:
                 x2 = x + math.copysign(rb, x)
                 add(f"RF{i}x", role, "2x12", (x2, 0, g.zc(0)), (x2, g.lr * cs, g.zc(g.lr * cs)), up)
     for q in g.pairs:
-        off = pw / 2 + SECTIONS[k.diagonal][0] / 2
+        off = pw / 2 + q.pack + SECTIONS[k.diagonal][0] / 2
         d_dir = np.cross(q.side, q.ax)
         for s in (-1, 1):
             add(f"{q.name}{'ab'[s > 0]}", q.role, q.sec, q.a - q.ax * q.past + s * off * q.side, q.b + q.ax * q.past + s * off * q.side, d_dir)
-        for m in range(k.diagonal_spacers):
-            mid = q.a + (q.b - q.a) * (m + 1) / (k.diagonal_spacers + 1)
+            if q.pack:
+                for e, w in ((q.a, "f"), (q.b, "t")):
+                    add(f"{q.name}{'ab'[s > 0]}{w}", "packing", q.sec, e - q.ax * q.past + s * (off - q.pack) * q.side, e + q.ax * q.past + s * (off - q.pack) * q.side, d_dir)
+        for m, share in enumerate([] if q.pack else q.spacers):
+            mid = q.a + (q.b - q.a) * share
             add(f"{q.name}s{m}", "spacer", "8x8", mid - q.ax * 5, mid + q.ax * 5, d_dir)
     low = rd / 2 + SECTIONS[k.roof_diagonal][0] / 2
     for q in g.roof:
@@ -342,6 +355,9 @@ def placements(p: P, c: P, g: P) -> list[dict]:
         rafter_low = g.zc(g.y_post[ln]) - 1.5 * math.tan(g.theta) - 3.0
         bolt_top = g.z_beam_top[ln] - g.beam_d / 2 + k.beam_bolt_spacing_in * (k.beam_bolts_per_end - 1) / 2
         put(f"P{ln}", "beam bolts below the lowest rafter screws (they cross)", rafter_low - bolt_top, 1.0)
+    if g.con.get("crossed"):
+        put("Crossed diagonals", "tips of the outer pair's screws from the two faces apart", g.post_w - 2 * (k.screw_cross_length_in - 2 * SECTIONS[k.diagonal_ns][0]), 1.0)
+        put("Crossed diagonals", "free part of an outer plank below 50 thicknesses (NDS 3.7.1.4): room left", 50 * SECTIONS[k.diagonal_ns][0] - max(max(q.spacers[0], 1 - q.spacers[0]) * q.length for q in g.pairs if q.pack), 0.0)
     tip = g.post_w / 2 - (k.screw_ns_length_in - SECTIONS[k.diagonal_ns][0])
     put("Diagonal screws", "north-south: tips to the seat block bolts' holes, which cross on the post's centreline", tip - (p.frame.beam_bolt_dia_in + 1 / 16) / 2, 0.5)
     for ln in "SN":
@@ -365,7 +381,7 @@ def stalls(c: P, g: P) -> list[P]:
     k = c.common
     dt = SECTIONS[k.diagonal][0]
     out = []
-    inner = g.post_w / 2 + dt  # face of the diagonal in the partition, from the post's centre
+    inner = g.post_w / 2 + dt * (2 if g.con.get('crossed') else 1)  # face of the diagonal in the partition, from the post's centre
     for j, (a, b) in enumerate(itertools.pairwise(g.post_x)):
         if j in g.con.front:
             continue

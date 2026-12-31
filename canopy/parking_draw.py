@@ -15,7 +15,7 @@ from .params import P
 
 STAMP = "CONCEPT STUDY - NOT FOR CONSTRUCTION. No size here is approved. The construction hold stands."
 KIND = {"post": "post", "beam": "beam", "rafter_bent": "rafter", "rafter_field": "rafter", "diag_ns": "brace", "diag_ew": "brace", "roof_diag": "steel", "seat_block": "block", "spacer": "block",
-        "roof_block": "block", "pair_block": "block", "cleat": "block", "blocking": "blocking"}
+        "roof_block": "block", "pair_block": "block", "cleat": "block", "packing": "block", "blocking": "blocking"}
 TRACTOR = "#c0392b"
 
 
