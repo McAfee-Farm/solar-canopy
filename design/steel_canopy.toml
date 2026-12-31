@@ -29,7 +29,8 @@ bottom_cover_in = 6.0            # concrete under the foot of the post: the post
 
 [pier]
 dia_in = 36.0                    # the farm's auger
-depth_in = 84.0
+depth_in = 102.0                 # 8 ft 6 in, on the safe side while the soil is unknown (review round 18): see steel.soil_cases
+pair_factor = 0.7                # ASSUMED share of the soil's side support left where the two piers of a pair stand 2.5 diameters apart
 projection_in = 4.0              # concrete above grade at the post, sloped to drain
 soft_spring_lbin_per_rad = 2e7   # ASSUMED soft case of the pier turning in the soil, for sway and sensitivity
 
@@ -60,7 +61,17 @@ cross_bolt_above_in = 4.25       # one bolt in each angle through the crossbeam,
 length_in = 15.5
 above_beam_in = 6.5              # of the length
 
-[wind]                           # the harsher reading of both open questions (E-9, E-18) is simply designed for
+[build]                          # for the build guide
+liner_depth_in = 36.0            # ASSUMED: two layers of plastic between soil and concrete over the frost depth, so that frost does not grip the pier (E-26)
+coat_below_in = 14.0             # coating of the post below the top of the concrete, and above it; 3 in more than needed for uneven ground
+coat_above_in = 4.0
+ground_fall_in = 3.0             # largest difference in ground level among the six holes of a canopy
+ring_height_in = 6.0             # form ring on the ground round each hole
+screw_rows_in = [2.25, 9.0]      # below the beam's top edge
+screws_west_in = [3.0, 15.0, 32.0, 47.0, 63.0, 78.0, 94.0, 110.0, 135.0]   # from the low end; clear of bolts, saddles and angles
+screws_east_in = [12.5, 38.5, 59.0, 70.5, 89.0, 102.0, 114.0, 141.0]
+
+[wind]                           # E-18 is designed for; for E-9 half shelter is taken and none is a what-if case
 shelter = 0.5                    # share of the full force on each beam or crossbeam behind the first; rails and panel edge catch wind too
 
 [cost]                           # ASSUMED unit prices in USD unless noted
@@ -76,3 +87,7 @@ small_bolt_set = 7.0
 angle_each = 22.0
 crossbeam_per_ft = 4.5
 ply_screw = 0.45
+liner = 60.0                    # plastic sheet and tape, a canopy
+hanging_kit = 380.0             # twelve 4x4, twelve 2x4, blocks, rods; used for one canopy, then the other
+small_parts = 170.0             # packing plates, vent plugs, zinc-rich paint, sealant, band clamps, 11/16 in long bit
+form_ring = 25.0                # a 12 ft tube cut into rings

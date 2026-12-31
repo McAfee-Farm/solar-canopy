@@ -99,6 +99,26 @@ def test_pole_formula_against_a_separate_calculation(design, result):
     assert max(need) == pytest.approx(row["demand"], rel=0.005)
 
 
+def test_the_depth_holds_when_the_soil_helps_less(design, result):
+    """Every soil case is within the depth drawn. The first is the pole formula with the plain table value, solved here on its own."""
+    p, c, _g = design
+    soil, d = result["info"]["soil"], c.pier.depth_in / 12
+    assert max(soil.values()) <= d
+    row = next(r for r in result["rows"] if r["check"] == "depth, soil pressure doubled")
+    assert row["demand"] < min(soil.values())
+    need = []
+    for r in result["reactions"].values():
+        for rx, _ry, rz, mx, mz in r.values():
+            push, h = math.hypot(rx, rz), c.pier.projection_in / 12 + math.hypot(mx, mz) / 12 / max(math.hypot(rx, rz), 1)
+            lo, hi = 0.5, 20.0
+            for _ in range(60):
+                m = (lo + hi) / 2
+                a = 2.34 * push / (p.foundation.soil_lateral_psf_per_ft * m / 3 * c.pier.dia_in / 12)
+                lo, hi = (m, hi) if a > 1e-9 and a / 2 * (1 + math.sqrt(1 + 4.36 * h / a)) > m else (lo, m)
+            need.append(hi)
+    assert max(need) == pytest.approx(soil["without the code's doubled soil pressure"], rel=0.005)
+
+
 def test_reactions_balance_the_loads(design, result):
     """Dead load adds up to the parts' weights and pushes no way sideways; an east-west wind gives back its whole push."""
     p, c, g = design

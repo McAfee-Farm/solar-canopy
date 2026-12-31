@@ -1,39 +1,40 @@
 group,item,check,demand,capacity,unit,ratio,combo,ref,note
-Steel posts,Post HSS 6x6x1/4,the same a third of the way down the pier,0.53816,1.0,ratio,0.53816,D+0.6W180CA,"AISC 360 E3, F7, H1","all of it on the tube, none on the concrete"
-Steel posts,Post HSS 6x6x1/4,bending and axial at the top of the concrete,0.40102,1.0,ratio,0.40102,D+0.6W180CA,"AISC 360 E3, F7, H1","K = 2.1, second-order effect included"
-Steel posts,Post HSS 6x6x1/4,"sway at the top, height / 60",0.36733,1.38,in,0.26618,0.6D+0.6W180CA,project limit; no code limit,
-Steel posts,Post HSS 6x6x1/4,shear,1616.4,44376.0,lb,0.036426,0.6D+0.6W180CA,AISC 360 G4,
-Foundations,Pier 36 in,"depth, soil pressure doubled",6.4404,7.0,ft,0.92005,0.6D+0.6W180CA,"IBC 1807.3.2.1, 1806.3.4","clay values, no soil report"
-Foundations,Pier 36 in,"bearing, net of the soil it replaces",5164.0,10603.0,lb,0.48703,D+0.45W180CB+0.75S,IBC 1806.2,
-Foundations,Pier 36 in,uplift against 0.6 of its weight,2099.7,4509.8,lb,0.4656,0.6D+0.6W0CB,ASCE 7-16 2.4.1,no soil friction counted; the post's own dead load is already in the uplift
-Foundations,Concrete around the post,bearing,32.518,1103.9,psi,0.029457,0.6D+0.6W180CA,"AISC 360 J8, straight-line pressure",
-Saddles,Beam at the bolts,splitting under uplift,2218.2,3296.2,lb,0.67296,0.6D+0.6W0CB,NDS 3.4.3.3,all of the uplift on one side of the bolts; near the beam's end
-Saddles,2 bolts 3/4 in,"uplift and push along the beam, added",0.54375,1.0,ratio,0.54375,0.6D+0.6W0CB,"NDS 12.3 with steel side plates, wet 0.7",
-Saddles,Beam on the seat,bearing across the grain,82.215,378.55,psi,0.21718,D+0.45W180CB+0.75S,NDS 3.10,
-Saddles,"Weld, seat to post","bending, uplift and push, added",2753.9,22270.0,lb,0.12366,0.6D+0.6W0CB,AISC 360 J2,one side of the tube counted
-Saddles,Side plates,the same on one plate alone,1269.5,13473.0,lb-in,0.094229,D+0.45WW++0.75S,AISC 360 F11,if a bolt works loose
-Saddles,"Weld, side plate to seat","one plate's bending, uplift and push along the beam, added",3254.6,37117.0,lb,0.087685,0.6D+0.6W0CB,AISC 360 J2,E70 fillet on both sides; one side counted
-Saddles,Side plates,"bending as the beam leans east or west, both plates",1269.5,26946.0,lb-in,0.047114,D+0.45WW++0.75S,AISC 360 F11,the bolts tie the two plates together
+Steel posts,Post HSS 6x6x1/4,the same a third of the way down the pier,0.56376,1.0,ratio,0.56376,D+0.6W180CA,"AISC 360 E3, F7, H1","all of it on the tube, none on the concrete"
+Steel posts,Post HSS 6x6x1/4,bending and axial at the top of the concrete,0.39836,1.0,ratio,0.39836,D+0.6W180CA,"AISC 360 E3, F7, H1","K = 2.1, second-order effect included"
+Steel posts,Post HSS 6x6x1/4,"sway at the top, height / 60",0.36357,1.38,in,0.26345,0.6D+0.6W180CA,project limit; no code limit,
+Steel posts,Post HSS 6x6x1/4,shear,1600.4,44376.0,lb,0.036065,0.6D+0.6W180CA,AISC 360 G4,
+Foundations,Pier 36 in,"depth, soil pressure doubled",6.4149,8.5,ft,0.75469,0.6D+0.6W180CA,"IBC 1807.3.2.1, 1806.3.4","clay values, no soil report"
+Foundations,Pier 36 in,"bearing, net of the soil it replaces",5521.6,10603.0,lb,0.52076,D+0.45W180CB+0.75S,IBC 1806.2,
+Foundations,Pier 36 in,uplift against 0.6 of its weight,2097.0,5432.2,lb,0.38603,0.6D+0.6W0CB,ASCE 7-16 2.4.1,no soil friction counted; the post's own dead load is already in the uplift
+Foundations,Concrete around the post,bearing,23.565,1103.9,psi,0.021347,0.6D+0.6W180CA,"AISC 360 J8, straight-line pressure",
+Saddles,Beam at the bolts,splitting under uplift,2212.2,3296.2,lb,0.67112,0.6D+0.6W0CB,NDS 3.4.3.3,all of the uplift on one side of the bolts; near the beam's end
+Saddles,2 bolts 3/4 in,"uplift and push along the beam, added",0.54316,1.0,ratio,0.54316,0.6D+0.6W0CB,"NDS 12.3 with steel side plates, wet 0.7",
+Saddles,Beam rocking in its saddle,turn needed against the play in the bolt holes,5.6904,20.833,1/1000 rad,0.27314,D+0.6W180CA,geometry,"1/32 in each way in the steel and in the wood, at both bolts"
+Saddles,Beam on the seat,bearing across the grain,82.094,378.55,psi,0.21687,D+0.45W180CB+0.75S,NDS 3.10,
+Saddles,"Weld, seat to post","bending, uplift and push, added",3667.1,22270.0,lb,0.16466,0.6D+0.6W0OA,AISC 360 J2,one side of the tube counted
+Saddles,"Weld, side plate to seat","one plate's bending, uplift and push along the beam, added",5176.1,37117.0,lb,0.13945,D+0.45W0CB+0.75S,AISC 360 J2,E70 fillet on both sides; one side counted
+Saddles,Side plates,the same on one plate alone,1110.4,13473.0,lb-in,0.082417,D+0.6WE+,AISC 360 F11,if a bolt works loose
+Saddles,Side plates,"bending as the beam leans east or west, both plates",1110.4,26946.0,lb-in,0.041208,D+0.6WE+,AISC 360 F11,the bolts tie the two plates together
 Timber,Crossbeam 4x8,one person of 300 lb at its very end,0.91797,1.0,ratio,0.91797,D+300 lb,IBC Table 1607.1,
-Timber,Crossbeam 4x8,bending both ways and axial,0.76249,1.0,ratio,0.76249,D+0.45Wcc++0.75S,NDS 3.9,no help from rails or panels counted
-Timber,Sloped beam 3-2x12,bending and axial,0.43814,1.0,ratio,0.43814,D+0.45Wcc++0.75S,NDS 3.9,no joints in the planks; Cr 1.15 for three planks side by side
-Timber,Crossbeam 4x8,"shear and twist, added",82.889,195.21,psi,0.42461,D+S,NDS 3.4,
-Timber,Sloped beam 3-2x12,"shear and twist, added",66.005,271.6,psi,0.24302,D+0.45WE++0.75S,NDS 3.4,
-Crossbeam joints,"Two bolts 5/8 in through the beam, end beam","slide, tipping and uplift on the worse bolt",2364.1,3054.7,lb,0.77391,D+0.6W0CB,"NDS 12.3 with steel side plates, wet 0.7",
-Crossbeam joints,"Two bolts 5/8 in through the beam, middle beam","slide, tipping and uplift on the worse bolt",2228.1,3045.3,lb,0.73163,D+0.6W0CB,"NDS 12.3 with steel side plates, wet 0.7",
-Crossbeam joints,"Bolt 5/8 in through the crossbeam, end beam",uplift and pull along the timber,601.58,855.09,lb,0.70353,0.6D+0.6W0CB,"NDS 12.3 with a steel side plate, wet 0.7",
+Timber,Crossbeam 4x8,bending both ways and axial,0.79756,1.0,ratio,0.79756,D+0.45Wcc++0.75S,NDS 3.9,no help from rails or panels counted
+Timber,Crossbeam 4x8,"shear and twist, added",82.48,195.21,psi,0.42251,D+S,NDS 3.4,
+Timber,Sloped beam 3-2x12,bending and axial,0.37157,1.0,ratio,0.37157,D+0.45Wcc++0.75S,NDS 3.9,no joints in the planks; Cr 1.15 for three planks side by side
+Timber,Sloped beam 3-2x12,"shear and twist, added",50.423,271.6,psi,0.18565,D+0.45Wcc++0.75S,NDS 3.4,
+Crossbeam joints,"Two bolts 5/8 in through the beam, end beam","slide, tipping and uplift on the worse bolt",2321.7,3050.6,lb,0.76107,D+0.6W0CB,"NDS 12.3 with steel side plates, wet 0.7",
+Crossbeam joints,"Two bolts 5/8 in through the beam, middle beam","slide, tipping and uplift on the worse bolt",2312.5,3054.4,lb,0.75708,D+0.6W0CB,"NDS 12.3 with steel side plates, wet 0.7",
+Crossbeam joints,"Bolt 5/8 in through the crossbeam, end beam",uplift and pull along the timber,601.2,850.82,lb,0.70661,0.6D+0.6W0CB,"NDS 12.3 with a steel side plate, wet 0.7",
 Crossbeam joints,"Bolt 5/8 in through the crossbeam, middle beam",uplift and pull along the timber,589.37,850.82,lb,0.69271,0.6D+0.6W0CB,"NDS 12.3 with a steel side plate, wet 0.7",
 Crossbeam joints,"Crossbeam at the bolts, middle beam",splitting under uplift,589.37,925.54,lb,0.63679,0.6D+0.6W0CB,NDS 3.4.3.3,
+Crossbeam joints,"Bolt 5/8 in through the crossbeam, middle beam",washer pressed into the timber as the crossbeam tips,215.79,378.55,psi,0.57005,0.6D+0.6W0CB,NDS 3.10,
+Crossbeam joints,"Bolt 5/8 in through the crossbeam, end beam",washer pressed into the timber as the crossbeam tips,206.56,378.55,psi,0.54565,0.6D+0.6W0CB,NDS 3.10,
+Crossbeam joints,Crossbeam on the middle beam,bearing across the grain,198.82,378.55,psi,0.52521,D+0.45W180CB+0.75S,NDS 3.10,half a beam's width for each piece at the butt joint; pressure up to twice the average at the edge; the angles are checked for all of the tipping
 Crossbeam joints,Crossbeam on the end beam,bearing across the grain,191.54,378.55,psi,0.50598,D+0.45W180CB+0.75S,NDS 3.10,pressure up to twice the average at the edge; the angles are checked for all of the tipping
-Crossbeam joints,Crossbeam on the middle beam,bearing across the grain,187.77,378.55,psi,0.49603,D+0.45W180CB+0.75S,NDS 3.10,half a beam's width for each piece at the butt joint; pressure up to twice the average at the edge; the angles are checked for all of the tipping
+Crossbeam joints,"Crossbeam against the angles, middle beam",pressed across the grain as it leans,187.16,378.55,psi,0.49441,0.6D+0.6W0CB,NDS 3.10,on the top inch of each angle
+Crossbeam joints,"Crossbeam against the angles, end beam",pressed across the grain as it leans,181.52,378.55,psi,0.47951,0.6D+0.6W0CB,NDS 3.10,on the top inch of each angle
 Crossbeam joints,"Crossbeam at the bolts, end beam",splitting under uplift,1202.4,2693.4,lb,0.44643,0.6D+0.6W0CB,NDS 3.4.3.3,
 Crossbeam joints,"Sloped beam at the bolts, end beam",splitting under uplift,1202.4,2716.0,lb,0.44271,0.6D+0.6W0CB,NDS 3.4.3.3,near the beam's end
 Crossbeam joints,"Sloped beam at the bolts, middle beam",splitting under uplift,1178.7,2716.0,lb,0.434,0.6D+0.6W0CB,NDS 3.4.3.3,near the beam's end
-Crossbeam joints,"Bolt 5/8 in through the crossbeam, middle beam",washer pressed into the timber as the crossbeam tips,162.86,378.55,psi,0.43021,D+S,NDS 3.10,
-Crossbeam joints,"Crossbeam against the angles, middle beam",pressed across the grain as it leans,146.25,378.55,psi,0.38635,D+S,NDS 3.10,on the top inch of each angle
-Crossbeam joints,"Crossbeam against the angles, end beam",pressed across the grain as it leans,118.71,378.55,psi,0.31358,D+S,NDS 3.10,on the top inch of each angle
-Crossbeam joints,"Bolt 5/8 in through the crossbeam, end beam",washer pressed into the timber as the crossbeam tips,112.65,378.55,psi,0.29757,D+S,NDS 3.10,
-Crossbeam joints,Angle L4x4x3/8,bending at the top of the beam,2597.7,32766.0,lb-in,0.079281,D+0.45W0OA+0.75S,AISC 360 F10,
+Crossbeam joints,Angle L4x4x3/8,bending at the top of the beam,2662.0,32766.0,lb-in,0.081243,D+0.45W0CB+0.75S,AISC 360 F10,
 Rails,Rail foot and its lag,uplift,561.25,628.6,lb,0.89285,0.6D+0.6Wcc-,"IronRidge GF-1 letter, wet",edge pressure (zone 2) everywhere
 Rails,XR100 rail,bending between feet,2671.9,6120.0,lb-in,0.43659,wind and snow,yield / 1.65,
 Rails,Rail foot and its lag,slide down the slope,95.398,257.6,lb,0.37033,D+S,"IronRidge GF-1 letter, wet",

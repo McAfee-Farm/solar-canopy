@@ -1,9 +1,9 @@
 case,highest,highest_row,moment,shear,uplift,down,sway
-design,0.92005,"Pier 36 in: depth, soil pressure doubled",10857.0,1616.4,2099.7,3090.5,0.38165
-no part shelters another from the wind,0.98447,"Pier 36 in: depth, soil pressure doubled",12917.0,1914.9,2169.7,2983.5,0.45311
-"wind from two sides at once, three quarters of each",0.93115,"Pier 36 in: depth, soil pressure doubled",11227.0,1661.1,2336.8,2635.9,0.40649
-wind 107 mph,0.91797,Crossbeam 4x8: one person of 300 lb at its very end,9392.5,1398.4,1771.1,2921.9,0.33032
-beams stuck in their saddles,0.91797,Crossbeam 4x8: one person of 300 lb at its very end,6143.9,1362.4,2791.4,3404.8,0.16901
-piers turn in soft soil,0.91797,Crossbeam 4x8: one person of 300 lb at its very end,10373.0,1546.3,2074.8,3107.9,0.86966
-one middle north footing holds nothing against turning,1.0144,"Pier 36 in: depth, soil pressure doubled",13943.0,2063.7,2230.4,3088.3,0.49123
-one end south footing holds nothing against turning,1.1086,"Pier 36 in: depth, soil pressure doubled",20750.0,2132.1,2099.6,3517.9,1.4674
+design,0.79756,Crossbeam 4x8: bending both ways and axial,10747.0,1600.4,2097.0,3077.0,0.37858
+no part shelters another from the wind,0.80572,"Pier 36 in: depth, soil pressure doubled",12713.0,1885.4,2165.6,2976.6,0.44683
+"wind from two sides at once, three quarters of each",0.7629,"Pier 36 in: depth, soil pressure doubled",11077.0,1640.1,2335.1,2635.1,0.40299
+wind 107 mph,0.76514,Crossbeam 4x8: bending both ways and axial,9302.3,1385.3,1768.7,2907.0,0.32796
+frame as if the beams could not rock in their saddles,0.89091,Beam at the bolts: splitting under uplift,6077.6,1346.7,2774.4,3417.5,0.17146
+piers turn in soft soil,0.79756,Crossbeam 4x8: bending both ways and axial,10274.0,1531.9,2072.7,3095.2,0.86211
+one middle north footing holds nothing against turning,0.84213,"Pier 36 in: depth, soil pressure doubled",14231.0,2105.4,2245.5,3077.0,0.50125
+one end south footing holds nothing against turning,1.0779,"Post HSS 6x6x1/4: sway at the top, height / 60",21070.0,2164.1,2097.0,3506.9,1.4902

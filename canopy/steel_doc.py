@@ -7,7 +7,7 @@ import math
 
 import numpy as np
 
-from . import guide_pic, solar, steel
+from . import guide_pic, solar, steel, steel_guide
 from . import render3d as r3
 from .cad import _fix_step_timestamp
 from .drawings import FILL, Sheet
@@ -99,7 +99,7 @@ def corners(q: P) -> np.ndarray:
 
 
 # ---- pictures -----------------------------------------------------------------------------------------------------------
-def pictures(p: P, c: P, g: P, qn: P) -> None:
+def pictures(p: P, c: P, g: P) -> None:
     pt = parts(p, c, g)
     up = [ground(q) if q.role in ("pier", "post") else q for q in pt]
     box = np.vstack([corners(q) for q in up if q.role == "panel"] + [corners(q) for q in up if q.role == "pier"])
@@ -122,45 +122,6 @@ def pictures(p: P, c: P, g: P, qn: P) -> None:
     v.note(b, (g.post_x[2], *g.pt(100, 0)), "sloped beam: three 2x12", (-20, 330), 12)
     v.note(b, (60, *g.pt(g.cross_u[3], g.cross_h)), "crossbeam: 4x8", (30, -90), 12)
     save(v, "overview.png")
-
-    # one post, one step at a time
-    steps = [
-        ("1", "Drill the holes, stand the posts, pour", "pier post saddle", "post saddle"),
-        ("2", "Lay the sloped beams in the saddles and bolt them", "pier post saddle beam", "beam"),
-        ("3", "Bolt on the angles, then the crossbeams", "pier post saddle beam angle cross bolt", "angle cross"),
-        ("4", "Screw the rails to the crossbeams, then clamp the panels", allr + " panel", "rail panel"),
-    ]
-    sd, cl = c.saddle, c.clip
-    for num, title, roles, hot in steps:
-        v = new(f"Step {num}: {title}")
-        view = v.view(scene(up, roles, hot, (lambda q: q.role != "panel" or q.name.startswith("panel 2") or int(q.name.split("-")[1]) < 6)), r3.Camera(150 if num != "4" else 160, 26), box, (20, 120, 1000, 800))
-        if num == "1":
-            for a_, b_, off in (((g.post_x[0], g.seat["S"][0], 0), (g.post_x[1], g.seat["S"][0], 0), (0, 60)), ((g.post_x[1], g.seat["S"][0], 0), (g.post_x[2], g.seat["S"][0], 0), (0, 60))):
-                v.dim(view, a_, b_, off, feet_inches(b_[0] - a_[0]))
-            v.dim(view, (g.post_x[2], g.seat["S"][0], 0), (g.post_x[2], g.seat["N"][0], 0), (60, 20), feet_inches(g.seat["N"][0] - g.seat["S"][0]))
-            rows = [("3", "", f"south posts, {feet_inches(g.post_len['S'])} long,\nabout {round(qn.post_lb['S'], -1):.0f} lb"), ("3", "", f"north posts, {feet_inches(g.post_len['N'])} long,\nabout {round(qn.post_lb['N'], -1):.0f} lb"), ("", "", "")]
-            rows[2] = (f"{qn.concrete_yd3 / 2:.1f}", "", "cubic yards of concrete in the holes")
-            tip = (f"Holes {c.pier.dia_in:g} in wide, {feet_inches(c.pier.depth_in)} deep.\nPost foot {c.post.bottom_cover_in:g} in above the bottom of the hole.\nSaddles all face the same way, high side north.\nNobody goes into a hole.\n"
-                   f"Middle of the seat above the ground:\n  south {feet_inches(g.seat['S'][1])}, north {feet_inches(g.seat['N'][1])}.\nBrace each post two ways. Check height, line and\nplumb again before the concrete sets.")
-        elif num == "2":
-            rows = [("3", "", f"beams of three 2x12, {feet_inches(g.length)} long,\nabout {round(qn.beam_lb, -1):.0f} lb each"), ("12", "", f"bolts {frac(sd.bolt_dia_in)} x 7-1/2 in")]
-            tip = (f"Screw the three planks together on the ground.\nLow end {feet_inches(g.post_u['S'])} down the slope from the middle\nof the south saddle.\nCut the beam's lower edges at the saddles by {frac(sd.beam_chamfer_in)} in.\nFill the 1/4 in of play with galvanized shims.\n"
-                   "Drill through the holes in the plates.")
-        elif num == "3":
-            rows = [("24", "", f"steel angles, {feet_inches(cl.length_in)} long"), ("8", "", f"crossbeams 4x8, {feet_inches(g.cross_half - 0.125)} long,\nabout {round(qn.cross_lb, -1):.0f} lb each"), ("24", "", f"bolts {frac(cl.bolt_dia_in)} x 7 in, through the beam"), ("24", "", f"bolts {frac(cl.bolt_dia_in)} x 5 in, through the crossbeam")]
-            tip = ("Crossbeams, middle of each, from the low end\nof the beam: " + ", ".join(feet_inches(u) for u in g.cross_u[:2]) + ",\n" + ", ".join(feet_inches(u) for u in g.cross_u[2:]) + ".\nAngles on the downhill side of each crossbeam.\nThe two pieces meet over the middle beam.")
-        else:
-            rows = [("4", "", f"rail lines, {feet_inches(g.rail_len)} long"), ("40", "", "feet with lag screws"), ("20", "", "panels")]
-            tip = ("Rails lie along the top of the crossbeams.\nA foot every " + feet_inches(g.foot_x[1] - g.foot_x[0]) + ".\nStart with the upper row of panels.\nGrounding and wiring: see the electrical design.")
-        y = v.parts_box(rows, width=430, title="For one canopy")
-        v.warning((1140, y + 110), tip, 11.5)
-        if num == "2":
-            t = np.array([g.post_x[2], *g.pt(g.post_u["S"], -2)])
-            v.magnify(view, t, scene(up, "post saddle beam bolt", "saddle", lambda q: "crossing" not in q.name and "angle" not in q.name), r3.Camera(125, 18), 15, (1290, 720), 230)
-        if num == "3":
-            t = np.array([g.post_x[2], *g.pt(g.cross_u[1] - 2, g.beam_d / 2)])
-            v.magnify(view, t, scene(up, "beam angle cross bolt", "angle"), r3.Camera(148, 22), 14, (1290, 740), 230)
-        save(v, f"step{num}.png")
 
 
 def save(pic: guide_pic.Pic, name: str) -> None:
@@ -373,6 +334,8 @@ def plan(p: P, c: P, g: P, cases: list[dict], qn: P, e: P) -> str:
     fi = feet_inches
     low = g.pt(0, -g.beam_d / 2)[1]
     soft = next(q for q in cases if q["case"].startswith("piers turn"))["info"]["top"]["sway"]
+    base, deep = next(q for q in rows if q["check"].startswith("depth,"))["demand"], c.pier.depth_in / 12
+    rock = 1 / next(q for q in rows if q["item"].startswith("Beam rocking"))["ratio"]
     loose = [q for q in cases if "footing holds nothing" in q["case"]]
     return f"""<!-- Generated by python -m canopy.steel. Do not edit: change design/steel_canopy.toml or canopy/steel_doc.py. -->
 # The plan: two canopies on steel posts
@@ -408,7 +371,7 @@ The gaps between the panels let rain through. It is shade and storage, not a dry
 ])}
 
 Lists to work from: [materials](bom.csv), [cutting list](cut_list.csv). Drawings: [hole layout](drawings/P1_layout.png), [section](drawings/P2_section.png), [saddle](drawings/P3_saddle.png), [crossbeam joint](drawings/P4_crossing.png), [posts](drawings/P5_posts.png), [pair of angles](drawings/P6_angle_pair.png); the same as DXF
-beside them, and the 3D model as [STEP](canopy.step). The step-by-step pictures are in [How it goes up](build.md).
+beside them, and the 3D model as [STEP](canopy.step). The [build guide](build.md) goes through it step by step.
 
 ## Why it is built this way
 
@@ -428,16 +391,21 @@ The posts lean at most {top['sway']:.1f} in at the beam in the design wind, {sof
 
 What if something is worse than assumed?
 
-{table(["Case", "Highest share", "Where"], [[q["case"], f"{q['highest']:.2f}", q["highest_row"]] for q in cases])}
+{table(["Case", "Highest share in frame and footings", "Where"], [[q["case"], f"{q['highest']:.2f}", q["highest_row"]] for q in cases])}
 
-"A footing holds nothing against turning" means that its pier turns freely in the ground but still carries weight and does not slide. {f"The canopy stands, but the other piers of that canopy are then over their soil limit, and it leans up to {max(q['info']['top']['sway'] for q in loose):.1f} in: a loose footing has to be repaired." if max(q["highest"] for q in loose) > 1 else "The canopy still passes."}
-The design counts on the beams rocking a little in their saddles, which the play in the bolt holes allows; the row "beams stuck" is the opposite case.
+"A footing holds nothing against turning" means that its pier turns freely in the ground but still carries weight and does not slide. The canopy stands, but it leans up to {max(q['info']['top']['sway'] for q in loose):.1f} in{", more than the limit set here" if max(q["highest"] for q in loose) > 1 else ""}: a loose footing has to be repaired.
+The rail feet and the crossbeam's end are left out of this table: they are the same in every case. The design counts on the beams rocking a little in their saddles; the play in the bolt holes allows about {rock:.0f} times what is needed.
+The row "as if the beams could not rock" shows what the frame would then feel. It does not prove the saddle itself for that, so its bolts are only made snug.
+
+What if the soil helps less than assumed? The holes are {fi(c.pier.depth_in)} deep.
+
+{table(["Soil", "Depth needed", "Share of the depth"], [["as in the design, code's doubled pressure", f"{base:.1f} ft", f"{base / deep:.2f}"]] + [[k, f"{v:.1f} ft", f"{v / deep:.2f}"] for k, v in i["soil"].items()])}
 
 ## What is not settled
 
-1. **Soil and hole depth.** {fi(c.pier.depth_in)} is enough only with the code's doubled soil pressure for posts that may lean a little ({i.get('depth_single', 0):.1f} ft without it), and the soil is assumed to be ordinary clay. A soil test pays here (E-7). The auger has to reach that depth.
-2. **Rust where the post enters the concrete.** This decides how long it lasts. Concrete {c.pier.projection_in:g} in above the ground and sloped away, coating from 10 in below to 4 in above that line, a sealant collar, and a yearly look. The seat plate closes the tube at the top; the vent hole of the galvanizing is plugged, so that no water stands in the post.
-3. **No steel cage in the concrete.** The post runs nearly to the bottom and is counted to carry all the bending. The engineers have to agree, also on frost.
+1. **Soil and hole depth.** The soil is assumed to be ordinary clay, the weakest natural soil in the code's table, and {fi(c.pier.depth_in)} is chosen on the safe side of the open questions (table above). A soil test may allow less (E-7). The auger has to reach that depth (O-22); it will need extensions.
+2. **Rust where the post enters the concrete.** This decides how long it lasts. Concrete {c.pier.projection_in:g} in above the ground and sloped away, coating from {c.build.coat_below_in:g} in below to {c.build.coat_above_in:g} in above that line, a sealant collar, and a yearly look. The seat plate closes the tube at the top; the vent hole of the galvanizing is plugged, so that no water stands in the post.
+3. **No steel cage in the concrete.** The post runs nearly to the bottom and is counted to carry all the bending. The engineers have to agree, also on frost: two layers of plastic round the top {fi(c.build.liner_depth_in)} of each hole are to keep frozen soil from lifting it (E-26).
 4. **Wind speed for the site** (E-23): {p.design_criteria.wind_speed_mph:g} mph is used; the current map probably says less.
 5. **Prices** of posts, saddles and angles are estimates. One quote from a local fabricator settles them.
 6. **Not worked out here:** the frame while it is being built, a vehicle hitting a post, loosening of bolts over the years, and the electrical details at the new posts (earthing, conduit, switches).
@@ -449,68 +417,6 @@ The design counts on the beams rocking a little in their saddles, which the play
 {table(["", "Estimate"], [[k, usd(v)] for k, v in groups.items()] + [["**Total, both canopies**", f"**{usd(qn.total)}**"]])}
 
 The last group is the wiring, shutdown, site and rental budget of the earlier design, without the auger that the farm owns.
-"""
-
-
-def build_doc(p: P, c: P, g: P, qn: P) -> str:
-    fi, sd, cl = feet_inches, c.saddle, c.clip
-    diag = math.hypot(g.post_x[1] - g.post_x[0], g.seat["N"][0] - g.seat["S"][0])
-    return f"""<!-- Generated by python -m canopy.steel. Do not edit: change design/steel_canopy.toml or canopy/steel_doc.py. -->
-# How it goes up
-
-> **Not for construction yet:** this waits for the engineers. Read it to see what the job is. The plan itself is [here](plan.md).
-
-Build one canopy completely, then the second. All numbers are for one canopy. The fabricated steel is ordered first: it takes longest, and the posts cannot be shortened on site without spoiling the saddle or the zinc.
-
-**Before digging:** call 811, and have the hole depth confirmed. Agree on the place of the first post and on south: by the sun or a map, not by an uncorrected compass.\n\n**Lifting:** everything goes up with the skid steer or backhoe and slings rated for it. People work from a lift or scaffold. Not in wind.
-
-## Step 1: holes, posts, concrete
-
-![Step 1](step1.png)
-
-1. Mark the six posts: {fi(g.post_x[1] - g.post_x[0])} apart east-west, {fi(g.seat['N'][0] - g.seat['S'][0])} north-south ([layout](drawings/P1_layout.png)). The diagonal of each half is {fi(diag)}; when all diagonals agree, it is square.
-2. Drill {c.pier.dia_in:g} in wide and {fi(c.pier.depth_in)} deep, and clean the bottom with the auger. **Nobody goes into a hole**, not even to fetch a tool: a wall can fall in. Cover every open hole and keep machines back from its edge.
-3. Push the 18 in bar through the hole near the post's foot and tie it. Before lifting, wrap or coat each post over the stretch that will be from 10 in below to 4 in above the top of the concrete. The concrete ends {c.pier.projection_in:g} in above the ground; use a short round form there.
-4. Lift each post in with the backhoe, the sling through the saddle's bolt holes (north posts weigh about {round(qn.post_lb['N'], -1):.0f} lb). Tag line on the post, nobody under it, no power line within reach.
-5. Hang the post at its height: clamp two timbers to it that rest on the ground on both sides of the hole. Its foot then hangs {c.post.bottom_cover_in:g} in above the bottom. **All saddles must face the same way**, high side north.
-6. Set the middle of the seat {fi(g.seat['S'][1])} above the ground at the south posts and {fi(g.seat['N'][1])} at the north ones, all from one laser mark. Brace every post in two directions.
-7. Check before pouring: heights within 1/4 in; the two saddles of a pair within 1/2 in of their distance; a post not twisted by more than 1/8 in across its width (string along both saddles). More than that and the beam does not fit.
-8. Pour {qn.concrete_yd3 / qn.posts:.1f} cubic yards into each hole; order {qn.concrete_yd3 / 2 * c.cost.concrete_over:.1f} for a canopy. Hold the posts down while pouring: they want to float. Slope the top away from the post. Check heights, plumb and twist again at once.
-9. Wait seven days before loading the posts. Then seal the joint between post and concrete.
-
-## Step 2: sloped beams
-
-![Step 2](step2.png)
-
-1. Lay three 2x12 x {fi(g.length)} together, each with its bulging edge (the crown) up. Screw them from both sides, two rows of 4 in screws every 16 in, the screws of one side 8 in further along than those of the other.
-   No screws within 6 in of the middle of a saddle ({fi(g.post_u['S'])} and {fi(g.post_u['N'])} from the low end), nor where the angles go (step 3).
-2. Cut the two lower edges off at 45 degrees, {frac(sd.beam_chamfer_in)} in, for 12 in at each saddle: otherwise the beam sits on the welds and not on the plate. Brush cuts with preservative and tape the top edge.
-3. Lift the beam (about {round(qn.beam_lb, -1):.0f} lb) with two slings into its two saddles. Its low end sits {fi(g.post_u['S'])} down the slope from the middle of the south saddle.
-4. Hold an angle in place beside the north saddle: it must clear it. The gap is only {fi(g.cross_u[3] - g.cross_w / 2 - cl.leg_in - g.post_u['N'] - sd.seat_along_in / 2)}. Then close the 1/4 in of play with galvanized shims. Shim under the beam if heights differ, 1/2 in at most.
-5. Drill 13/16 in through the holes in the side plates, half from each side, and fit two {frac(sd.bolt_dia_in)} x 7-1/2 in bolts at each saddle. Only then take the slings off.
-
-## Step 3: crossbeams
-
-![Step 3](step3.png)
-
-1. Mark the middle of each crossbeam on the sloped beams, from the low end: {", ".join(fi(u) for u in g.cross_u)}.
-2. Bolt an angle to each side of the beam on the **downhill** side of each mark, its corner {fi(g.cross_w / 2)} from the mark, reaching {fi(cl.above_beam_in)} above the beam. The end with one hole is up, and that leg points away from the beam. There are left-hand and right-hand angles, one of each at every crossing.
-   Two {frac(cl.bolt_dia_in)} x 7 in bolts go through beam and both angles. Drill 11/16 in.
-3. Lift the 4x8 pieces (about {round(qn.cross_lb, -1):.0f} lb each) with two slings and lay them against the angles, standing on edge. The two pieces of a line meet exactly over the middle of the middle beam; trim their outer ends to a string, not this joint.
-4. One {frac(cl.bolt_dia_in)} x 5 in bolt through each angle and the crossbeam, its head on the angle, a 2 in washer on the timber. Fit the bolts before the slings come off.
-
-## Step 4: rails and panels
-
-![Step 4](step4.png)
-
-1. Stretch a string along each crossbeam and screw the rail feet on, {fi(g.foot_x[1] - g.foot_x[0])} apart, the first {fi(g.foot_x[0] + g.rail_len / 2)} from the end of the rail, with sealant under each. Pre-drill for the lag screws as the maker says.
-2. Rails, splices and grounding as the maker's manual says.
-3. Upper row of panels first, then the lower row, so that nobody reaches over glass. Work from a lift, not from the timber.
-4. An electrician's part: grounding, wiring and shutdown, by the [electrical design](../calcs/electrical.md).
-
-## Afterwards
-
-Tighten all bolts again after the first summer: the timber shrinks. Once a year look at the concrete line of every post, the zinc, the sealant and the bolts.
 """
 
 
@@ -526,8 +432,8 @@ def write(cases: list[dict]) -> None:
     write_csv(OUT / "cut_list.csv", qn.cut)
     write_csv(OUT / "reactions.csv", [{"combination": cb, "post": b[1] + str(int(b[2]) + 1), "east_lb": v[0], "north_lb": -v[2], "up_lb": v[1], "moment_about_east_lb_in": v[3], "moment_about_north_lb_in": -v[4]} for cb, r in cases[0]["reactions"].items() for b, v in r.items()])
     (OUT / "plan.md").write_text(plan(p, c, g, cases, qn, e))
-    (OUT / "build.md").write_text(build_doc(p, c, g, qn))
-    pictures(p, c, g, qn)
+    steel_guide.write(p, c, g, qn, cases[0]["info"])
+    pictures(p, c, g)
     drawings(p, c, g)
     step_file(p, c, g)
     print(f"{len(cases[0]['rows'])} checks, highest {cases[0]['highest']:.2f} ({cases[0]['highest_row']}); {e.annual_kwh:,.0f} kWh; {usd(qn.total)}")

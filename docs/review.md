@@ -1124,6 +1124,27 @@ Two separate AI reviewers, not licensed engineers, were given inputs, code and o
 Passed on to the engineers: bending on plain concrete if the pier and not the post took it (reviewer: 39 psi against about 100), frost grip on a pier without a smooth form (E-26), the assumption that a saddle lets the beam rock.
 The reviewer's own sums of loads and reactions agree with the model.
 
+## Round 18 (2026-12-31) — the build guide, and a second look at round 17
+
+The owner asked for the full build guide on safe assumptions, with the open questions left to confirm. Two separate AI reviewers, not licensed engineers: one read [the guide](plan/build.md) as a builder, with every picture,
+one checked the corrections of round 17 and recomputed the highest rows. **The hold remains.** The corrections below have not been looked at by a second person (W-18).
+
+| Finding | What was wrong | Status |
+|---|---|---|
+| S18-1 | The two piers of a pair stand 2.5 diameters apart, and the soil over the frost depth was counted in full. Either could take the 7 ft pier over its limit (1.06) | Holes now 8 ft 6 in: enough without the doubled soil pressure, or with it and both effects together. Table in the plan, test added. The frost depth is the 32 in of `params.toml`; with 36 in lost and the pair effect together 8.51 ft would be needed, a hair more than drawn |
+| S18-2 | "Beams stuck" was said to pass, but the saddle itself was not checked for the moment it would then carry (1.1 to 3 on paper) | Wording corrected; new row: the play in the holes allows about four times the turn needed. The case table leaves out rows that are the same in every case, which had hidden 0.89 |
+| S18-3 | The model twisted the crossbeams' end joints, and no row checked it (bolts would be at 1.16) | Released in the model, where the play in the holes allows it. Crossbeam 0.76 to 0.80 |
+| S18-4 | Uplift on the crossbeam's bolts left out 1.75 in of arm; butt joint bearing without the gap; welds without the push at the bolts' height | Corrected: 0.43 to 0.57, 0.50 to 0.53, 0.12 to 0.16 |
+| S18-5 | Loose footing: with the deeper holes the neighbours stay within the soil limit; the lean is 1.5 in | Text corrected |
+| G18-1 | Hole depth measured from the height mark: too shallow where the ground is lower | Measured from the ground at each hole; ground level within 3 in; coating 4 in longer |
+| G18-2 | The form ring could not be fitted once the post hung in the hole | Ring goes on before the post |
+| G18-3 | Three beams would have had to hang in slings at once | One beam at a time, bolted before the slings come off: west, east, middle |
+| G18-4 | The tolerances for twist and line did not guarantee that the beam enters the saddles | Tighter, and a gauge laid through both saddles before and after the pour |
+| G18-5 | Braces could not be fixed to a steel post; sling through 13/16 in holes; panel direction read wrong; hole that shows which end of an angle is up not drawn; four marks, not three | Corrected |
+| G18-6 | Timbers, rods, vent plugs, zinc paint, sealant and other small parts were in no list | Added |
+
+One suggestion was not followed: slings on the uphill side of an angle. They go below it, so that the angle stops the beam. The reviewers' own figures for set-out, heights, weights, screw places, pier depth, bolts and posts agree with the files.
+
 ## Open items
 
 The open items, sorted by who has to answer, are kept in one place: [open_questions.md](open_questions.md). Answers are

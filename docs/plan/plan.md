@@ -17,7 +17,7 @@ the panel rails. **There are no diagonals**, so the space below is open on all s
 | Highest point | 12 ft 11-5/8 in (north edge of the panels) |
 | Roof of one canopy | 37 ft 7 in by 11 ft 7-3/4 in |
 | Between posts | 14 ft 0 in east-west, 7 ft 6-1/2 in north-south, middle to middle |
-| Materials | about $41,000 for both canopies, wiring and rentals included, labor not (estimate, see [bom.csv](bom.csv)) |
+| Materials | about $44,100 for both canopies, wiring and rentals included, labor not (estimate, see [bom.csv](bom.csv)) |
 
 The gaps between the panels let rain through. It is shade and storage, not a dry shed.
 
@@ -25,14 +25,14 @@ The gaps between the panels let rain through. It is shade and storage, not a dry
 
 | For both canopies | Number | What |
 |---|---|---|
-| Steel posts | 12 | HSS 6x6x1/4, 13 ft 9-1/2 in (south) and 16 ft 11 in (north), with a welded [saddle](drawings/P3_saddle.png) on top, hot-dip galvanized |
-| Holes and concrete | 12 | 36 in wide, 7 ft 0 in deep, 23 cubic yards in all |
+| Steel posts | 12 | HSS 6x6x1/4, 15 ft 3-1/2 in (south) and 18 ft 5 in (north), with a welded [saddle](drawings/P3_saddle.png) on top, hot-dip galvanized |
+| Holes and concrete | 12 | 36 in wide, 8 ft 6 in deep, 28 cubic yards in all |
 | Sloped beams | 6 | three 2x12 planks each, 12 ft 0 in, no joints |
 | Crossbeams | 16 pieces | 4x8, 18 ft 9-3/8 in, from 20 ft stock; two pieces meet over the middle beam |
 | Steel angles | 48 | L4x4x3/8, 1 ft 3-1/2 in, three holes: [how they sit](drawings/P4_crossing.png) |
 
 Lists to work from: [materials](bom.csv), [cutting list](cut_list.csv). Drawings: [hole layout](drawings/P1_layout.png), [section](drawings/P2_section.png), [saddle](drawings/P3_saddle.png), [crossbeam joint](drawings/P4_crossing.png), [posts](drawings/P5_posts.png), [pair of angles](drawings/P6_angle_pair.png); the same as DXF
-beside them, and the 3D model as [STEP](canopy.step). The step-by-step pictures are in [How it goes up](build.md).
+beside them, and the 3D model as [STEP](canopy.step). The [build guide](build.md) goes through it step by step.
 
 ## Why it is built this way
 
@@ -47,37 +47,48 @@ Checked for 115 mph wind over open farmland and 20 psf ground snow, counting the
 
 | Part | Hardest-worked check | Share of its limit |
 |---|---|---|
-| Steel posts | Post HSS 6x6x1/4: the same a third of the way down the pier | 0.54 |
-| Foundations | Pier 36 in: depth, soil pressure doubled | 0.92 |
+| Steel posts | Post HSS 6x6x1/4: the same a third of the way down the pier | 0.56 |
+| Foundations | Pier 36 in: depth, soil pressure doubled | 0.75 |
 | Saddles | Beam at the bolts: splitting under uplift | 0.67 |
 | Timber | Crossbeam 4x8: one person of 300 lb at its very end | 0.92 |
-| Crossbeam joints | Two bolts 5/8 in through the beam, end beam: slide, tipping and uplift on the worse bolt | 0.77 |
+| Crossbeam joints | Two bolts 5/8 in through the beam, end beam: slide, tipping and uplift on the worse bolt | 0.76 |
 | Rails | Rail foot and its lag: uplift | 0.89 |
 
-All 38 rows are in [checks.csv](checks.csv). At the top of the concrete a post feels up to 10,857 lb-ft of bending, 1,616 lb sideways, 2,100 lb up and 3,091 lb down ([reactions.csv](reactions.csv)).
+All 39 rows are in [checks.csv](checks.csv). At the top of the concrete a post feels up to 10,747 lb-ft of bending, 1,600 lb sideways, 2,097 lb up and 3,077 lb down ([reactions.csv](reactions.csv)).
 The posts lean at most 0.4 in at the beam in the design wind, 0.9 in if the piers turn in soft soil.
 
 What if something is worse than assumed?
 
-| Case | Highest share | Where |
+| Case | Highest share in frame and footings | Where |
 |---|---|---|
-| design | 0.92 | Pier 36 in: depth, soil pressure doubled |
-| no part shelters another from the wind | 0.98 | Pier 36 in: depth, soil pressure doubled |
-| wind from two sides at once, three quarters of each | 0.93 | Pier 36 in: depth, soil pressure doubled |
-| wind 107 mph | 0.92 | Crossbeam 4x8: one person of 300 lb at its very end |
-| beams stuck in their saddles | 0.92 | Crossbeam 4x8: one person of 300 lb at its very end |
-| piers turn in soft soil | 0.92 | Crossbeam 4x8: one person of 300 lb at its very end |
-| one middle north footing holds nothing against turning | 1.01 | Pier 36 in: depth, soil pressure doubled |
-| one end south footing holds nothing against turning | 1.11 | Pier 36 in: depth, soil pressure doubled |
+| design | 0.80 | Crossbeam 4x8: bending both ways and axial |
+| no part shelters another from the wind | 0.81 | Pier 36 in: depth, soil pressure doubled |
+| wind from two sides at once, three quarters of each | 0.76 | Pier 36 in: depth, soil pressure doubled |
+| wind 107 mph | 0.77 | Crossbeam 4x8: bending both ways and axial |
+| frame as if the beams could not rock in their saddles | 0.89 | Beam at the bolts: splitting under uplift |
+| piers turn in soft soil | 0.80 | Crossbeam 4x8: bending both ways and axial |
+| one middle north footing holds nothing against turning | 0.84 | Pier 36 in: depth, soil pressure doubled |
+| one end south footing holds nothing against turning | 1.08 | Post HSS 6x6x1/4: sway at the top, height / 60 |
 
-"A footing holds nothing against turning" means that its pier turns freely in the ground but still carries weight and does not slide. The canopy stands, but the other piers of that canopy are then over their soil limit, and it leans up to 1.5 in: a loose footing has to be repaired.
-The design counts on the beams rocking a little in their saddles, which the play in the bolt holes allows; the row "beams stuck" is the opposite case.
+"A footing holds nothing against turning" means that its pier turns freely in the ground but still carries weight and does not slide. The canopy stands, but it leans up to 1.5 in, more than the limit set here: a loose footing has to be repaired.
+The rail feet and the crossbeam's end are left out of this table: they are the same in every case. The design counts on the beams rocking a little in their saddles; the play in the bolt holes allows about 4 times what is needed.
+The row "as if the beams could not rock" shows what the frame would then feel. It does not prove the saddle itself for that, so its bolts are only made snug.
+
+What if the soil helps less than assumed? The holes are 8 ft 6 in deep.
+
+| Soil | Depth needed | Share of the depth |
+|---|---|---|
+| as in the design, code's doubled pressure | 6.4 ft | 0.75 |
+| without the code's doubled soil pressure | 8.5 ft | 0.99 |
+| doubled, but the two piers of a pair weaken each other's soil | 7.4 ft | 0.87 |
+| doubled, but the soil over the frost depth (32 in) gives no support | 7.4 ft | 0.87 |
+| doubled, with both of these together | 8.3 ft | 0.98 |
 
 ## What is not settled
 
-1. **Soil and hole depth.** 7 ft 0 in is enough only with the code's doubled soil pressure for posts that may lean a little (8.5 ft without it), and the soil is assumed to be ordinary clay. A soil test pays here (E-7). The auger has to reach that depth.
-2. **Rust where the post enters the concrete.** This decides how long it lasts. Concrete 4 in above the ground and sloped away, coating from 10 in below to 4 in above that line, a sealant collar, and a yearly look. The seat plate closes the tube at the top; the vent hole of the galvanizing is plugged, so that no water stands in the post.
-3. **No steel cage in the concrete.** The post runs nearly to the bottom and is counted to carry all the bending. The engineers have to agree, also on frost.
+1. **Soil and hole depth.** The soil is assumed to be ordinary clay, the weakest natural soil in the code's table, and 8 ft 6 in is chosen on the safe side of the open questions (table above). A soil test may allow less (E-7). The auger has to reach that depth (O-22); it will need extensions.
+2. **Rust where the post enters the concrete.** This decides how long it lasts. Concrete 4 in above the ground and sloped away, coating from 14 in below to 4 in above that line, a sealant collar, and a yearly look. The seat plate closes the tube at the top; the vent hole of the galvanizing is plugged, so that no water stands in the post.
+3. **No steel cage in the concrete.** The post runs nearly to the bottom and is counted to carry all the bending. The engineers have to agree, also on frost: two layers of plastic round the top 3 ft 0 in of each hole are to keep frozen soil from lifting it (E-26).
 4. **Wind speed for the site** (E-23): 115 mph is used; the current map probably says less.
 5. **Prices** of posts, saddles and angles are estimates. One quote from a local fabricator settles them.
 6. **Not worked out here:** the frame while it is being built, a vehicle hitting a post, loosening of bolts over the years, and the electrical details at the new posts (earthing, conduit, switches).
@@ -88,12 +99,12 @@ The design counts on the beams rocking a little in their saddles, which the play
 
 |  | Estimate |
 |---|---|
-| Steel | $15,908 |
+| Steel | $17,060 |
 | Lumber | $2,351 |
-| Hardware | $1,454 |
-| Concrete | $5,110 |
+| Hardware | $1,619 |
+| Concrete | $6,886 |
 | Rails | $2,987 |
 | Electrical, site, rentals | $13,209 |
-| **Total, both canopies** | **$41,019** |
+| **Total, both canopies** | **$44,112** |
 
 The last group is the wiring, shutdown, site and rental budget of the earlier design, without the auger that the farm owns.

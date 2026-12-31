@@ -39,7 +39,7 @@ markdown_extensions:
 nav:
   - Overview: index.md
   - The plan: docs/plan/plan.md
-  - How it goes up: docs/plan/build.md
+  - Build guide: docs/plan/build.md
   - Solar production: docs/calcs/solar.md
   - Electrical: docs/calcs/electrical.md
   - Open questions: docs/open_questions.md

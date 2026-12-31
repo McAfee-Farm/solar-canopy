@@ -10,7 +10,8 @@ Date: 2026-12-31. Written by hand for whoever continues, person or agent. Update
 - The all-timber proposal, the comparison study and the parking study (K22X, F15) are superseded and kept for the record.
 - Work is on branch `design-development`. On 2026-12-31 the owner asked for it to be put on `main` as well, so that the public site shows the plan. Every push to `main` publishes
   <https://mcafee-farm.github.io/solar-canopy/>; ask the owner before each one.
-- Review round 17 found real mistakes, which were corrected. **Nobody has looked at the corrections since (W-17).**
+- The [build guide](docs/plan/build.md) has 15 steps with pictures. The owner (2026-12-31): work with safe assumptions for now, the open questions stay to be confirmed. The assumptions are listed at the top of the guide.
+- Review round 18 checked round 17 and the guide; the holes went from 7 ft to 8 ft 6 in as the safe assumption. **Nobody has looked at its corrections since (W-18).**
 - The owner works with the agent directly. The outside reviewer named in older files, Astra, is not available.
 
 ## Read in this order
@@ -18,7 +19,7 @@ Date: 2026-12-31. Written by hand for whoever continues, person or agent. Update
 1. [AGENTS.md](AGENTS.md): the standing rules. They apply to every session. Where rule 4 and rule 9 differ, the last decision in rule 9 holds.
 2. [docs/plan/plan.md](docs/plan/plan.md) and [docs/plan/build.md](docs/plan/build.md).
 3. [docs/open_questions.md](docs/open_questions.md), sections 1 to 6. Section 7 is about the earlier designs.
-4. [docs/review.md](docs/review.md), round 17 only. The earlier rounds are about the timber designs.
+4. [docs/review.md](docs/review.md), rounds 17 and 18 only. The earlier rounds are about the timber designs.
 
 The three `*_HANDOFF.md` files are old briefs, kept for the record. Do not work from them.
 
@@ -28,15 +29,15 @@ Waiting for the owner or others, most important first: the list at the top of [o
 
 | When this arrives | Do this |
 |---|---|
-| Auger depth (O-22) | At 7 ft or more: record it. Less: `[pier]` in `design/steel_canopy.toml`; look at a wider or cased hole, or more posts, and have the result reviewed |
+| Auger depth (O-22) | At 8 ft 6 in or more: record it. Less: a soil test and the engineers have to allow it; then `[pier]` in `design/steel_canopy.toml`; look at a wider or cased hole, or more posts, and have the result reviewed |
 | Soil test (O-3, E-7) | Soil values under `[foundation]` in `design/params.toml`; both the plan and the earlier studies read them |
 | Site wind speed (E-23) | Record it. The 107 mph case is already in the plan's what-if table |
 | Fabricator's quote (O-23) | `[cost]` in `design/steel_canopy.toml` |
 
 Work an agent can do without waiting:
 
-1. A second review of the round 17 corrections (W-17).
-2. Bracing during erection, a vehicle hitting a post, earthing and conduit at the steel posts (W-16).
+1. A second review of the round 18 corrections (W-18).
+2. A vehicle hitting a post, earthing and conduit at the steel posts (W-16).
 3. A short package for the family's engineers: the plan, its checks and section 2 of the open questions.
 
 After any change to an input: `python -m canopy.steel`, the tests, look at the pictures, then log a review.

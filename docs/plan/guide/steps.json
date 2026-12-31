@@ -1,0 +1,588 @@
+{
+ "canopies": 2,
+ "parts_for_one_canopy": {
+  "A": {
+   "number": 3,
+   "name": "south post",
+   "what": "HSS 6x6x1/4, 15 ft 3-1/2 in on its long side, saddle welded on"
+  },
+  "B": {
+   "number": 3,
+   "name": "north post",
+   "what": "HSS 6x6x1/4, 18 ft 5 in on its long side, saddle welded on"
+  },
+  "C": {
+   "number": 9,
+   "name": "2x12 plank",
+   "what": "12 ft 0 in, ends square"
+  },
+  "D": {
+   "number": 8,
+   "name": "4x8 crossbeam piece",
+   "what": "18 ft 9-3/8 in, from 20 ft stock"
+  },
+  "E": {
+   "number": 12,
+   "name": "angle, west side",
+   "what": "L4x4x3/8, 1 ft 3-1/2 in"
+  },
+  "F": {
+   "number": 12,
+   "name": "angle, east side",
+   "what": "mirror image of E"
+  },
+  "1": {
+   "number": 12,
+   "name": "bolt 3/4 x 7-1/2 in",
+   "what": "saddle to beam; nut, 2 washers"
+  },
+  "2": {
+   "number": 24,
+   "name": "bolt 5/8 x 7 in",
+   "what": "through a beam and both angles; nut, 2 washers"
+  },
+  "3": {
+   "number": 24,
+   "name": "bolt 5/8 x 5 in",
+   "what": "angle to crossbeam; nut, washer under the head, 2 in washer on the timber"
+  },
+  "4": {
+   "number": 102,
+   "name": "structural screw 0.22 x 4 in",
+   "what": "planks together"
+  },
+  "5": {
+   "number": 6,
+   "name": "steel bar #5 x 18 in",
+   "what": "through the foot of each post"
+  },
+  "6": {
+   "number": 6,
+   "name": "coating and sealant set",
+   "what": "for the post at the concrete line"
+  },
+  "7": {
+   "number": 6,
+   "name": "plastic liner, two layers",
+   "what": "6 mil, for the top 36 in of a hole"
+  },
+  "8": {
+   "number": 6,
+   "name": "form ring",
+   "what": "36 in round, 6 in high"
+  },
+  "9": {
+   "number": 40,
+   "name": "rail foot (L-foot)",
+   "what": "with rubber pad, T-bolt and nut"
+  },
+  "10": {
+   "number": 40,
+   "name": "lag screw 5/16 x 4 in",
+   "what": "stainless"
+  },
+  "11": {
+   "number": 12,
+   "name": "rail XR100, 14 ft",
+   "what": "three to a line, the last one cut"
+  },
+  "12": {
+   "number": 8,
+   "name": "rail splice",
+   "what": "bonded type"
+  },
+  "13": {
+   "number": 4,
+   "name": "grounding lug",
+   "what": "one to a rail line"
+  },
+  "14": {
+   "number": 8,
+   "name": "rail end cap",
+   "what": ""
+  },
+  "15": {
+   "number": 20,
+   "name": "solar panel",
+   "what": "50.2 lb"
+  },
+  "16": {
+   "number": 36,
+   "name": "mid clamp",
+   "what": "between two panels"
+  },
+  "17": {
+   "number": 8,
+   "name": "end clamp",
+   "what": "at the ends of a row"
+  }
+ },
+ "steps": [
+  {
+   "step": 1,
+   "group": "Foundations",
+   "title": "Set out the six posts",
+   "picture": "step_01.png",
+   "parts": [],
+   "tools": "two 100 ft tapes, string, stakes, marking paint, builder's level or laser",
+   "warning": "",
+   "do": [
+    "Drive a stake at the middle of each post: 14 ft 0 in apart east-west, 7 ft 6-1/2 in north-south. Both lines run true east-west: find south by the sun at solar noon or from a map, not with an uncorrected compass.",
+    "Measure the diagonals: 15 ft 10-7/8 in across each half, 29 ft 0 in across the whole. When both diagonals of a rectangle agree, it is square.",
+    "The second canopy stands on the same two lines, 23 ft 7 in from the last post of this one to its first post, middle to middle (14 ft between the panels).",
+    "The ground at the six holes must be level within 3 in. Level the place first if it is not: the posts come cut to length.",
+    "The holes will take these stakes away. Set others 7 ft outside the ends of both post lines, and 7 ft north and south of each pair: strings between them cross at the middle of every post.",
+    "Choose one fixed mark that will not be disturbed, such as a nail in a stake by the site, and call it the height mark. **All heights are measured from it**, not from the ground at each hole. Give it the level of the highest ground among the six holes."
+   ],
+   "check": [
+    "Diagonals agree within 1/4 in.",
+    "Ground at the holes level within 3 in.",
+    "Buried services are located and marked (call 811, plus the farm's own lines). No overhead line within reach of the machines."
+   ],
+   "to_confirm": [
+    "A-2",
+    "O-12"
+   ]
+  },
+  {
+   "step": 2,
+   "group": "Foundations",
+   "title": "Drill the holes",
+   "picture": "step_02.png",
+   "parts": [
+    {
+     "code": "7",
+     "number": 6
+    }
+   ],
+   "tools": "skid steer with the 36 in auger and extensions, tape, covers for the holes, tape for the plastic",
+   "warning": "Nobody goes into a hole, not even to fetch a tool: a wall can fall in. Cover every open hole. Machines and the truck stay as far from an open hole as it is deep.",
+   "do": [
+    "Drill 36 in wide and 8 ft 6 in deep, **measured from the ground at that hole**, not from the height mark. Clean the bottom with the auger until no loose soil is left.",
+    "Drill the north row with the machine standing north of it, then the south row from the south, so that it never stands between open holes.",
+    "Tape two layers of plastic sheet into a sleeve on the ground, 3 ft 0 in long. Lower it into the hole from above and pin it at the rim. Freezing soil then slides along the concrete and does not lift it. Below that the concrete must touch the soil: no plastic there.",
+    "Fill the holes as soon as the posts hang right, within a day or two. A hole that has stood in rain is cleaned again from above."
+   ],
+   "check": [
+    "Depth of every hole, from the surface with a tape or rod.",
+    "Soil like that of the test hole. **Stop and ask the engineer** if there is water, black or soft soil, or old fill."
+   ],
+   "to_confirm": [
+    "O-22",
+    "E-7",
+    "E-26"
+   ]
+  },
+  {
+   "step": 3,
+   "group": "Foundations",
+   "title": "Get the posts ready",
+   "picture": "step_03.png",
+   "parts": [
+    {
+     "code": "A",
+     "number": 3
+    },
+    {
+     "code": "B",
+     "number": 3
+    },
+    {
+     "code": "5",
+     "number": 6
+    },
+    {
+     "code": "6",
+     "number": 6
+    }
+   ],
+   "tools": "trestles or timbers to lay the posts on, tape, zinc-rich paint, tie wire, marker",
+   "warning": "",
+   "do": [
+    "Check each post against drawing [P5](drawings/P5_posts.png) before the truck leaves: length, saddle, slope of the cut, holes, zinc without bare spots.",
+    "Lay the posts on timbers. Mark each one N or S and draw a line where the top of the concrete will be: 8 ft 4 in above the foot. (Where the ground lies lower than the height mark, the concrete ends that much lower.)",
+    "Coat or wrap the post from 14 in below that line to 4 in above it. This is where posts rust. Repair scratches in the zinc with zinc-rich paint.",
+    "Push the 18 in bar through the hole 12 in above the foot, the same length out on both sides, and tie it.",
+    "Leave the small vent hole under the saddle open for now: air has to get out while the concrete rises inside the post."
+   ],
+   "check": [
+    "Three posts of each length. The high side of the saddle is on the long side of the post."
+   ],
+   "to_confirm": [
+    "E-25",
+    "O-23"
+   ]
+  },
+  {
+   "step": 4,
+   "group": "Foundations",
+   "title": "Hang the posts in the holes",
+   "picture": "step_04.png",
+   "parts": [
+    {
+     "code": "8",
+     "number": 6
+    }
+   ],
+   "tools": "backhoe or skid steer with rated slings, laser and grade rod, 4 ft level, twelve 8 ft timbers 4x4 with blocks, twelve 1/2 in threaded rods to clamp them, twelve 2x4 braces 8 ft with stakes, plywood to stand on, a gauge: three straight 2x4 x 12 ft side by side, 4-1/2 in wide",
+   "warning": "Tag line on the post, nobody under it. Cover the rest of the hole with plywood while people work at it.",
+   "do": [
+    "Set the form ring round the hole first and stake it, its top at least 4 in above the ground: once the post hangs, it cannot get past the timbers.",
+    "Put a 3/4 in bolt with its nut through both side plates of the saddle and sling round it. Lift the post (north posts about 390 lb, south posts about 330 lb) and lower it through the ring into its hole.",
+    "Clamp two 8 ft timbers tight to the post, one on each side, with two threaded rods. Blocks on firm ground on both sides of the hole carry them, their underside at least 10 in above the ground, clear of the ring and the coating. Stake them down. The post's foot hangs 6 in above the bottom.",
+    "Set the height, always from the height mark to the middle of the seat: **south posts 7 ft 2-3/4 in, north posts 10 ft 4-1/4 in**.",
+    "**All saddles face the same way**: the high side to the north, side plates in line north-south.",
+    "Brace each post in two directions: a collar of 2x4 clamped round it, braces screwed to the collar and to stakes. Nothing is drilled or welded to the post.",
+    "Lay the gauge through both saddles of a pair, as the beam will lie. It must drop in by hand and sit flat on both seats. That checks height, slope, twist and line together."
+   ],
+   "check": [
+    "Heights within 1/4 in.",
+    "Saddles of a pair 7 ft 6-1/2 in apart, middle to middle, level measure, within 1/2 in; pairs 14 ft 0 in apart within 1/2 in.",
+    "Plumb within 1/4 in over 4 ft, both ways.",
+    "Three saddles of a row within 1/4 in of a string; the two of a pair within 1/4 in of each other east-west. No post twisted by more than 1/16 in across its width.",
+    "The gauge drops in at all three pairs.",
+    "**More than any of these and the beam does not fit. It cannot be put right after the pour.**"
+   ],
+   "to_confirm": [
+    "W-16"
+   ]
+  },
+  {
+   "step": 5,
+   "group": "Foundations",
+   "title": "Pour the concrete",
+   "picture": "step_05.png",
+   "parts": [],
+   "tools": "ready-mix truck or chute, concrete vibrator, trowel, laser, level, gloves and eye protection",
+   "warning": "",
+   "do": [
+    "Pour 2.3 cubic yards into each hole. Order 15.5 for the canopy, 3,000 psi or better, air-entrained. Let it run down beside the post, evenly on all sides, not against it.",
+    "No concrete may spread out under the ring wider than the hole: frost would lift it there. Vibrate as it rises. Watch the post: fresh concrete pushes it aside and lifts it. The staked timbers and braces have to hold it.",
+    "Finish 4 in above the ground at the post, sloped away on all sides so that water runs off.",
+    "Lay the gauge in again and check height and plumb **at once**, while the post can still be moved. Then leave the braces alone.",
+    "Keep the concrete damp and above freezing. **Wait seven days** before loading the posts, longer in cold weather. Then take off the timbers, braces and rings, plug the vent hole and seal the joint between post and concrete."
+   ],
+   "check": [
+    "The measurements of step 4, before the truck leaves.",
+    "A pair of posts now stands by itself: even with a beam on it, the design wind bends it to about 19 % of what the finished canopy does."
+   ],
+   "to_confirm": [
+    "E-24",
+    "E-15",
+    "E-7"
+   ]
+  },
+  {
+   "step": 6,
+   "group": "Beams, on the ground",
+   "title": "Make up the three beams",
+   "picture": "step_06.png",
+   "parts": [
+    {
+     "code": "C",
+     "number": 9
+    },
+    {
+     "code": "4",
+     "number": 102
+    }
+   ],
+   "tools": "four trestles, clamps, circular saw, impact driver, brush, marker",
+   "warning": "",
+   "do": [
+    "Lay three 2x12 together on trestles. They must measure 4-1/2 in across, 1/8 in more at most, or they do not fit the saddles. Turn the bulging edge (the crown) of each one up. Mark that edge TOP and one end LOW. Ends flush.",
+    "Clamp, then screw: two rows, 2-1/4 in and 9 in below the top edge. From the west face at 3 in, 1 ft 3 in, 2 ft 8 in, 3 ft 11 in, 5 ft 3 in, 6 ft 6 in, 7 ft 10 in, 9 ft 2 in, 11 ft 3 in from the low end; from the east face at 1 ft 0-1/2 in, 3 ft 2-1/2 in, 4 ft 11 in, 5 ft 10-1/2 in, 7 ft 5 in, 8 ft 6 in, 9 ft 6 in, 11 ft 9 in. These places keep clear of all bolts, plates and angles.",
+    "Cut off both lower edges at 45 degrees, 3/8 in, over 12 in at each saddle: 1 ft 5 in to 2 ft 5 in and 9 ft 7 in to 10 ft 7 in from the low end. Otherwise the beam sits on the welds and not on the plate.",
+    "Brush every cut with wood preservative. Lay flashing tape along the top edge."
+   ],
+   "check": [
+    "Three beams alike, no gap between the planks, all screw heads flush."
+   ],
+   "to_confirm": [
+    "O-4",
+    "E-6"
+   ]
+  },
+  {
+   "step": 7,
+   "group": "Beams, on the ground",
+   "title": "Bolt the angles to the beams",
+   "picture": "step_07.png",
+   "parts": [
+    {
+     "code": "E",
+     "number": 12
+    },
+    {
+     "code": "F",
+     "number": 12
+    },
+    {
+     "code": "2",
+     "number": 24
+    }
+   ],
+   "tools": "tape, square, drill with 11/16 in long bit, two wrenches, clamps",
+   "warning": "",
+   "do": [
+    "Mark the middle of each crossbeam on the top edge, from the low end: **11-3/8 in, 4 ft 8-1/2 in, 7 ft 3-1/2 in, 11 ft 0-5/8 in**.",
+    "Put an angle on each side of the beam, on the **low** side of the mark. Its corner is 1-3/4 in from the mark. It stands square to the beam and reaches 6-1/2 in above it. The end with one hole is up. The free leg points away from the beam, its flat face looking uphill.",
+    "Clamp both angles, check them with the square, drill 11/16 in through the holes, half the way from each side.",
+    "Two 5/8 x 7 in bolts through angle, beam and angle. A washer at each end. Tight, but the washers must not sink into the wood.",
+    "Drill the wood, not the steel: the bit must not widen the holes. Paint scratched zinc. The same in steps 9 and 11."
+   ],
+   "check": [
+    "Lay the three beams side by side: all marks and angles in line within 1/8 in.",
+    "West angles (E) all on one side of the beam, east angles (F) on the other."
+   ],
+   "to_confirm": [
+    "E-25",
+    "W-18"
+   ]
+  },
+  {
+   "step": 8,
+   "group": "Up in the air",
+   "title": "Lift a beam into its saddles",
+   "picture": "step_08.png",
+   "parts": [],
+   "tools": "backhoe or skid steer with two rated slings, tag line, lift or scaffold on each side",
+   "warning": "Nobody under the beam. Keep the slings on until its four bolts are in (step 9): on this slope a loose beam slides. Not in wind.",
+   "do": [
+    "**One beam at a time: steps 8 and 9 for the west beam, then for the east beam, then for the middle one.**",
+    "Seven days after the pour, not before. A beam with its angles weighs about 300 lb.",
+    "Sling it at two places so that it hangs with its low end down, at about the slope of the roof, LOW end to the south. The two legs of the sling are not equally long. Put the lower one 4 ft 0 in from the low end, just below the second pair of angles: they stop the beam from slipping through. The upper one goes at 9 ft 0 in, clear of the saddle.",
+    "Lower it between the side plates. Slide it until the middle of the south saddle is 1 ft 11 in from the low end.",
+    "It must sit on both seat plates. If the heights differ a little, put a galvanized plate under it, 1/2 in at most."
+   ],
+   "check": [
+    "The angle next to each north saddle must clear it. The gap is only 7/8 in.",
+    "Beam flat on both seats, not on the welds."
+   ],
+   "to_confirm": [
+    "W-16"
+   ]
+  },
+  {
+   "step": 9,
+   "group": "Up in the air",
+   "title": "Line up the beam and bolt it",
+   "picture": "step_09.png",
+   "parts": [
+    {
+     "code": "1",
+     "number": 12
+    }
+   ],
+   "tools": "string, drill with 13/16 in long bit, two wrenches, galvanized shims",
+   "warning": "",
+   "do": [
+    "West beam: 1 ft 11 in from its low end to the middle of the south saddle.",
+    "East beam: slide it until the two diagonals agree, from the lowest mark on one beam to the highest mark on the other.",
+    "Middle beam: stretch strings between the other two at the lowest and the highest marks, and slide it until its marks touch them.",
+    "Close the 1/4 in of play in each saddle with galvanized shims, about 1/8 in on each side, so that the beam stands upright.",
+    "Drill 13/16 in through the holes in the side plates, half from each side.",
+    "Two 3/4 x 7-1/2 in bolts in each saddle, a washer at each end. Snug, not more: the beam should be able to rock a hair. Only now take the slings off and go on to the next beam."
+   ],
+   "check": [
+    "Beams 14 ft 0 in apart at both ends, middle to middle, within 1/2 in.",
+    "All four rows of marks in line within 1/8 in."
+   ],
+   "to_confirm": [
+    "E-25"
+   ]
+  },
+  {
+   "step": 10,
+   "group": "Up in the air",
+   "title": "Lay on the crossbeams",
+   "picture": "step_10.png",
+   "parts": [
+    {
+     "code": "D",
+     "number": 8
+    }
+   ],
+   "tools": "saw, brush, flashing tape, backhoe or skid steer with two slings, two lifts or scaffolds",
+   "warning": "",
+   "do": [
+    "On the ground: cut the pieces to 18 ft 9-3/8 in, one end truly square. Brush the cuts with preservative. Turn the bulging edge up and tape it.",
+    "Lift each piece (about 150 lb) with two slings and lay it on the beams, **standing on edge**, against the uphill side of the angles. The slope holds it there. Lowest line first.",
+    "The square ends meet over the middle of the middle beam, about 1/4 in apart. The outer ends stick out 4 ft 9-1/2 in beyond the middle of the end beams. Trim the outer ends to a string if needed, never the joint."
+   ],
+   "check": [
+    "Every piece rests on two beams. It touches both angles at the end beam, and its own one at the middle beam.",
+    "Go straight on to step 11: do not leave loose pieces overnight."
+   ],
+   "to_confirm": [
+    "W-16"
+   ]
+  },
+  {
+   "step": 11,
+   "group": "Up in the air",
+   "title": "Bolt the crossbeams",
+   "picture": "step_11.png",
+   "parts": [
+    {
+     "code": "3",
+     "number": 24
+    }
+   ],
+   "tools": "drill with 11/16 in bit, two wrenches, clamps",
+   "warning": "",
+   "do": [
+    "Clamp the crossbeam to its two angles so that it touches them over the full height.",
+    "Drill 11/16 in through the upper hole of each angle, square through the crossbeam. At the middle joint the hole must be at least 4-3/8 in from the end of the piece.",
+    "One 5/8 x 5 in bolt in each angle: head and washer on the angle, 2 in washer and nut on the timber.",
+    "At the joint over the middle beam each piece has its own angle and its own bolt."
+   ],
+   "check": [
+    "24 bolts tight, two at every crossing.",
+    "Sight along all four lines from the end: straight within 1/4 in."
+   ],
+   "to_confirm": [
+    "E-25"
+   ]
+  },
+  {
+   "step": 12,
+   "group": "Rails and panels",
+   "title": "Screw on the rail feet",
+   "picture": "step_12.png",
+   "parts": [
+    {
+     "code": "9",
+     "number": 40
+    },
+    {
+     "code": "10",
+     "number": 40
+    }
+   ],
+   "tools": "chalk line, tape, drill with 7/32 in bit, socket wrench, roofing sealant",
+   "warning": "",
+   "do": [
+    "Snap a line along the middle of each crossbeam's top edge. Mark the feet: the first 9 in from the end, then every 4 ft 0-1/8 in, ten in a line.",
+    "At each mark: 7/32 in hole, 4 in deep, plumb to the timber's edge and in its middle. Sealant in the hole, rubber pad, foot, lag screw.",
+    "Turn all feet the same way. Their slots take up small differences in height, so that the four rails can lie in one plane."
+   ],
+   "check": [
+    "Feet in line within 1/8 in. No lag spins or splits the edge. A foot that does not hold is moved 2 in along, not re-used."
+   ],
+   "to_confirm": [
+    "E-17",
+    "M-6"
+   ]
+  },
+  {
+   "step": 13,
+   "group": "Rails and panels",
+   "title": "Fit the rails",
+   "picture": "step_13.png",
+   "parts": [
+    {
+     "code": "11",
+     "number": 12
+    },
+    {
+     "code": "12",
+     "number": 8
+    },
+    {
+     "code": "13",
+     "number": 4
+    }
+   ],
+   "tools": "torque wrench, metal saw, string",
+   "warning": "",
+   "do": [
+    "Each line is 37 ft 10 in: two full 14 ft rails and one cut to 9 ft 10 in, joined with two bonded splices. It reaches 1-1/2 in past the panels at each end, for the end clamps.",
+    "Start every second line from the other end, so that the splices are not all in the same place. No splice right at a foot, or beyond the last foot.",
+    "Bolt the rails to the feet, string them straight, then tighten to 300 in-lb.",
+    "One grounding lug on each line: nut 80 in-lb, wire screw 20 in-lb."
+   ],
+   "check": [
+    "All four rails in one plane: a string across them touches each within 1/8 in.",
+    "Rail ends in line."
+   ],
+   "to_confirm": [
+    "M-6"
+   ]
+  },
+  {
+   "step": 14,
+   "group": "Rails and panels",
+   "title": "Clamp the upper row of panels",
+   "picture": "step_14.png",
+   "parts": [
+    {
+     "code": "15",
+     "number": 10
+    },
+    {
+     "code": "16",
+     "number": 18
+    },
+    {
+     "code": "17",
+     "number": 4
+    }
+   ],
+   "tools": "lift, torque wrench, gloves, caps for the panel leads",
+   "warning": "A panel makes voltage whenever light falls on it. Keep the lead ends capped and apart. Stop when the wind is above 15 mph.",
+   "do": [
+    "Two people on a lift. If the electrician uses a shutdown unit on each panel, clip it to the frame on the ground first.",
+    "Upper row first: then less has to be reached over glass. Start at the west end with two end clamps, then go east with two mid clamps between neighbours. The **long** sides of the panels run up and down the slope.",
+    "The panel's upper and lower edges stand 1 ft 3 in past the middle of the rails. Tighten every clamp to 80 in-lb as you go. Never leave a panel unclamped.",
+    "Do not join any leads."
+   ],
+   "check": [
+    "Row straight. Four clamps hold every panel."
+   ],
+   "to_confirm": [
+    "M-10",
+    "O-10"
+   ]
+  },
+  {
+   "step": 15,
+   "group": "Rails and panels",
+   "title": "Clamp the lower row of panels",
+   "picture": "step_15.png",
+   "parts": [
+    {
+     "code": "15",
+     "number": 10
+    },
+    {
+     "code": "16",
+     "number": 18
+    },
+    {
+     "code": "17",
+     "number": 4
+    },
+    {
+     "code": "14",
+     "number": 8
+    }
+   ],
+   "tools": "lift, torque wrench, wire clips",
+   "warning": "The leads are live in daylight.",
+   "do": [
+    "The same for the lower row, 1 in below the upper one.",
+    "The upper clamps of this row are about 5 ft 0-1/8 in up from the low edge. Reach them from the raised lift with a long socket extension. Nobody leans or kneels on glass.",
+    "Clip the leads to the rails and frames. Nothing hangs or rubs.",
+    "Fit the end caps on the rails."
+   ],
+   "check": [
+    "Twenty panels, every clamp tight.",
+    "Go round once more: every bolt of steps 7, 9 and 11."
+   ],
+   "to_confirm": [
+    "M-10"
+   ]
+  }
+ ]
+}

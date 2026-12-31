@@ -2,7 +2,7 @@
 
 Two solar canopies for the farm: 40 panels, 18.4 kW, on galvanized steel posts with a timber top, open underneath for storage.
 
-**Start here: [the plan](docs/plan/plan.md)**, then [how it goes up](docs/plan/build.md).
+**Start here: [the plan](docs/plan/plan.md)**, then the [build guide](docs/plan/build.md).
 
 **Not for construction yet.** Nothing here is to be ordered, dug or built before the family's engineers have reviewed it.
 
@@ -13,7 +13,7 @@ Two solar canopies for the farm: 40 panels, 18.4 kW, on galvanized steel posts w
 | | |
 |---|---|
 | [docs/plan/plan.md](docs/plan/plan.md) | The plan: what it is, strength, cost, what is not settled |
-| [docs/plan/build.md](docs/plan/build.md) | The four building steps with pictures |
+| [docs/plan/build.md](docs/plan/build.md) | Build guide: every step with its picture, parts, tools and checks; the same as data in `docs/plan/guide/steps.json` |
 | [docs/plan/](docs/plan/) | Materials, cutting list, checks and forces (CSV), drawings (DXF, SVG, PNG), 3D model (STEP) |
 | [docs/calcs/solar.md](docs/calcs/solar.md), [docs/calcs/electrical.md](docs/calcs/electrical.md) | Production; strings and wire sizes (still valid) |
 | [docs/open_questions.md](docs/open_questions.md) | Everything not yet settled, by who has to answer |
@@ -53,7 +53,7 @@ The web site is built by GitHub Actions on every push to `main` (`.github/workfl
 
 | Module | Does |
 |---|---|
-| `canopy/steel.py`, `canopy/steel_doc.py` | **The plan:** geometry, frame model, checks, quantities; pictures, drawings, documents |
+| `canopy/steel.py`, `canopy/steel_doc.py`, `canopy/steel_guide.py` | **The plan:** geometry, frame model, checks, quantities; drawings and documents; the build guide |
 | `canopy/geometry.py` | First design: every member, rail, panel and pier position from the parameters |
 | `canopy/loads.py` | ASCE 7-16 wind, snow, dead, seismic and load combinations |
 | `canopy/frame.py` | 3D frame analysis (Pynite) |

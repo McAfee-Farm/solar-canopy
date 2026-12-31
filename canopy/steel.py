@@ -35,7 +35,7 @@ CASES = [
     ("no part shelters another from the wind", {"shelter": 1.0}),
     ("wind from two sides at once, three quarters of each", {"both_ways": True}),
     ("wind 107 mph", {"mph": 107}),
-    ("beams stuck in their saddles", {"stuck": True}),
+    ("frame as if the beams could not rock in their saddles", {"stuck": True}),
     ("piers turn in soft soil", {"soft": True}),
     ("one middle north footing holds nothing against turning", {"hinge": "PN1"}),
     ("one end south footing holds nothing against turning", {"hinge": "PS0"}),
@@ -160,6 +160,7 @@ def set_axes(m: FEModel3D, meta: P, g: P, stuck: bool = False) -> None:
     for q in meta.joints:
         if not q.middle:
             m.members[q.name].Releases[axis(q.name, slope) + 6] = True
+            m.members[q.name].Releases[9] = True  # no twisting about the line square to the roof: the bolts have play, and no row counts on it (review round 18)
 
 
 def apply_loads(m: FEModel3D, meta: P, p: P, c: P, g: P, both_ways: bool | tuple = False) -> None:
@@ -263,7 +264,7 @@ def solve(p: P, c: P, g: P, spring: float = RIGID, hinge: str = "", stuck: bool 
     set_axes(m, meta, g, stuck)
     apply_loads(m, meta, p, c, g, both_ways)
     m.analyze_linear(check_statics=False)
-    r = P(model=m, meta=meta, combos=meta.combos, react={})
+    r = P(model=m, meta=meta, combos=meta.combos, react={}, stuck=stuck)
     for cb in meta.combos:
         r.react[cb.name] = {b: tuple(float(getattr(m.nodes[b], a)[cb.name]) for a in ("RxnFX", "RxnFY", "RxnFZ", "RxnMX", "RxnMZ")) for b in meta.bases}
     return r
@@ -308,8 +309,23 @@ class Rows:
             self.best[k] = P(group=group, item=item, check=check, demand=demand, capacity=capacity, unit=unit, ratio=ratio, combo=combo, ref=ref, note=note)
 
 
+def soil_cases(c: P, soil: float, frost_in: float, v: float, h_ft: float) -> dict[str, float]:
+    """Depth needed (ft) by IBC 1807.3.2.1 when the soil helps less than the design row counts on. `soil`: lb/ft2 per foot of depth; h from the ground."""
+    b, f, e = c.pier.dia_in / 12, c.pier.pair_factor, frost_in / 12
+
+    def need(s: float, skip: float) -> float:
+        d = 5.0
+        for _ in range(200):
+            a = 2.34 * v / (s * (skip + d / 3) * b)
+            d = a / 2 * (1 + math.sqrt(1 + 4.36 * (h_ft + skip) / a))
+        return skip + d
+
+    return {"without the code's doubled soil pressure": need(soil, 0), "doubled, but the two piers of a pair weaken each other's soil": need(2 * soil * f, 0),
+            f"doubled, but the soil over the frost depth ({frost_in:g} in) gives no support": need(2 * soil, e), "doubled, with both of these together": need(2 * soil * f, e)}
+
+
 def checks(p: P, c: P, g: P, r: P) -> tuple[list[P], P]:
-    rows, info = Rows(), P(depth_single=0.0)
+    rows, info = Rows(), P(depth_single=0.0, soil={})
     po, sd, pr, cl, mt = c.post, c.saddle, c.pier, c.clip, timber.materials()
     wet, fd, cn, sec_b, sec_c, k = mt.wet_service, p.foundation, p.connectors, c.layout.beam, c.layout.crossbeam, c.layout.beam_plies
     top = dict.fromkeys(("moment", "shear", "uplift", "down", "sway"), 0.0)
@@ -348,6 +364,8 @@ def checks(p: P, c: P, g: P, r: P) -> tuple[list[P], P]:
                     need = [foundation.embedment_required_ft(v, g.z_pier_top / 12 + mo / v / 12, dia, fd.soil_lateral_psf_per_ft, doubled=b) for b in (True, False)]
                     rows.put("Foundations", f"Pier {pr.dia_in:g} in", "depth, soil pressure doubled", need[0], pr.depth_in / 12, "ft", cb.name, "IBC 1807.3.2.1, 1806.3.4", "clay values, no soil report")
                     info.depth_single = max(info.depth_single, need[1])
+                    for k_, val in soil_cases(c, fd.soil_lateral_psf_per_ft, fd.ignore_top_soil_in, v, g.z_pier_top / 12 + mo / v / 12).items():
+                        info.soil[k_] = max(info.soil.get(k_, 0.0), val)
                 rows.put("Foundations", f"Pier {pr.dia_in:g} in", "bearing, net of the soil it replaces", max(ry, 0.0) + weight - soil_out, fd.soil_bearing_psf * area, "lb", cb.name, "IBC 1806.2")
                 rows.put("Foundations", f"Pier {pr.dia_in:g} in", "uplift against 0.6 of its weight", max(-ry, 0.0), 0.6 * weight, "lb", cb.name, "ASCE 7-16 2.4.1", "no soil friction counted; the post's own dead load is already in the uplift")
                 for k_, val in (("moment", mo / 12), ("shear", v), ("uplift", -ry), ("down", ry), ("sway", sw)):
@@ -356,10 +374,14 @@ def checks(p: P, c: P, g: P, r: P) -> tuple[list[P], P]:
                 f = joint_force(r, g, q.link, cb.name)
                 ms, lift = abs(f.m_up), max(f.out, 0.0)
                 info.saddle_moment = max(info.get("saddle_moment", 0.0), ms)
+                if not r.stuck:
+                    turn = abs(float(nd.RX[cb.name]) - float(r.model.nodes[f"G{q.i}{q.line}"].RX[cb.name]))
+                    rows.put("Saddles", "Beam rocking in its saddle", "turn needed against the play in the bolt holes", 1000 * turn, 1000 * 2 * (1 / 16) / (sd.bolts_along[-1] - sd.bolts_along[0]), "1/1000 rad", cb.name, "geometry", "1/32 in each way in the steel and in the wood, at both bolts")
+                push = abs(f.up) * sd.bolt_above_seat_in  # the push along the beam acts at the bolts
                 rows.put("Saddles", "Side plates", "bending as the beam leans east or west, both plates", ms, 2 * plate, "lb-in", cb.name, "AISC 360 F11", "the bolts tie the two plates together")
                 rows.put("Saddles", "Side plates", "the same on one plate alone", ms, plate, "lb-in", cb.name, "AISC 360 F11", "if a bolt works loose")
-                rows.put("Saddles", "Weld, side plate to seat", "one plate's bending, uplift and push along the beam, added", ms / (sd.side_plate_in + 0.707 * sd.weld_in) + lift + abs(f.up), weld * sd.seat_along_in, "lb", cb.name, "AISC 360 J2", "E70 fillet on both sides; one side counted")
-                rows.put("Saddles", "Weld, seat to post", "bending, uplift and push, added", ms / po.side_in + lift + math.hypot(f.up, f.east), weld * po.side_in, "lb", cb.name, "AISC 360 J2", "one side of the tube counted")
+                rows.put("Saddles", "Weld, side plate to seat", "one plate's bending, uplift and push along the beam, added", ms / (sd.side_plate_in + 0.707 * sd.weld_in) + lift + abs(f.up) + 6 * push / 2 / sd.seat_along_in, weld * sd.seat_along_in, "lb", cb.name, "AISC 360 J2", "E70 fillet on both sides; one side counted")
+                rows.put("Saddles", "Weld, seat to post", "bending, uplift and push, added", (ms + push) / po.side_in + lift + math.hypot(f.up, f.east), weld * po.side_in, "lb", cb.name, "AISC 360 J2", "one side of the tube counted")
                 rows.put("Saddles", f"{nb} bolts {frac(d)} in", "uplift and push along the beam, added", (lift / z_perp + abs(f.up) / z_par) / cd, 1.0, "ratio", cb.name, "NDS 12.3 with steel side plates, wet 0.7")
                 rows.put("Saddles", "Beam at the bolts", "splitting under uplift", lift, timber.connection_shear_allow(sec_b, cd, sd.bolt_above_seat_in, True, k), "lb", cb.name, "NDS 3.4.3.3", "all of the uplift on one side of the bolts; near the beam's end")
                 rows.put("Saddles", "Beam on the seat", "bearing across the grain", max(-f.out, 0.0) / ((g.beam_w - 2 * sd.beam_chamfer_in) * sd.seat_along_in), perp_b, "psi", cb.name, "NDS 3.10")
@@ -400,14 +422,15 @@ def checks(p: P, c: P, g: P, r: P) -> tuple[list[P], P]:
             rows.put("Crossbeam joints", f"Bolt {frac(d5)} in through the crossbeam, {where}", "uplift and pull along the timber", math.hypot(par, per), timber.bolt_z_steel(d5, g.cross_w, cl.thickness_in, ang, "one side").z * wood, "lb", cb.name, "NDS 12.3 with a steel side plate, wet 0.7")
             # leaning downhill the crossbeam presses on the angles, half an inch below their top; only what that cannot balance pulls on the bolts
             hb, ht = cl.cross_bolt_above_in, cl.above_beam_in - 0.5
-            bolts = max(0.0, (lean - ht * down) / (ht - hb), -lean / hb, -down)
+            over = lean + lift * g.cross_w / 2  # uplift acts in the middle of the timber and is held at its downhill face
+            bolts = max(0.0, (over - ht * down) / (ht - hb), -lean / hb, -down)
             pull = bolts / 2
             rows.put("Crossbeam joints", f"Crossbeam against the angles, {where}", "pressed across the grain as it leans", max(down + bolts, 0.0) / 2 / (cl.leg_in * 1.0), perp_c, "psi", cb.name, "NDS 3.10", "on the top inch of each angle")
             washer = math.pi / 4 * (2.0**2 - (d5 + 1 / 16) ** 2)  # 2 in washer
             rows.put("Crossbeam joints", f"Bolt {frac(d5)} in through the crossbeam, {where}", "washer pressed into the timber as the crossbeam tips", pull / washer, perp_c, "psi", cb.name, "NDS 3.10")
             rows.put("Crossbeam joints", f"Angle {cl.name}", "bending at the top of the beam", tip / 2 + abs(f.up) / 2 * b1, cl.s_in3 * cl.fy_psi / 1.67, "lb-in", cb.name, "AISC 360 F10")
             share = 0.5 if q.middle else 1.0
-            wide = g.beam_w * share
+            wide = g.beam_w / 2 - 0.125 if q.middle else g.beam_w  # the butt joint stands 1/4 in open
             rows.put("Crossbeam joints", f"Crossbeam on the {where}", "bearing across the grain", min(2.0, 1 + 6 * tip / (max(-f.out, 1.0) * g.cross_w)) * max(-f.out, 0.0) * share / (wide * g.cross_w), min(perp_b, perp_c), "psi", cb.name, "NDS 3.10", ("half a beam's width for each piece at the butt joint; " if q.middle else "") + "pressure up to twice the average at the edge; the angles are checked for all of the tipping")
             rows.put("Crossbeam joints", f"Crossbeam at the bolts, {where}", "splitting under uplift", share * lift, timber.connection_shear_allow(sec_c, cd, cl.cross_bolt_above_in, q.middle), "lb", cb.name, "NDS 3.4.3.3")
     # rails, feet, one person
@@ -445,7 +468,7 @@ def case(args: tuple) -> dict:
     g = geometry(p, c)
     r = solve(p, c, g, c.pier.soft_spring_lbin_per_rad if o.get("soft") else RIGID, o.get("hinge", ""), o.get("stuck", False), o.get("both_ways", False))
     rows, info = checks(p, c, g, r)
-    worst = max(rows, key=lambda q: q.ratio)
+    worst = max((q for q in rows if q.group != "Rails" and "person" not in q.check), key=lambda q: q.ratio)  # those rows are the same in every case and would hide the others
     return {"case": label, "rows": [dict(q) for q in rows], "info": {k: (dict(v) if isinstance(v, dict) else v) for k, v in info.items()}, "highest": worst.ratio, "highest_row": f"{worst.item}: {worst.check}",
             "ns_drag_lb": r.meta.ns_drag_lb, "ew_drag_lb": r.meta.ew_drag_lb, "qh_psf": r.meta.wind.qh_psf, "dead_psf": r.meta.dead_psf, "snow_psf": r.meta.snow.ps_psf, 
             "reactions": r.react}
@@ -467,7 +490,7 @@ def run_all() -> list[dict]:
 
 # ---- quantities -----------------------------------------------------------------------------------------------------------
 def quantities(p: P, c: P, g: P) -> P:
-    from . import bom
+    from . import bom, steel_guide
     from .parking_report import filed_bill
 
     n, co, k, sad, cl = p.layout.modules, c.cost, c.layout, c.saddle, c.clip
@@ -495,11 +518,15 @@ def quantities(p: P, c: P, g: P) -> P:
     add("Hardware", f"Bolt {frac(sad.bolt_dia_in)} x 7-1/2 in, nut, 2 washers", "hex, hot-dip galvanized, ASTM A307 or better; saddles", spare(len(sad.bolts_along) * npost), "ea", co.bolt_set)
     add("Hardware", f"Bolt {frac(cl.bolt_dia_in)} x 7 in, nut, 2 washers", "the same; through the sloped beam and both angles", spare(2 * joints), "ea", co.small_bolt_set)
     add("Hardware", f"Bolt {frac(cl.bolt_dia_in)} x 5 in, nut, 2 washers (2 in washer on the timber)", "the same; crossbeam to angle", spare(2 * joints), "ea", co.small_bolt_set)
-    add("Hardware", "Structural screw 0.22 x 4 in", "beam planks together, 2 rows at 16 in from each side", spare(nbeam * 2 * 2 * math.ceil(g.length / 16)), "ea", co.ply_screw)
-    add("Hardware", "Shims, flashing tape, preservative", "galvanized shims, butyl tape on the beam tops, copper naphthenate for cuts and holes", n, "canopy", 150.0)
+    add("Hardware", "Structural screw 0.22 x 4 in", "beam planks together, places in the build guide, step 6", spare(nbeam * steel_guide.screws_per_beam(c)), "ea", co.ply_screw)
+    add("Hardware", "Shims, flashing tape, preservative", "galvanized shims 1/8 in and thinner for the saddles, butyl tape on the beam tops, copper naphthenate for cuts and holes", n, "canopy", 150.0)
     add("Concrete", "Ready-mix concrete", f"{p.foundation.concrete_fc_psi} psi or better, air-entrained, 12 % over", yd * co.concrete_over, "yd3", co.concrete_per_yd3)
     add("Concrete", "Bar #5 x 18 in", "through the foot of each post, holds it in the concrete", npost, "ea", 3.0)
-    add("Concrete", "Coating and sealant at the concrete line", "epoxy or petrolatum tape, 10 in below to 4 in above the concrete, and a sealant collar", npost, "post", co.coating_per_post)
+    add("Concrete", "Coating and sealant at the concrete line", f"epoxy or petrolatum tape, {c.build.coat_below_in:g} in below to {c.build.coat_above_in:g} in above the top of the concrete, and a sealant collar", npost, "post", co.coating_per_post)
+    add("Concrete", "Plastic sheet", "polyethylene 6 mil, two layers round the top of each hole against frost, and tape", n, "canopy", co.liner)
+    add("Concrete", "Form ring", f"{c.pier.dia_in:g} in round, {c.build.ring_height_in:g} in high, cut from form tube", npost, "ea", co.form_ring)
+    add("Concrete", "Timbers to hang and brace the posts", "twelve 4x4 x 8 ft with blocks, twelve 2x4 x 8 ft with stakes and collars, twelve 1/2 in threaded rods x 16 in with nuts and washers, a 4-1/2 in wide gauge of 2x4", 1, "lot", co.hanging_kit, "used for one canopy, then the other")
+    add("Hardware", "Small parts", "galvanized packing plates, vent plugs, zinc-rich paint, roofing sealant, stainless band clamps, 11/16 in long bit", 1, "lot", co.small_parts)
     add("Rails", "Rail XR100, 14 ft", "IronRidge", 12 * n, "ea", 68.0)
     add("Rails", "Bonded splice", "IronRidge", 8 * n, "ea", 12.0)
     add("Rails", "L-foot with lag and pad", "slotted, 5/16 x 4 in lag", len(g.cross_u) * k.feet_per_rail * n, "ea", 8.4)
