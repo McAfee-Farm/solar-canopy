@@ -1,5 +1,7 @@
 # Claude implementation brief • Farm solar canopies
 
+**Superseded on 2026-12-31, kept for the record.** The current design is [the plan](docs/plan/plan.md); to continue the work, start with [RESUME.md](RESUME.md).
+
 **Please implement and test a buildable open-access timber canopy design in this repository.** Start with the wider layout below. Compare it with a braced alternative on equal terms. Return the calculations, drawings, costs and independent reviews for a second review by Astra before the family takes the design to their civil engineer relatives.
 
 **Status on 2026-12-29 — design development only.** The current frame has unresolved wind and connection problems. The wider trial also exceeded ratings. Neither is ready for orders, excavation or construction. No owner ruling has been made on brace play.

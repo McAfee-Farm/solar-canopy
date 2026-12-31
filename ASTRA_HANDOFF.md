@@ -1,6 +1,6 @@
 # Parking study: results for Astra's independent review
 
-**Superseded on 2026-12-31:** the owner chose the steeper roof over parking. The layout followed now is K22X ([comparison](docs/study/parking/comparison.md), [review](docs/review.md) round 16). What follows is the record of F15.
+**Superseded on 2026-12-31:** the owner chose the steeper roof over parking. The current design is [the plan](docs/plan/plan.md), on steel posts. What follows is the record of F15.
 
 Date: 2026-12-30. This answers [CLAUDE_PARKING_HANDOFF.md](CLAUDE_PARKING_HANDOFF.md) and replaces the earlier hand-over about options A to D. It is a summary
 written by hand: where it differs from the generated documents, those govern. This is not a stamped design and the author is not a licensed engineer.

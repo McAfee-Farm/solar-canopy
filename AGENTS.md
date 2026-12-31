@@ -16,7 +16,7 @@ Resuming work in progress: read [RESUME.md](RESUME.md) for the state and the nex
    do. Do not rely on its member sizes, connections, tilt or any other engineering conclusion; derive those independently.
 3. **Priorities,** all four to be weighed in every design decision: maximum solar production; durability and robustness; low
    complexity and ease of building; room to store farm equipment and supplies underneath.
-4. **Decisions already made by the owner** (do not reopen without asking): timber post-frame construction; about 8 ft clearance for
+4. **Decisions already made by the owner** (do not reopen without asking; steel posts and 6 ft 6 in clearance have replaced the first two, see the end of rule 9): timber post-frame construction; about 8 ft clearance for
    small equipment; electrical scope is string design plus the DC run to the existing inverters; two 20-panel canopies rather than
    one 40-panel canopy, if the analysis supports it (it does: proposal section 3). No wood in the ground: posts stay above
    the concrete (rot at the ground line cannot be inspected). The post-base check is the standard straight-line three-term sum
@@ -65,7 +65,7 @@ These were adopted while building the proposal. They are how the repository stay
 - Prose for the generated documents lives in `canopy/docs.py`.
 - `docs/review.md` is written by hand. It records each independent review finding and what was done about it; keep it current
   when a finding is resolved or a new review is run.
-- `docs/open_questions.md` is written by hand. It is the one list of what is not yet settled, by who has to answer (owner,
+- `docs/open_questions.md` is written by hand; sections 1 to 6 are about the plan, section 7 about the earlier timber designs. It is the one list of what is not yet settled, by who has to answer (owner,
   engineer, manufacturers, authorities) and of open work on the package. Add a line when a question comes up; when one is
   answered, record the answer, who gave it and the date on its line and keep the line. Do not keep a second list elsewhere:
   the generated documents and `docs/review.md` point to it.
@@ -256,4 +256,5 @@ These were adopted while building the proposal. They are how the repository stay
 
 ### Git
 
-- Commit or push only when the owner asks.
+- Commit or push only when the owner asks. Standing permission (2026-12-31): keep the remote branch `design-development` up to date.
+- `main` publishes the public site. Push to it only when the owner asks for that push, by fast-forward, after the tests, the strict site build and a privacy check. Never force-push.

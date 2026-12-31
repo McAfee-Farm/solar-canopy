@@ -1121,7 +1121,7 @@ Two separate AI reviewers, not licensed engineers, were given inputs, code and o
 | B17-5 | Beam bolts 6-1/2 in had thread in the shear plane; no spares | 7 in; spares added |
 | B17-6 | Lower row of panels first means reaching over glass | Upper row first |
 
-Passed on to the engineers: bending on plain concrete if the pier and not the post took it (reviewer: 39 psi against about 100), frost grip on a pier without a smooth form (E-10), the assumption that a saddle lets the beam rock.
+Passed on to the engineers: bending on plain concrete if the pier and not the post took it (reviewer: 39 psi against about 100), frost grip on a pier without a smooth form (E-26), the assumption that a saddle lets the beam rock.
 The reviewer's own sums of loads and reactions agree with the model.
 
 ## Open items

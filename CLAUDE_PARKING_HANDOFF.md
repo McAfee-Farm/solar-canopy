@@ -1,5 +1,7 @@
 # Claude implementation brief — solar canopies with tractor parking
 
+**Superseded on 2026-12-31, kept for the record.** The current design is [the plan](docs/plan/plan.md); to continue the work, start with [RESUME.md](RESUME.md).
+
 30 December 2026 · New direction after review round 14 · Design study only
 
 Please implement and test a lower-cost timber canopy study in the farm solar repository. Return a recommendation and reproducible evidence for Astra and the family's civil engineer relatives to review. Keep the construction hold in force. No orders, excavation, fabrication, external messages, commits or pushes.
